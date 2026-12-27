@@ -2,6 +2,10 @@
 
 Little Days is general guidance for parents. It is not medical advice, it has not been reviewed by a paediatrician, and none of the organisations below endorse it.
 
+## Indian foods
+
+ICMR-NIN Dietary Guidelines for Indians 2024 (https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf): only foods marked "Named in ICMR-NIN's infant feeding guidance" come from its infant feeding pages. Other Indian foods are common home foods it does not name; their ages and preparation are our judgement on general safety rules (soft, no salt or sugar, nothing hard or round) and no doctor has reviewed them. The Indian Academy of Pediatrics advice on bread and cheese was seen as search excerpts, not the full document.
+
 ## Food and safety
 - [WHO guideline on complementary feeding, 6 to 23 months](https://www.who.int/publications/i/item/9789240081864)
 - [NHS: foods to avoid](https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/)

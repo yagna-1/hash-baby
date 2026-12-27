@@ -6,7 +6,8 @@ import java.time.temporal.ChronoUnit
 data class Food(val name: String, val local: String, val minMonths: Int, val prep: String,
                 val older: String, val allergen: String, val choking: String,
                 val group: String = "", val emoji: String = "",
-                val about: String = "", val nutrients: List<String> = emptyList())
+                val about: String = "", val nutrients: List<String> = emptyList(),
+                val icmr: Boolean = false)
 data class Play(val minMonths: Int, val maxMonths: Int, val kind: String, val title: String,
                 val how: String, val safety: String)
 data class Mistake(val mistake: String, val why: String, val fix: String,

@@ -16,7 +16,8 @@
     "Iron",
     "Fibre"
    ],
-   "about": "Ragi has far more calcium than rice or wheat, which helps growing bones. It also carries iron, and it cooks into a smooth porridge that is easy to swallow."
+   "about": "Ragi has far more calcium than rice or wheat, which helps growing bones. It also carries iron, and it cooks into a smooth porridge that is easy to swallow.",
+   "icmr": true
   },
   {
    "name": "Rice and moong dal khichdi",
@@ -33,7 +34,8 @@
     "Energy",
     "Folate"
    ],
-   "about": "Rice and dal together give a fuller mix of protein than either alone. It is soft, gentle on the tummy and easy to add vegetables to."
+   "about": "Rice and dal together give a fuller mix of protein than either alone. It is soft, gentle on the tummy and easy to add vegetables to.",
+   "icmr": true
   },
   {
    "name": "Banana",
@@ -50,7 +52,8 @@
     "Energy",
     "Vitamin B"
    ],
-   "about": "A ready-made soft food. It gives quick energy and potassium, which muscles use, and needs no cooking."
+   "about": "A ready-made soft food. It gives quick energy and potassium, which muscles use, and needs no cooking.",
+   "icmr": true
   },
   {
    "name": "Carrot",
@@ -66,7 +69,8 @@
     "Vitamin A",
     "Fibre"
    ],
-   "about": "The orange colour is beta-carotene, which the body turns into vitamin A for eyes and immunity."
+   "about": "The orange colour is beta-carotene, which the body turns into vitamin A for eyes and immunity.",
+   "icmr": false
   },
   {
    "name": "Sweet potato",
@@ -83,7 +87,8 @@
     "Fibre",
     "Energy"
    ],
-   "about": "Filling and naturally sweet. Orange-fleshed ones are a good source of vitamin A, and the fibre helps with hard stools."
+   "about": "Filling and naturally sweet. Orange-fleshed ones are a good source of vitamin A, and the fibre helps with hard stools.",
+   "icmr": false
   },
   {
    "name": "Curd",
@@ -100,7 +105,8 @@
     "Protein",
     "Probiotics"
    ],
-   "about": "Gives calcium and protein, and live cultures that may be good for the gut. Use plain curd made from pasteurised or boiled milk."
+   "about": "Gives calcium and protein, and live cultures that may be good for the gut. Use plain curd made from pasteurised or boiled milk.",
+   "icmr": false
   },
   {
    "name": "Egg",
@@ -117,7 +123,8 @@
     "Vitamin B12",
     "Healthy fats"
    ],
-   "about": "One of the most complete foods you can offer. It has protein, B12 and choline, which the brain uses as it grows."
+   "about": "One of the most complete foods you can offer. It has protein, B12 and choline, which the brain uses as it grows. ICMR-NIN's sample menus bring this in from 8 months. WHO and NHS say it can start any time from 6 months.",
+   "icmr": true
   },
   {
    "name": "Peanut",
@@ -134,7 +141,8 @@
     "Healthy fats",
     "Vitamin B"
    ],
-   "about": "Energy-dense and rich in protein. Offering smooth peanut early and often is linked with a lower chance of peanut allergy."
+   "about": "Energy-dense and rich in protein. Offering smooth peanut early and often is linked with a lower chance of peanut allergy.",
+   "icmr": true
   },
   {
    "name": "Fish",
@@ -151,7 +159,8 @@
     "Omega-3",
     "Iodine"
    ],
-   "about": "Soft protein, and oily fish bring omega-3 fats that support the brain and eyes. Check carefully for bones."
+   "about": "Soft protein, and oily fish bring omega-3 fats that support the brain and eyes. Check carefully for bones. ICMR-NIN's sample menus bring this in from 8 months. WHO and NHS say it can start any time from 6 months.",
+   "icmr": true
   },
   {
    "name": "Suji",
@@ -167,7 +176,8 @@
     "Energy",
     "Vitamin B"
    ],
-   "about": "A quick-cooking wheat porridge. It is mostly for energy, so stir in dal, curd or nut powder to make it richer."
+   "about": "A quick-cooking wheat porridge. It is mostly for energy, so stir in dal, curd or nut powder to make it richer.",
+   "icmr": false
   },
   {
    "name": "Sesame",
@@ -184,7 +194,8 @@
     "Iron",
     "Healthy fats"
    ],
-   "about": "Tiny seeds with a lot of calcium and iron. Grind them to a fine powder and sprinkle a little on food."
+   "about": "Tiny seeds with a lot of calcium and iron. Grind them to a fine powder and sprinkle a little on food.",
+   "icmr": true
   },
   {
    "name": "Apple",
@@ -200,7 +211,8 @@
     "Fibre",
     "Vitamin C"
    ],
-   "about": "Mild and familiar. Cooked soft it is easy to eat, and its fibre helps keep the tummy moving."
+   "about": "Mild and familiar. Cooked soft it is easy to eat, and its fibre helps keep the tummy moving.",
+   "icmr": true
   },
   {
    "name": "Grapes",
@@ -217,7 +229,8 @@
     "Vitamin K",
     "Energy"
    ],
-   "about": "Juicy and sweet. Always cut them lengthways into quarters, because a whole grape can block a child's airway."
+   "about": "Juicy and sweet. Always cut them lengthways into quarters, because a whole grape can block a child's airway.",
+   "icmr": false
   },
   {
    "name": "Rice",
@@ -232,7 +245,8 @@
    "nutrients": [
     "Energy"
    ],
-   "about": "Easy to digest and rarely causes trouble. On its own it is mostly energy, so pair it with dal, vegetables, egg or meat."
+   "about": "Easy to digest and rarely causes trouble. On its own it is mostly energy, so pair it with dal, vegetables, egg or meat.",
+   "icmr": true
   },
   {
    "name": "Jowar",
@@ -249,7 +263,8 @@
     "Iron",
     "Protein"
    ],
-   "about": "A millet with plenty of fibre and some iron. Makes a good change from rice and wheat."
+   "about": "A millet with plenty of fibre and some iron. Makes a good change from rice and wheat.",
+   "icmr": true
   },
   {
    "name": "Bajra",
@@ -266,7 +281,8 @@
     "Fibre",
     "Protein"
    ],
-   "about": "One of the better millets for iron. It is warming and filling."
+   "about": "One of the better millets for iron. It is warming and filling.",
+   "icmr": true
   },
   {
    "name": "Oats",
@@ -283,7 +299,8 @@
     "Iron",
     "Vitamin B"
    ],
-   "about": "Soft, filling and helpful for constipation. Cooks in minutes and takes fruit well."
+   "about": "Soft, filling and helpful for constipation. Cooks in minutes and takes fruit well.",
+   "icmr": false
   },
   {
    "name": "Wheat",
@@ -300,7 +317,8 @@
     "Fibre",
     "Protein"
    ],
-   "about": "A daily staple with fibre and protein. Wheat is a common allergen, so introduce it on its own first."
+   "about": "A daily staple with fibre and protein. Wheat is a common allergen, so introduce it on its own first.",
+   "icmr": true
   },
   {
    "name": "Poha",
@@ -316,7 +334,8 @@
     "Energy",
     "Iron"
    ],
-   "about": "Flattened rice that softens quickly. Add peas or peanut powder and a squeeze of lemon to help the iron absorb."
+   "about": "Flattened rice that softens quickly. Add peas or peanut powder and a squeeze of lemon to help the iron absorb.",
+   "icmr": true
   },
   {
    "name": "Idli",
@@ -333,7 +352,8 @@
     "Protein",
     "Vitamin B"
    ],
-   "about": "Steamed, soft and fermented, so it is easy to digest. Rice and urad dal together give useful protein."
+   "about": "Steamed, soft and fermented, so it is easy to digest. Rice and urad dal together give useful protein.",
+   "icmr": false
   },
   {
    "name": "Toor dal",
@@ -350,7 +370,8 @@
     "Folate",
     "Fibre"
    ],
-   "about": "The everyday dal. A good plant protein that also brings folate for new blood cells."
+   "about": "The everyday dal. A good plant protein that also brings folate for new blood cells.",
+   "icmr": true
   },
   {
    "name": "Masoor dal",
@@ -367,7 +388,8 @@
     "Iron",
     "Folate"
    ],
-   "about": "Cooks fast and breaks down soft. Gives iron and protein for growth."
+   "about": "Cooks fast and breaks down soft. Gives iron and protein for growth.",
+   "icmr": true
   },
   {
    "name": "Chickpeas",
@@ -384,7 +406,8 @@
     "Fibre",
     "Iron"
    ],
-   "about": "Filling and rich in fibre. Mash them well or make a smooth hummus without added salt."
+   "about": "Filling and rich in fibre. Mash them well or make a smooth hummus without added salt.",
+   "icmr": false
   },
   {
    "name": "Rajma",
@@ -401,7 +424,8 @@
     "Iron",
     "Fibre"
    ],
-   "about": "A hearty bean with iron and protein. Cook it until very soft, and mash it."
+   "about": "A hearty bean with iron and protein. Cook it until very soft, and mash it.",
+   "icmr": true
   },
   {
    "name": "Green peas",
@@ -418,7 +442,8 @@
     "Vitamin C",
     "Fibre"
    ],
-   "about": "Sweet, with more protein than most vegetables. Squash each pea so it is not a choking risk."
+   "about": "Sweet, with more protein than most vegetables. Squash each pea so it is not a choking risk.",
+   "icmr": false
   },
   {
    "name": "Tofu (soya)",
@@ -435,7 +460,8 @@
     "Calcium",
     "Iron"
    ],
-   "about": "Soft protein that needs almost no chewing. Tofu set with calcium is good for bones too."
+   "about": "Soft protein that needs almost no chewing. Tofu set with calcium is good for bones too.",
+   "icmr": false
   },
   {
    "name": "Paneer",
@@ -451,7 +477,8 @@
     "Protein",
     "Calcium"
    ],
-   "about": "Fresh cheese with plenty of protein and calcium. Soft pieces are a great first finger food."
+   "about": "Fresh cheese with plenty of protein and calcium. Soft pieces are a great first finger food.",
+   "icmr": false
   },
   {
    "name": "Cow's milk",
@@ -468,7 +495,8 @@
     "Protein",
     "Vitamin B12"
    ],
-   "about": "Fine in cooking from 6 months, but not as a main drink before 12 months, as it is low in iron."
+   "about": "Fine in cooking from 6 months, but not as a main drink before 12 months, as it is low in iron.",
+   "icmr": false
   },
   {
    "name": "Ghee",
@@ -484,7 +512,8 @@
     "Healthy fats",
     "Energy"
    ],
-   "about": "A small spoon adds energy and helps the body absorb vitamin A from vegetables."
+   "about": "A small spoon adds energy and helps the body absorb vitamin A from vegetables.",
+   "icmr": false
   },
   {
    "name": "Chicken",
@@ -501,7 +530,8 @@
     "Iron",
     "Zinc"
    ],
-   "about": "Meat iron is absorbed much better than plant iron. Also gives zinc for immunity."
+   "about": "Meat iron is absorbed much better than plant iron. Also gives zinc for immunity. ICMR-NIN's sample menus bring this in from 8 months. WHO and NHS say it can start any time from 6 months.",
+   "icmr": true
   },
   {
    "name": "Mutton",
@@ -518,7 +548,8 @@
     "Zinc",
     "Vitamin B12"
    ],
-   "about": "One of the best foods for iron, which babies start to run low on around 6 months."
+   "about": "One of the best foods for iron, which babies start to run low on around 6 months. ICMR-NIN's sample menus bring this in from 8 months. WHO and NHS say it can start any time from 6 months.",
+   "icmr": true
   },
   {
    "name": "Prawns",
@@ -535,7 +566,8 @@
     "Iodine",
     "Vitamin B12"
    ],
-   "about": "Lean protein with iodine and B12. Shellfish is a common allergen, so start with a small amount."
+   "about": "Lean protein with iodine and B12. Shellfish is a common allergen, so start with a small amount.",
+   "icmr": false
   },
   {
    "name": "Almond",
@@ -552,7 +584,8 @@
     "Calcium",
     "Vitamin E"
    ],
-   "about": "Good fats and some calcium. Never whole: use fine powder or a thin smooth butter."
+   "about": "Good fats and some calcium. Never whole: use fine powder or a thin smooth butter.",
+   "icmr": true
   },
   {
    "name": "Cashew",
@@ -569,7 +602,8 @@
     "Iron",
     "Zinc"
    ],
-   "about": "Creamy when ground, with iron and zinc. It makes porridge richer. Never give whole."
+   "about": "Creamy when ground, with iron and zinc. It makes porridge richer. Never give whole.",
+   "icmr": true
   },
   {
    "name": "Walnut",
@@ -585,7 +619,8 @@
     "Healthy fats",
     "Omega-3"
    ],
-   "about": "A plant source of omega-3 fat. Grind it fine before adding to food."
+   "about": "A plant source of omega-3 fat. Grind it fine before adding to food.",
+   "icmr": true
   },
   {
    "name": "Coconut",
@@ -602,7 +637,8 @@
     "Energy",
     "Fibre"
    ],
-   "about": "Adds energy and flavour. Use it finely grated or as milk, not in hard pieces."
+   "about": "Adds energy and flavour. Use it finely grated or as milk, not in hard pieces.",
+   "icmr": true
   },
   {
    "name": "Makhana",
@@ -619,7 +655,8 @@
     "Protein",
     "Magnesium"
    ],
-   "about": "Light puffed lotus seeds. Roast and powder them for porridge. Whole ones are for older children who chew well."
+   "about": "Light puffed lotus seeds. Roast and powder them for porridge. Whole ones are for older children who chew well.",
+   "icmr": false
   },
   {
    "name": "Potato",
@@ -636,7 +673,8 @@
     "Potassium",
     "Vitamin C"
    ],
-   "about": "Soft, mild and filling. Mash with the cooking water or a little milk and ghee."
+   "about": "Soft, mild and filling. Mash with the cooking water or a little milk and ghee.",
+   "icmr": false
   },
   {
    "name": "Yam",
@@ -653,7 +691,8 @@
     "Fibre",
     "Potassium"
    ],
-   "about": "A starchy root that keeps a child full. Cook it right through, as it can itch when undercooked."
+   "about": "A starchy root that keeps a child full. Cook it right through, as it can itch when undercooked.",
+   "icmr": false
   },
   {
    "name": "Pumpkin",
@@ -669,7 +708,8 @@
     "Vitamin A",
     "Fibre"
    ],
-   "about": "Sweet and soft, with beta-carotene for eyes and immunity."
+   "about": "Sweet and soft, with beta-carotene for eyes and immunity.",
+   "icmr": false
   },
   {
    "name": "Bottle gourd",
@@ -685,7 +725,8 @@
     "Water",
     "Fibre"
    ],
-   "about": "Very light and watery, so it is kind to the tummy, especially on hot days."
+   "about": "Very light and watery, so it is kind to the tummy, especially on hot days.",
+   "icmr": true
   },
   {
    "name": "Ridge gourd",
@@ -701,7 +742,8 @@
     "Water",
     "Fibre"
    ],
-   "about": "A mild vegetable that cooks soft in minutes. Peel off the tough ridges first."
+   "about": "A mild vegetable that cooks soft in minutes. Peel off the tough ridges first.",
+   "icmr": true
   },
   {
    "name": "Ash gourd",
@@ -717,7 +759,8 @@
     "Water",
     "Fibre"
    ],
-   "about": "Cooling and very mild. Good mixed into dal or soup."
+   "about": "Cooling and very mild. Good mixed into dal or soup.",
+   "icmr": false
   },
   {
    "name": "Beetroot",
@@ -733,7 +776,8 @@
     "Folate",
     "Fibre"
    ],
-   "about": "Sweet and bright, with folate. Do not be surprised if it turns stool or urine red."
+   "about": "Sweet and bright, with folate. Do not be surprised if it turns stool or urine red.",
+   "icmr": false
   },
   {
    "name": "Spinach",
@@ -750,7 +794,8 @@
     "Vitamin A",
     "Folate"
    ],
-   "about": "Leafy greens bring iron, vitamin A and folate. Cook well and chop very fine."
+   "about": "Leafy greens bring iron, vitamin A and folate. Cook well and chop very fine.",
+   "icmr": true
   },
   {
    "name": "Amaranth leaves",
@@ -767,7 +812,8 @@
     "Iron",
     "Vitamin A"
    ],
-   "about": "Richer in calcium and iron than spinach. A very good everyday green."
+   "about": "Richer in calcium and iron than spinach. A very good everyday green.",
+   "icmr": true
   },
   {
    "name": "Drumstick leaves",
@@ -784,7 +830,8 @@
     "Iron",
     "Vitamin A"
    ],
-   "about": "Small leaves packed with vitamin A, calcium and iron. A pinch in dal goes a long way."
+   "about": "Small leaves packed with vitamin A, calcium and iron. A pinch in dal goes a long way.",
+   "icmr": false
   },
   {
    "name": "Green beans",
@@ -801,7 +848,8 @@
     "Vitamin C",
     "Folate"
    ],
-   "about": "Crisp when raw but soft when cooked through. Whole soft beans are easy to hold."
+   "about": "Crisp when raw but soft when cooked through. Whole soft beans are easy to hold.",
+   "icmr": false
   },
   {
    "name": "Okra",
@@ -817,7 +865,8 @@
     "Fibre",
     "Folate"
    ],
-   "about": "Soft when cooked, with fibre that helps with constipation."
+   "about": "Soft when cooked, with fibre that helps with constipation.",
+   "icmr": false
   },
   {
    "name": "Cauliflower",
@@ -833,7 +882,8 @@
     "Vitamin C",
     "Fibre"
    ],
-   "about": "Mild, with vitamin C. A soft floret is easy for small hands to hold."
+   "about": "Mild, with vitamin C. A soft floret is easy for small hands to hold.",
+   "icmr": false
   },
   {
    "name": "Broccoli",
@@ -850,7 +900,8 @@
     "Folate",
     "Fibre"
    ],
-   "about": "Gives vitamin C, which helps the body take in iron from the same meal."
+   "about": "Gives vitamin C, which helps the body take in iron from the same meal.",
+   "icmr": false
   },
   {
    "name": "Tomato",
@@ -865,7 +916,8 @@
    "nutrients": [
     "Vitamin C"
    ],
-   "about": "Adds tang and vitamin C to dal and grains. It can redden the skin around the mouth, which is usually just the acid."
+   "about": "Adds tang and vitamin C to dal and grains. It can redden the skin around the mouth, which is usually just the acid.",
+   "icmr": false
   },
   {
    "name": "Papaya",
@@ -882,7 +934,8 @@
     "Vitamin A",
     "Fibre"
    ],
-   "about": "Very soft when ripe and well known for easing hard stools."
+   "about": "Very soft when ripe and well known for easing hard stools.",
+   "icmr": true
   },
   {
    "name": "Mango",
@@ -898,7 +951,8 @@
     "Vitamin A",
     "Vitamin C"
    ],
-   "about": "Sweet and soft, with vitamins A and C. Ripe mango needs no sugar at all."
+   "about": "Sweet and soft, with vitamins A and C. Ripe mango needs no sugar at all.",
+   "icmr": true
   },
   {
    "name": "Chikoo",
@@ -914,7 +968,8 @@
     "Energy",
     "Fibre"
    ],
-   "about": "Very sweet and soft, with fibre. Remove every seed."
+   "about": "Very sweet and soft, with fibre. Remove every seed.",
+   "icmr": true
   },
   {
    "name": "Guava",
@@ -930,7 +985,8 @@
     "Vitamin C",
     "Fibre"
    ],
-   "about": "Extremely rich in vitamin C. Take out the hard seeds by sieving the pulp."
+   "about": "Extremely rich in vitamin C. Take out the hard seeds by sieving the pulp.",
+   "icmr": false
   },
   {
    "name": "Custard apple",
@@ -946,7 +1002,8 @@
     "Vitamin C",
     "Energy"
    ],
-   "about": "Creamy and sweet. Pick out all the black seeds before serving."
+   "about": "Creamy and sweet. Pick out all the black seeds before serving.",
+   "icmr": false
   },
   {
    "name": "Orange",
@@ -962,7 +1019,8 @@
     "Vitamin C",
     "Water"
    ],
-   "about": "A good partner for iron foods. Remove seeds and the tough skin around each piece."
+   "about": "A good partner for iron foods. Remove seeds and the tough skin around each piece.",
+   "icmr": true
   },
   {
    "name": "Watermelon",
@@ -978,7 +1036,8 @@
     "Water",
     "Vitamin C"
    ],
-   "about": "Mostly water, which helps on hot days. Take out the seeds."
+   "about": "Mostly water, which helps on hot days. Take out the seeds.",
+   "icmr": true
   },
   {
    "name": "Muskmelon",
@@ -995,7 +1054,8 @@
     "Vitamin A",
     "Vitamin C"
    ],
-   "about": "Soft and hydrating. Orange-fleshed melon also gives vitamin A."
+   "about": "Soft and hydrating. Orange-fleshed melon also gives vitamin A.",
+   "icmr": false
   },
   {
    "name": "Pear",
@@ -1011,7 +1071,8 @@
     "Fibre",
     "Water"
    ],
-   "about": "Gentle and often helps with constipation. Steam it if it is firm."
+   "about": "Gentle and often helps with constipation. Steam it if it is firm.",
+   "icmr": false
   },
   {
    "name": "Avocado",
@@ -1028,7 +1089,8 @@
     "Folate",
     "Potassium"
    ],
-   "about": "Soft, creamy and full of good fats that a growing brain uses. No cooking needed."
+   "about": "Soft, creamy and full of good fats that a growing brain uses. No cooking needed.",
+   "icmr": false
   },
   {
    "name": "Dates",
@@ -1045,7 +1107,8 @@
     "Iron",
     "Fibre"
    ],
-   "about": "A natural sweetener with fibre and some iron. Soak and blend to a paste; the fruit is sticky so avoid chunks."
+   "about": "A natural sweetener with fibre and some iron. Soak and blend to a paste; the fruit is sticky so avoid chunks.",
+   "icmr": false
   },
   {
    "name": "Moong dal",
@@ -1062,7 +1125,8 @@
     "Folate",
     "Iron"
    ],
-   "about": "The easiest dal to digest, so a common first protein."
+   "about": "The easiest dal to digest, so a common first protein.",
+   "icmr": true
   },
   {
    "name": "Urad dal",
@@ -1079,7 +1143,8 @@
     "Iron",
     "Calcium"
    ],
-   "about": "A rich dal with iron and protein, familiar in idli and dosa batter."
+   "about": "A rich dal with iron and protein, familiar in idli and dosa batter.",
+   "icmr": true
   },
   {
    "name": "Horse gram",
@@ -1096,7 +1161,8 @@
     "Iron",
     "Calcium"
    ],
-   "about": "A tough little pulse with plenty of iron. Soak, pressure cook and mash well."
+   "about": "A tough little pulse with plenty of iron. Soak, pressure cook and mash well.",
+   "icmr": false
   },
   {
    "name": "Black-eyed peas",
@@ -1113,7 +1179,8 @@
     "Folate",
     "Fibre"
    ],
-   "about": "Soft, mild beans with folate and fibre."
+   "about": "Soft, mild beans with folate and fibre.",
+   "icmr": true
   },
   {
    "name": "Foxtail millet",
@@ -1130,7 +1197,8 @@
     "Energy",
     "Protein"
    ],
-   "about": "A small millet that cooks soft. Soak it first."
+   "about": "A small millet that cooks soft. Soak it first.",
+   "icmr": false
   },
   {
    "name": "Little millet",
@@ -1146,7 +1214,8 @@
     "Fibre",
     "Energy"
    ],
-   "about": "A tiny grain that works like rice and adds variety."
+   "about": "A tiny grain that works like rice and adds variety.",
+   "icmr": false
   },
   {
    "name": "Barley",
@@ -1162,7 +1231,8 @@
     "Fibre",
     "Energy"
    ],
-   "about": "A soothing grain with lots of fibre. It contains gluten."
+   "about": "A soothing grain with lots of fibre. It contains gluten.",
+   "icmr": false
   },
   {
    "name": "Quinoa",
@@ -1179,7 +1249,8 @@
     "Iron",
     "Fibre"
    ],
-   "about": "A seed cooked like a grain, with more protein than rice. Rinse it well to remove bitterness."
+   "about": "A seed cooked like a grain, with more protein than rice. Rinse it well to remove bitterness.",
+   "icmr": false
   },
   {
    "name": "Dosa",
@@ -1196,7 +1267,8 @@
     "Protein",
     "Vitamin B"
    ],
-   "about": "Fermented rice and dal. Soft pieces are easy to pick up."
+   "about": "Fermented rice and dal. Soft pieces are easy to pick up.",
+   "icmr": false
   },
   {
    "name": "Chapati",
@@ -1212,7 +1284,8 @@
     "Energy",
     "Fibre"
    ],
-   "about": "Everyday flatbread. Soften strips in dal or curd for little gums."
+   "about": "Everyday flatbread. Soften strips in dal or curd for little gums.",
+   "icmr": false
   },
   {
    "name": "Vermicelli",
@@ -1227,7 +1300,8 @@
    "nutrients": [
     "Energy"
    ],
-   "about": "Fine noodles that cook very soft. Mostly energy, so add vegetables or dal."
+   "about": "Fine noodles that cook very soft. Mostly energy, so add vegetables or dal.",
+   "icmr": false
   },
   {
    "name": "Bread",
@@ -1243,7 +1317,8 @@
     "Energy",
     "Vitamin B"
    ],
-   "about": "Handy as toast fingers. Choose lower-salt bread."
+   "about": "Handy as toast fingers. Choose lower-salt bread. The Indian Academy of Pediatrics lists this among foods to hold back on while starting solids.",
+   "icmr": false
   },
   {
    "name": "Pasta",
@@ -1259,7 +1334,8 @@
     "Energy",
     "Vitamin B"
    ],
-   "about": "Soft-cooked shapes are fun to pick up. Serve with vegetables or lentil sauce, without added salt."
+   "about": "Soft-cooked shapes are fun to pick up. Serve with vegetables or lentil sauce, without added salt.",
+   "icmr": false
   },
   {
    "name": "Buttermilk",
@@ -1276,7 +1352,8 @@
     "Water",
     "Probiotics"
    ],
-   "about": "Thin, cooling and lighter than curd. Make it fresh, with no salt for babies."
+   "about": "Thin, cooling and lighter than curd. Make it fresh, with no salt for babies.",
+   "icmr": false
   },
   {
    "name": "Cheese",
@@ -1293,7 +1370,8 @@
     "Protein",
     "Healthy fats"
    ],
-   "about": "Rich in calcium. Choose pasteurised, lower-salt kinds and give only small amounts."
+   "about": "Rich in calcium. Choose pasteurised, lower-salt kinds and give only small amounts. The Indian Academy of Pediatrics lists this among foods to hold back on while starting solids.",
+   "icmr": false
   },
   {
    "name": "Salmon",
@@ -1310,7 +1388,8 @@
     "Vitamin D",
     "Protein"
    ],
-   "about": "An oily fish with omega-3 fats and vitamin D."
+   "about": "An oily fish with omega-3 fats and vitamin D.",
+   "icmr": false
   },
   {
    "name": "Sardine",
@@ -1327,7 +1406,8 @@
     "Calcium",
     "Vitamin D"
    ],
-   "about": "Small oily fish, low in mercury. Mashed soft bones add calcium, but check there are no hard ones."
+   "about": "Small oily fish, low in mercury. Mashed soft bones add calcium, but check there are no hard ones.",
+   "icmr": false
   },
   {
    "name": "Pistachio",
@@ -1344,7 +1424,8 @@
     "Protein",
     "Potassium"
    ],
-   "about": "Good fats and protein. Grind to a fine powder, unsalted."
+   "about": "Good fats and protein. Grind to a fine powder, unsalted.",
+   "icmr": true
   },
   {
    "name": "Flaxseed",
@@ -1360,7 +1441,8 @@
     "Omega-3",
     "Fibre"
    ],
-   "about": "Ground flax gives plant omega-3 and fibre. A small pinch is enough."
+   "about": "Ground flax gives plant omega-3 and fibre. A small pinch is enough.",
+   "icmr": false
   },
   {
    "name": "Pumpkin seeds",
@@ -1377,7 +1459,8 @@
     "Iron",
     "Magnesium"
    ],
-   "about": "Seeds with zinc and iron. Roast without salt and powder finely."
+   "about": "Seeds with zinc and iron. Roast without salt and powder finely.",
+   "icmr": false
   },
   {
    "name": "Chia seeds",
@@ -1394,7 +1477,8 @@
     "Omega-3",
     "Calcium"
    ],
-   "about": "Swell into a soft gel. Always soak first, never give dry."
+   "about": "Swell into a soft gel. Always soak first, never give dry.",
+   "icmr": false
   },
   {
    "name": "Strawberry",
@@ -1409,7 +1493,8 @@
    "nutrients": [
     "Vitamin C"
    ],
-   "about": "Bright and rich in vitamin C. Mash or cut; do not serve small ones whole."
+   "about": "Bright and rich in vitamin C. Mash or cut; do not serve small ones whole.",
+   "icmr": false
   },
   {
    "name": "Blueberry",
@@ -1425,7 +1510,8 @@
     "Vitamin C",
     "Fibre"
    ],
-   "about": "Small and sweet. Flatten each berry before serving."
+   "about": "Small and sweet. Flatten each berry before serving.",
+   "icmr": false
   },
   {
    "name": "Kiwi",
@@ -1441,7 +1527,8 @@
     "Vitamin C",
     "Fibre"
    ],
-   "about": "Loaded with vitamin C and helpful for hard stools."
+   "about": "Loaded with vitamin C and helpful for hard stools.",
+   "icmr": false
   },
   {
    "name": "Pineapple",
@@ -1456,7 +1543,8 @@
    "nutrients": [
     "Vitamin C"
    ],
-   "about": "Tangy and juicy. The core is hard, so leave it out."
+   "about": "Tangy and juicy. The core is hard, so leave it out.",
+   "icmr": false
   },
   {
    "name": "Jackfruit",
@@ -1473,7 +1561,8 @@
     "Vitamin B",
     "Fibre"
    ],
-   "about": "Sweet and filling. Remove seeds and cut the fibrous bulbs small."
+   "about": "Sweet and filling. Remove seeds and cut the fibrous bulbs small.",
+   "icmr": false
   },
   {
    "name": "Peach",
@@ -1489,7 +1578,8 @@
     "Vitamin C",
     "Water"
    ],
-   "about": "Soft and juicy when ripe. Remove the stone and skin."
+   "about": "Soft and juicy when ripe. Remove the stone and skin.",
+   "icmr": false
   },
   {
    "name": "Plum",
@@ -1505,7 +1595,8 @@
     "Fibre",
     "Vitamin C"
    ],
-   "about": "Helps with constipation. Ripe or stewed, without the stone."
+   "about": "Helps with constipation. Ripe or stewed, without the stone.",
+   "icmr": false
   },
   {
    "name": "Fig",
@@ -1521,7 +1612,8 @@
     "Fibre",
     "Calcium"
    ],
-   "about": "Soft fig gives fibre and a little calcium."
+   "about": "Soft fig gives fibre and a little calcium.",
+   "icmr": false
   },
   {
    "name": "Pomegranate",
@@ -1537,7 +1629,8 @@
     "Vitamin C",
     "Fibre"
    ],
-   "about": "The whole seeds are a choking risk for babies, so mash and strain them."
+   "about": "The whole seeds are a choking risk for babies, so mash and strain them.",
+   "icmr": false
   },
   {
    "name": "Amla",
@@ -1552,7 +1645,8 @@
    "nutrients": [
     "Vitamin C"
    ],
-   "about": "One of the richest fruits in vitamin C. Very sour, so cook it and mix a little into food."
+   "about": "One of the richest fruits in vitamin C. Very sour, so cook it and mix a little into food.",
+   "icmr": false
   },
   {
    "name": "Cucumber",
@@ -1567,7 +1661,8 @@
    "nutrients": [
     "Water"
    ],
-   "about": "Mostly water and cooling. Grate it, or give a long soft peeled stick under watch."
+   "about": "Mostly water and cooling. Grate it, or give a long soft peeled stick under watch.",
+   "icmr": false
   },
   {
    "name": "Brinjal",
@@ -1582,7 +1677,8 @@
    "nutrients": [
     "Fibre"
    ],
-   "about": "Turns very soft when cooked, and takes on the flavour of dal well."
+   "about": "Turns very soft when cooked, and takes on the flavour of dal well.",
+   "icmr": false
   },
   {
    "name": "Ivy gourd",
@@ -1598,7 +1694,8 @@
     "Fibre",
     "Vitamin A"
    ],
-   "about": "A small gourd. Cook it through and chop finely."
+   "about": "A small gourd. Cook it through and chop finely.",
+   "icmr": true
   },
   {
    "name": "Cluster beans",
@@ -1615,7 +1712,8 @@
     "Calcium",
     "Iron"
    ],
-   "about": "A fibre-rich bean with some calcium and iron. Remove strings and cook very soft."
+   "about": "A fibre-rich bean with some calcium and iron. Remove strings and cook very soft.",
+   "icmr": false
   },
   {
    "name": "Colocasia",
@@ -1631,7 +1729,8 @@
     "Energy",
     "Fibre"
    ],
-   "about": "A soft, starchy root. Cook it fully to stop any itch."
+   "about": "A soft, starchy root. Cook it fully to stop any itch.",
+   "icmr": false
   },
   {
    "name": "Raw banana",
@@ -1648,7 +1747,8 @@
     "Fibre",
     "Potassium"
    ],
-   "about": "Starchy green banana, often used when stools are loose. Cook until soft."
+   "about": "Starchy green banana, often used when stools are loose. Cook until soft.",
+   "icmr": false
   },
   {
    "name": "Cabbage",
@@ -1665,7 +1765,8 @@
     "Vitamin K",
     "Fibre"
    ],
-   "about": "Cheap and full of vitamin C. Shred finely and cook soft."
+   "about": "Cheap and full of vitamin C. Shred finely and cook soft.",
+   "icmr": false
   },
   {
    "name": "Radish",
@@ -1681,7 +1782,8 @@
     "Vitamin C",
     "Water"
    ],
-   "about": "A sharp root that turns mild when cooked."
+   "about": "A sharp root that turns mild when cooked.",
+   "icmr": false
   },
   {
    "name": "Capsicum",
@@ -1697,7 +1799,8 @@
     "Vitamin C",
     "Vitamin A"
    ],
-   "about": "Very high in vitamin C. Roast and peel it for a soft, sweet taste."
+   "about": "Very high in vitamin C. Roast and peel it for a soft, sweet taste.",
+   "icmr": false
   },
   {
    "name": "Zucchini",
@@ -1713,7 +1816,8 @@
     "Water",
     "Vitamin C"
    ],
-   "about": "Mild and quick to cook. Soft sticks are easy to hold."
+   "about": "Mild and quick to cook. Soft sticks are easy to hold.",
+   "icmr": false
   },
   {
    "name": "Fenugreek leaves",
@@ -1730,7 +1834,663 @@
     "Calcium",
     "Vitamin A"
    ],
-   "about": "A slightly bitter green with iron and calcium. Mix a little into dal or roti dough."
+   "about": "A slightly bitter green with iron and calcium. Mix a little into dal or roti dough.",
+   "icmr": true
+  },
+  {
+   "name": "Chana dal",
+   "local": "Senaga pappu",
+   "prep": "Soak, cook very soft and mash into a thick dal.",
+   "older": "Soft dal with rice or roti.",
+   "allergen": "Pulses",
+   "choking": "",
+   "group": "Pulses",
+   "minMonths": 6,
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Calcium",
+    "Fibre"
+   ],
+   "about": "Split Bengal gram. It gives protein for growth, iron for blood and fibre that keeps the tummy moving.",
+   "icmr": true
+  },
+  {
+   "name": "Moth bean",
+   "local": "Matki",
+   "prep": "Soak, sprout if you like, then cook until it mashes easily.",
+   "older": "Soft, flattened beans in khichdi.",
+   "allergen": "Pulses",
+   "choking": "Whole firm beans",
+   "group": "Pulses",
+   "minMonths": 8,
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Calcium",
+    "Fibre"
+   ],
+   "about": "A small brown bean with plenty of protein, iron and calcium. Cook it really soft.",
+   "icmr": false
+  },
+  {
+   "name": "Dry peas",
+   "local": "Endu batani",
+   "prep": "Soak overnight, cook very soft and mash.",
+   "older": "Flattened soft peas.",
+   "allergen": "Pulses",
+   "choking": "Whole peas",
+   "group": "Pulses",
+   "minMonths": 8,
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Calcium",
+    "Fibre"
+   ],
+   "about": "Dried peas are filling and give protein, iron and fibre.",
+   "icmr": false
+  },
+  {
+   "name": "Field beans",
+   "local": "Chikkudu",
+   "prep": "Remove strings and tough skins, cook very soft and mash.",
+   "older": "Small soft pieces.",
+   "allergen": "Pulses",
+   "choking": "Strings and whole seeds",
+   "group": "Vegetables",
+   "minMonths": 8,
+   "emoji": "🍅",
+   "nutrients": [
+    "Protein",
+    "Calcium",
+    "Fibre"
+   ],
+   "about": "Tender broad field beans give protein, calcium and fibre.",
+   "icmr": false
+  },
+  {
+   "name": "Maize",
+   "local": "Mokka jonna",
+   "prep": "Cook fine maize flour into a soft porridge, or blend tender corn and sieve off the skins.",
+   "older": "Soft corn mashed into food.",
+   "allergen": "",
+   "choking": "Whole kernels",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Protein",
+    "Fibre"
+   ],
+   "about": "A sweet, filling grain that gives energy and fibre. Skins and whole kernels are hard to manage, so blend or sieve it.",
+   "icmr": true
+  },
+  {
+   "name": "Daliya",
+   "local": "Godhuma rava",
+   "prep": "Cook broken wheat with extra water until very soft.",
+   "older": "Vegetable daliya with a little ghee.",
+   "allergen": "Wheat (gluten)",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Fibre"
+   ],
+   "about": "Broken wheat keeps more of the grain than fine rava, so it brings fibre and some iron.",
+   "icmr": false
+  },
+  {
+   "name": "Kodo millet",
+   "local": "Arikalu",
+   "prep": "Wash well, soak and cook into a soft porridge.",
+   "older": "Soft millet khichdi with dal.",
+   "allergen": "",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 8,
+   "emoji": "🌾",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Fibre"
+   ],
+   "about": "A small millet with fibre and some iron. Clean and wash it well before cooking.",
+   "icmr": false
+  },
+  {
+   "name": "Barnyard millet",
+   "local": "Udalu",
+   "prep": "Wash, soak and cook into a soft porridge.",
+   "older": "Soft millet khichdi or upma.",
+   "allergen": "",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 8,
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy"
+   ],
+   "about": "A light millet that cooks quickly and makes a soft porridge.",
+   "icmr": false
+  },
+  {
+   "name": "Amaranth seed",
+   "local": "Rajgira",
+   "prep": "Grind roasted seeds to flour and cook into porridge.",
+   "older": "Porridge mixed with mashed fruit.",
+   "allergen": "",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 8,
+   "emoji": "🌾",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Calcium",
+    "Fibre"
+   ],
+   "about": "Tiny seeds that are rich in iron, calcium and protein for their size.",
+   "icmr": false
+  },
+  {
+   "name": "Red rice",
+   "local": "Erra biyyam",
+   "prep": "Cook very soft with extra water and mash.",
+   "older": "Soft rice with dal or curd.",
+   "allergen": "",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Protein",
+    "Fibre"
+   ],
+   "about": "Rice that keeps its red bran, so it has more fibre than white rice. It needs longer cooking.",
+   "icmr": false
+  },
+  {
+   "name": "Curd rice",
+   "local": "Perugu annam",
+   "prep": "Mash soft rice with fresh plain curd. No salt, no tempering.",
+   "older": "Add finely grated cooked carrot.",
+   "allergen": "Milk",
+   "choking": "",
+   "group": "Dishes",
+   "minMonths": 8,
+   "emoji": "🍲",
+   "nutrients": [
+    "Protein",
+    "Calcium"
+   ],
+   "about": "Cool and gentle on the tummy. Curd adds protein, calcium and friendly bacteria.",
+   "icmr": false
+  },
+  {
+   "name": "Dal rice",
+   "local": "Pappu annam",
+   "prep": "Mash well-cooked rice and dal with a little ghee. No salt.",
+   "older": "Add soft vegetables.",
+   "allergen": "Pulses",
+   "choking": "",
+   "group": "Dishes",
+   "minMonths": 6,
+   "emoji": "🍲",
+   "nutrients": [
+    "Protein",
+    "Iron"
+   ],
+   "about": "The everyday Indian first meal. Grain and dal together give better protein than either alone.",
+   "icmr": false
+  },
+  {
+   "name": "Vegetable khichdi",
+   "local": "Kura khichdi",
+   "prep": "Cook rice, dal and a soft vegetable until mushy. A little ghee, no salt.",
+   "older": "Lumpier, with greens.",
+   "allergen": "Pulses",
+   "choking": "",
+   "group": "Dishes",
+   "minMonths": 6,
+   "emoji": "🍲",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Fibre"
+   ],
+   "about": "One pot with grain, dal and vegetables, so a single bowl covers a lot.",
+   "icmr": false
+  },
+  {
+   "name": "Upma",
+   "local": "Upma",
+   "prep": "Cook rava very soft and moist with no salt or chilli. Leave out nuts and whole dals.",
+   "older": "Add soft grated vegetables.",
+   "allergen": "Wheat (gluten)",
+   "choking": "Whole nuts, peanuts and dry lumps",
+   "group": "Dishes",
+   "minMonths": 8,
+   "emoji": "🍲",
+   "nutrients": [
+    "Energy"
+   ],
+   "about": "Soft, warm and quick to make. Keep it moist so it is easy to swallow.",
+   "icmr": false
+  },
+  {
+   "name": "Pongal",
+   "local": "Pongali",
+   "prep": "Cook rice and moong dal very soft with ghee. Leave out whole pepper, cashew and salt.",
+   "older": "The same, a little thicker.",
+   "allergen": "Pulses",
+   "choking": "Whole pepper and cashew",
+   "group": "Dishes",
+   "minMonths": 8,
+   "emoji": "🍲",
+   "nutrients": [
+    "Protein",
+    "Energy"
+   ],
+   "about": "Rice and moong cooked soft with ghee. It is easy to digest and gives energy.",
+   "icmr": false
+  },
+  {
+   "name": "Uttapam",
+   "local": "Uttapam",
+   "prep": "Make it thick and soft, with no salt. Offer soft strips.",
+   "older": "Top with finely chopped cooked vegetables.",
+   "allergen": "Pulses",
+   "choking": "Crisp edges",
+   "group": "Dishes",
+   "minMonths": 9,
+   "emoji": "🍲",
+   "nutrients": [
+    "Protein"
+   ],
+   "about": "A soft fermented pancake of rice and urad dal that a baby can hold.",
+   "icmr": false
+  },
+  {
+   "name": "Idiyappam",
+   "local": "Idiyappam",
+   "prep": "Steam, then chop and moisten with milk used in cooking, dal or coconut milk. No sugar.",
+   "older": "Short soft strands.",
+   "allergen": "",
+   "choking": "Long clumped strands",
+   "group": "Dishes",
+   "minMonths": 8,
+   "emoji": "🍲",
+   "nutrients": [
+    "Energy"
+   ],
+   "about": "Steamed rice strings, soft and light. Chop them short.",
+   "icmr": false
+  },
+  {
+   "name": "Soft paratha",
+   "local": "Paratha",
+   "prep": "Make it thin and soft with ghee and no salt. Soak pieces in curd or dal.",
+   "older": "Stuffed with mashed potato or greens.",
+   "allergen": "Wheat (gluten)",
+   "choking": "Dry or thick pieces",
+   "group": "Dishes",
+   "minMonths": 10,
+   "emoji": "🍲",
+   "nutrients": [
+    "Energy",
+    "Fibre"
+   ],
+   "about": "Soft flatbread for practising with fingers. Stuffing it with vegetables adds more goodness.",
+   "icmr": false
+  },
+  {
+   "name": "Sattu",
+   "local": "Sattu",
+   "prep": "Stir roasted gram flour into a thick porridge. Never give the dry powder.",
+   "older": "Porridge with mashed fruit.",
+   "allergen": "Pulses",
+   "choking": "Dry powder",
+   "group": "Dishes",
+   "minMonths": 8,
+   "emoji": "🍲",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Fibre"
+   ],
+   "about": "Roasted gram flour that turns into porridge fast. It gives protein and iron.",
+   "icmr": false
+  },
+  {
+   "name": "Malabar spinach",
+   "local": "Bachali kura",
+   "prep": "Wash well, cook soft and blend or chop very finely.",
+   "older": "Chopped into dal.",
+   "allergen": "",
+   "choking": "",
+   "group": "Vegetables",
+   "minMonths": 8,
+   "emoji": "🍅",
+   "nutrients": [
+    "Iron",
+    "Calcium",
+    "Vitamin C"
+   ],
+   "about": "A soft, thick-leaved green with iron, calcium and vitamin C.",
+   "icmr": true
+  },
+  {
+   "name": "Gongura",
+   "local": "Gongura",
+   "prep": "Cook a few leaves into dal. No salt or chilli, and never as pickle.",
+   "older": "A little in dal.",
+   "allergen": "",
+   "choking": "",
+   "group": "Vegetables",
+   "minMonths": 8,
+   "emoji": "🍅",
+   "nutrients": [
+    "Iron",
+    "Calcium",
+    "Vitamin C"
+   ],
+   "about": "Sour sorrel leaves, rich in iron. Use a little in plain dal. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
+   "icmr": false
+  },
+  {
+   "name": "Mint",
+   "local": "Pudina",
+   "prep": "Chop very finely into food as flavouring.",
+   "older": "A few leaves in curd or khichdi.",
+   "allergen": "",
+   "choking": "Whole leaves",
+   "group": "Vegetables",
+   "minMonths": 8,
+   "emoji": "🍅",
+   "nutrients": [
+    "Flavour"
+   ],
+   "about": "A herb for fresh flavour without salt. A little is enough.",
+   "icmr": true
+  },
+  {
+   "name": "Coriander leaves",
+   "local": "Kothimeera",
+   "prep": "Chop very finely and cook into food.",
+   "older": "Sprinkle into dal or khichdi.",
+   "allergen": "",
+   "choking": "Whole leaves and stems",
+   "group": "Vegetables",
+   "minMonths": 8,
+   "emoji": "🍅",
+   "nutrients": [
+    "Flavour"
+   ],
+   "about": "Adds taste without salt. Used in small amounts.",
+   "icmr": false
+  },
+  {
+   "name": "Colocasia leaves",
+   "local": "Chama aakulu",
+   "prep": "Use young leaves and cook thoroughly until completely soft. Never give them raw.",
+   "older": "Cooked into dal.",
+   "allergen": "",
+   "choking": "Fibrous stems",
+   "group": "Vegetables",
+   "minMonths": 9,
+   "emoji": "🍅",
+   "nutrients": [
+    "Iron",
+    "Calcium",
+    "Vitamin C"
+   ],
+   "about": "Iron and calcium-rich leaves. Raw ones itch the mouth and throat, so cook them well.",
+   "icmr": true
+  },
+  {
+   "name": "Snake gourd",
+   "local": "Potlakaya",
+   "prep": "Peel, remove seeds, cook soft and mash.",
+   "older": "Soft small pieces.",
+   "allergen": "",
+   "choking": "Seeds and skin",
+   "group": "Vegetables",
+   "minMonths": 7,
+   "emoji": "🍅",
+   "nutrients": [
+    "Fibre"
+   ],
+   "about": "A mild, watery gourd that is gentle and cooks soft.",
+   "icmr": false
+  },
+  {
+   "name": "Knol khol",
+   "local": "Navalkol",
+   "prep": "Peel, cook until very soft and mash.",
+   "older": "Soft small cubes, flattened.",
+   "allergen": "",
+   "choking": "",
+   "group": "Vegetables",
+   "minMonths": 8,
+   "emoji": "🍅",
+   "nutrients": [
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "A mild vegetable in the cabbage family with good vitamin C.",
+   "icmr": false
+  },
+  {
+   "name": "Broad beans",
+   "local": "Pedda chikkudu",
+   "prep": "Cook very soft, remove the skins and mash.",
+   "older": "Flattened soft beans.",
+   "allergen": "",
+   "choking": "Whole beans and skins",
+   "group": "Vegetables",
+   "minMonths": 8,
+   "emoji": "🍅",
+   "nutrients": [
+    "Protein",
+    "Calcium",
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "Big green beans with protein, calcium and fibre.",
+   "icmr": false
+  },
+  {
+   "name": "Sweet lime",
+   "local": "Battayi",
+   "prep": "Remove every seed and the white skin, and give the soft pulp, not just juice.",
+   "older": "Small pieces without membrane.",
+   "allergen": "",
+   "choking": "Seeds and membrane",
+   "group": "Fruits",
+   "minMonths": 8,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C"
+   ],
+   "about": "A mild citrus. Vitamin C helps the body take in iron from dal and greens.",
+   "icmr": false
+  },
+  {
+   "name": "Jamun",
+   "local": "Neredu",
+   "prep": "Remove the stone and mash the ripe pulp.",
+   "older": "Stoned, cut into small pieces.",
+   "allergen": "",
+   "choking": "Stone and whole fruit",
+   "group": "Fruits",
+   "minMonths": 9,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "A dark summer fruit with vitamin C and fibre. It stains, so use a bib. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
+   "icmr": false
+  },
+  {
+   "name": "Indian jujube",
+   "local": "Regi pandu",
+   "prep": "Peel a very ripe fruit, remove the stone and mash.",
+   "older": "Small soft pieces.",
+   "allergen": "",
+   "choking": "Stone, skin and whole fruit",
+   "group": "Fruits",
+   "minMonths": 10,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C",
+    "Calcium",
+    "Fibre"
+   ],
+   "about": "Ber, or regi pandu, is rich in vitamin C. Never give it whole. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
+   "icmr": false
+  },
+  {
+   "name": "Litchi",
+   "local": "Litchi",
+   "prep": "Peel, remove the seed and mash or shred.",
+   "older": "Thin strips, never whole.",
+   "allergen": "",
+   "choking": "Whole fruit and seed",
+   "group": "Fruits",
+   "minMonths": 9,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C"
+   ],
+   "about": "Juicy and rich in vitamin C. Give ripe fruit along with a meal, not on an empty stomach. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
+   "icmr": false
+  },
+  {
+   "name": "Wood apple",
+   "local": "Velaga pandu",
+   "prep": "Scoop ripe pulp, strain out the seeds and fibres.",
+   "older": "The same, mixed into curd.",
+   "allergen": "",
+   "choking": "Seeds and fibres",
+   "group": "Fruits",
+   "minMonths": 9,
+   "emoji": "🍓",
+   "nutrients": [
+    "Calcium",
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "A sour-sweet pulp with fibre and calcium. No jaggery for babies. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
+   "icmr": false
+  },
+  {
+   "name": "Tender coconut flesh",
+   "local": "Lethakobbari",
+   "prep": "Blend or mash the soft white flesh.",
+   "older": "Thin soft strips.",
+   "allergen": "",
+   "choking": "Firm slippery pieces",
+   "group": "Fruits",
+   "minMonths": 8,
+   "emoji": "🍓",
+   "nutrients": [
+    "Energy"
+   ],
+   "about": "The soft malai inside a tender coconut gives energy and healthy fat.",
+   "icmr": false
+  },
+  {
+   "name": "Raisins",
+   "local": "Kismis",
+   "prep": "Soak until plump, then blend into a paste.",
+   "older": "Finely chopped, never whole.",
+   "allergen": "",
+   "choking": "Whole raisins",
+   "group": "Fruits",
+   "minMonths": 9,
+   "emoji": "🍓",
+   "nutrients": [
+    "Iron",
+    "Calcium",
+    "Fibre"
+   ],
+   "about": "Sweet and iron-rich. Use a little as a paste instead of sugar.",
+   "icmr": false
+  },
+  {
+   "name": "Raw papaya",
+   "local": "Boppayi kaya",
+   "prep": "Peel, remove seeds and cook until completely soft.",
+   "older": "Soft mashed pieces.",
+   "allergen": "",
+   "choking": "Firm pieces",
+   "group": "Vegetables",
+   "minMonths": 9,
+   "emoji": "🍅",
+   "nutrients": [
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "Cooked like a vegetable. It turns soft and mild. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
+   "icmr": false
+  },
+  {
+   "name": "Rohu",
+   "local": "Rohu",
+   "prep": "Cook through, then pick out every bone with your fingers and mash.",
+   "older": "Soft flakes.",
+   "allergen": "Fish",
+   "choking": "Fine bones",
+   "group": "Protein",
+   "minMonths": 8,
+   "emoji": "🦐",
+   "nutrients": [
+    "Protein"
+   ],
+   "about": "A common river fish with good protein. Its fine bones need careful picking.",
+   "icmr": false
+  },
+  {
+   "name": "Catla",
+   "local": "Botchee",
+   "prep": "Cook through, remove every bone and mash.",
+   "older": "Soft flakes.",
+   "allergen": "Fish",
+   "choking": "Fine bones",
+   "group": "Protein",
+   "minMonths": 8,
+   "emoji": "🦐",
+   "nutrients": [
+    "Protein"
+   ],
+   "about": "A soft freshwater fish that gives protein. Check for bones twice.",
+   "icmr": false
+  },
+  {
+   "name": "Crab",
+   "local": "Peethalu",
+   "prep": "Cook thoroughly and mash only the meat, checking for shell.",
+   "older": "Finely shredded meat.",
+   "allergen": "Shellfish",
+   "choking": "Shell pieces",
+   "group": "Protein",
+   "minMonths": 9,
+   "emoji": "🦐",
+   "nutrients": [
+    "Protein",
+    "Calcium"
+   ],
+   "about": "Soft crab meat gives protein and calcium. It is a common allergen, so start small. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
+   "icmr": false
   }
  ],
  "play": [

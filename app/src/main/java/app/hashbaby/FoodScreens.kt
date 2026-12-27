@@ -90,6 +90,8 @@ fun FoodScreen(food: Food, age: Age, tried: Boolean, toggleTried: () -> Unit, ba
             }
         }
         item { Heading(food.name, listOf(food.local, food.group, "from ${food.minMonths} months").filter { it.isNotEmpty() }.joinToString("  ·  ")) }
+        if (food.icmr) item { Text("Named in ICMR-NIN's infant feeding guidance", style = MaterialTheme.typography.labelLarge,
+            color = MaterialTheme.colorScheme.secondary) }
         item {
             Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = Edge),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)) { food.nutrients.forEach { Chip(it) } }

@@ -24,7 +24,7 @@ fun loadContent(context: Context): Content {
         root.getJSONArray("foods").map {
             Food(it.getString("name"), it.getString("local"), it.getInt("minMonths"), it.getString("prep"),
                 it.getString("older"), it.getString("allergen"), it.getString("choking"),
-                it.getString("group"), it.getString("emoji"), it.getString("about"), it.strings("nutrients"))
+                it.getString("group"), it.getString("emoji"), it.getString("about"), it.strings("nutrients"), it.optBoolean("icmr"))
         },
         root.getJSONArray("play").map {
             Play(it.getInt("minMonths"), it.getInt("maxMonths"), it.getString("kind"), it.getString("title"),
