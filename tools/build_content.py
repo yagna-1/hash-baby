@@ -38,6 +38,8 @@ for m in c["mistakes"]:
 c["guide"]=GUIDE
 unknown=[n for n in ICMR if n not in {f["name"] for f in c["foods"]}]
 if unknown: sys.exit(f"ICMR list has unknown foods {unknown}")
-c["version"]="0.4"; c["journey"]=STAGES; c["cry"]=CRY
+for f in c["foods"]:
+    if f["name"] in ("Raw papaya","Wood apple"): f["emoji"]="🧺"  # no photo: a basket, not a wrong fruit
+c["version"]="0.5"; c["journey"]=STAGES; c["cry"]=CRY
 json.dump(c,open(P,"w"),ensure_ascii=False,indent=1)
 print(len(c["foods"]),"foods",len(c["play"]),"play",len(STAGES),"stages")

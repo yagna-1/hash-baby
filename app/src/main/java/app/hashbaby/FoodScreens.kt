@@ -119,7 +119,7 @@ fun FoodScreen(food: Food, age: Age, tried: Boolean, toggleTried: () -> Unit, ba
         item { Section("How to serve") }
         item {
             Block(color = Pastel.green) {
-                Text(if (food.minMonths < 9) "${food.minMonths} to 8 months" else "Getting started",
+                Text(when { food.minMonths < 8 -> "${food.minMonths} to 8 months"; food.minMonths == 8 -> "At 8 months"; else -> "Getting started" },
                     style = MaterialTheme.typography.titleMedium)
                 if (age.months >= food.minMonths && age.months < 9) ForNow()
                 Text(food.prep)

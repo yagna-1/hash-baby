@@ -79,6 +79,7 @@ class ScreenshotTest {
         shot("diary-logged")
     }
 
+    @Config(qualifiers = TALL)
     @Test fun growthAndReactionsShowInTheDailyLog() {
         val saved = Diary().react("Egg", "A few red spots around the mouth", today.toEpochDay() - 3)
             .measure(today.toEpochDay() - 30, 7.6, 66.0).measure(today.toEpochDay(), 8.2, 68.5)

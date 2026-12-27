@@ -1,5 +1,5 @@
 {
- "version": "0.4",
+ "version": "0.5",
  "foods": [
   {
    "name": "Ragi porridge",
@@ -2655,7 +2655,7 @@
    "choking": "Seeds and fibres",
    "group": "Fruits",
    "minMonths": 12,
-   "emoji": "🍓",
+   "emoji": "🧺",
    "nutrients": [
     "Calcium",
     "Vitamin C",
@@ -2713,7 +2713,7 @@
    "choking": "Firm pieces",
    "group": "Vegetables",
    "minMonths": 12,
-   "emoji": "🍅",
+   "emoji": "🧺",
    "nutrients": [
     "Vitamin C",
     "Fibre"
@@ -3194,8 +3194,8 @@
   },
   {
    "mistake": "Delaying egg and peanut",
-   "why": "Delay may raise allergy risk.",
-   "fix": "Offer from about 6 months in safe forms. See a doctor first if there is eczema or allergy.",
+   "why": "Putting them off for a long time may raise the risk of allergy.",
+   "fix": "Offer smooth peanut from about 6 months and well-cooked egg from 8 months, without further delay. See a doctor first if there is eczema or allergy.",
    "min": 5,
    "max": 11
   },
