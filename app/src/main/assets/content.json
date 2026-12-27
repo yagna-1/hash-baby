@@ -9,7 +9,9 @@
    "prep": "Cook into a thick, smooth porridge. No salt, sugar or jaggery.",
    "older": "Thicker porridge or soft ragi pancake strips.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Grains",
+   "emoji": "🌾"
   },
   {
    "name": "Rice and moong dal khichdi",
@@ -18,7 +20,9 @@
    "prep": "Cook very soft and mash well. No salt.",
    "older": "Leave soft lumps.",
    "allergen": "Pulses",
-   "choking": ""
+   "choking": "",
+   "group": "Grains",
+   "emoji": "🌾"
   },
   {
    "name": "Banana",
@@ -27,7 +31,9 @@
    "prep": "Mash until smooth.",
    "older": "Soft finger-length strips.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Fruits",
+   "emoji": "🍌"
   },
   {
    "name": "Carrot",
@@ -36,7 +42,9 @@
    "prep": "Steam until very soft, then mash.",
    "older": "Soft cooked sticks. Never raw chunks.",
    "allergen": "",
-   "choking": "Raw or hard carrot"
+   "choking": "Raw or hard carrot",
+   "group": "Vegetables",
+   "emoji": "🥕"
   },
   {
    "name": "Sweet potato",
@@ -45,7 +53,9 @@
    "prep": "Steam until soft, then mash.",
    "older": "Soft wedges with skin removed.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🍠"
   },
   {
    "name": "Curd",
@@ -54,7 +64,9 @@
    "prep": "Plain, pasteurised, full-fat. Nothing added.",
    "older": "Mix with soft rice.",
    "allergen": "Milk",
-   "choking": ""
+   "choking": "",
+   "group": "Dairy",
+   "emoji": "🥣"
   },
   {
    "name": "Egg",
@@ -63,7 +75,9 @@
    "prep": "Cook until white and yolk are solid, then mash.",
    "older": "Strips of well cooked omelette, no salt.",
    "allergen": "Egg",
-   "choking": ""
+   "choking": "",
+   "group": "Protein",
+   "emoji": "🥚"
   },
   {
    "name": "Peanut",
@@ -72,7 +86,9 @@
    "prep": "Stir a little fine powder or thinned smooth paste into food.",
    "older": "Thin spread on soft food. Never a spoonful on its own.",
    "allergen": "Peanut",
-   "choking": "Whole or chopped nuts, and thick paste"
+   "choking": "Whole or chopped nuts, and thick paste",
+   "group": "Nuts & seeds",
+   "emoji": "🥜"
   },
   {
    "name": "Fish",
@@ -81,7 +97,9 @@
    "prep": "Cook fully, remove every bone, flake and mash.",
    "older": "Soft boneless flakes.",
    "allergen": "Fish",
-   "choking": "Bones"
+   "choking": "Bones",
+   "group": "Protein",
+   "emoji": "🐟"
   },
   {
    "name": "Suji",
@@ -90,7 +108,9 @@
    "prep": "Cook into a soft, smooth porridge. No sugar.",
    "older": "Soft upma without salt or whole nuts.",
    "allergen": "Wheat (gluten)",
-   "choking": ""
+   "choking": "",
+   "group": "Grains",
+   "emoji": "🌾"
   },
   {
    "name": "Sesame",
@@ -99,7 +119,9 @@
    "prep": "Grind finely and stir into food.",
    "older": "Ground into soft foods.",
    "allergen": "Sesame",
-   "choking": ""
+   "choking": "",
+   "group": "Nuts & seeds",
+   "emoji": "🌰"
   },
   {
    "name": "Apple",
@@ -108,7 +130,9 @@
    "prep": "Cook until soft, then mash.",
    "older": "Grated or very thin slices.",
    "allergen": "",
-   "choking": "Raw chunks"
+   "choking": "Raw chunks",
+   "group": "Fruits",
+   "emoji": "🍎"
   },
   {
    "name": "Grapes",
@@ -117,7 +141,9 @@
    "prep": "Remove seeds and skin, then mash.",
    "older": "Quarter lengthways.",
    "allergen": "",
-   "choking": "Whole grapes"
+   "choking": "Whole grapes",
+   "group": "Fruits",
+   "emoji": "🍇"
   },
   {
    "name": "Rice",
@@ -126,7 +152,9 @@
    "prep": "Cook into a soft, thick porridge. No salt or sugar.",
    "older": "Soft rice with dal or curd.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Grains",
+   "emoji": "🍚"
   },
   {
    "name": "Jowar",
@@ -135,7 +163,9 @@
    "prep": "Cook into a soft, thick porridge. No salt or sugar.",
    "older": "Soft porridge or soaked roti pieces.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Grains",
+   "emoji": "🌾"
   },
   {
    "name": "Bajra",
@@ -144,7 +174,9 @@
    "prep": "Cook into a soft, thick porridge. No salt or sugar.",
    "older": "Soft porridge or soaked roti pieces.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Grains",
+   "emoji": "🌾"
   },
   {
    "name": "Oats",
@@ -153,7 +185,9 @@
    "prep": "Cook into a soft, thick porridge. No salt or sugar.",
    "older": "Thicker porridge or soft oat pancake.",
    "allergen": "Gluten (check label)",
-   "choking": ""
+   "choking": "",
+   "group": "Grains",
+   "emoji": "🌾"
   },
   {
    "name": "Wheat",
@@ -162,7 +196,9 @@
    "prep": "Cook into a soft, thick porridge. No salt or sugar.",
    "older": "Soft roti strips soaked in dal.",
    "allergen": "Wheat (gluten)",
-   "choking": "Dry, hard pieces"
+   "choking": "Dry, hard pieces",
+   "group": "Grains",
+   "emoji": "🌾"
   },
   {
    "name": "Poha",
@@ -171,7 +207,9 @@
    "prep": "Wash, soften fully and mash.",
    "older": "Soft poha without salt or whole nuts.",
    "allergen": "",
-   "choking": "Whole peanuts in the dish"
+   "choking": "Whole peanuts in the dish",
+   "group": "Grains",
+   "emoji": "🌾"
   },
   {
    "name": "Idli",
@@ -180,7 +218,9 @@
    "prep": "Mash with a little water. Use batter without salt.",
    "older": "Soft strips.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Grains",
+   "emoji": "🌾"
   },
   {
    "name": "Toor dal",
@@ -189,7 +229,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Thick dal with rice.",
    "allergen": "Pulses",
-   "choking": ""
+   "choking": "",
+   "group": "Pulses",
+   "emoji": "🫘"
   },
   {
    "name": "Masoor dal",
@@ -198,7 +240,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Thick dal or soft lentil pancake.",
    "allergen": "Pulses",
-   "choking": ""
+   "choking": "",
+   "group": "Pulses",
+   "emoji": "🫘"
   },
   {
    "name": "Chickpeas",
@@ -207,7 +251,9 @@
    "prep": "Cook very soft, remove skins and grind.",
    "older": "Thick mash or spread.",
    "allergen": "Pulses",
-   "choking": "Whole chickpeas"
+   "choking": "Whole chickpeas",
+   "group": "Pulses",
+   "emoji": "🫘"
   },
   {
    "name": "Rajma",
@@ -216,7 +262,9 @@
    "prep": "Cook very soft and mash. Never undercooked.",
    "older": "Flattened, soft beans.",
    "allergen": "Pulses",
-   "choking": "Whole beans"
+   "choking": "Whole beans",
+   "group": "Pulses",
+   "emoji": "🫘"
   },
   {
    "name": "Green peas",
@@ -225,7 +273,9 @@
    "prep": "Cook, mash and sieve out skins.",
    "older": "Flattened peas.",
    "allergen": "Pulses",
-   "choking": "Whole peas"
+   "choking": "Whole peas",
+   "group": "Pulses",
+   "emoji": "🫛"
   },
   {
    "name": "Tofu (soya)",
@@ -234,7 +284,9 @@
    "prep": "Steam and mash.",
    "older": "Soft strips.",
    "allergen": "Soya",
-   "choking": ""
+   "choking": "",
+   "group": "Pulses",
+   "emoji": "🫘"
   },
   {
    "name": "Paneer",
@@ -243,7 +295,9 @@
    "prep": "Use unsalted, pasteurised paneer, mashed.",
    "older": "Soft strips.",
    "allergen": "Milk",
-   "choking": "Hard cubes"
+   "choking": "Hard cubes",
+   "group": "Dairy",
+   "emoji": "🥣"
   },
   {
    "name": "Cow's milk",
@@ -252,7 +306,9 @@
    "prep": "Use pasteurised full-fat milk in cooking. As a main drink, ask your doctor before 12 months.",
    "older": "From 12 months, plain full-fat milk in a cup.",
    "allergen": "Milk",
-   "choking": ""
+   "choking": "",
+   "group": "Dairy",
+   "emoji": "🥛"
   },
   {
    "name": "Ghee",
@@ -261,7 +317,9 @@
    "prep": "Stir a little into food.",
    "older": "A little in food.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Dairy",
+   "emoji": "🧈"
   },
   {
    "name": "Chicken",
@@ -270,7 +328,9 @@
    "prep": "Cook through, then mince finely.",
    "older": "Soft shreds. No skin or bone.",
    "allergen": "",
-   "choking": "Bones and stringy chunks"
+   "choking": "Bones and stringy chunks",
+   "group": "Protein",
+   "emoji": "🍗"
   },
   {
    "name": "Mutton",
@@ -279,7 +339,9 @@
    "prep": "Cook until very tender, then mince.",
    "older": "Soft mince.",
    "allergen": "",
-   "choking": "Bones and chewy pieces"
+   "choking": "Bones and chewy pieces",
+   "group": "Protein",
+   "emoji": "🍖"
   },
   {
    "name": "Prawns",
@@ -288,7 +350,9 @@
    "prep": "Cook through and mince.",
    "older": "Finely chopped.",
    "allergen": "Shellfish",
-   "choking": "Whole prawns"
+   "choking": "Whole prawns",
+   "group": "Protein",
+   "emoji": "🦐"
   },
   {
    "name": "Almond",
@@ -297,7 +361,9 @@
    "prep": "Grind to a fine powder or smooth butter and stir into food.",
    "older": "Same, or a thin spread.",
    "allergen": "Tree nut",
-   "choking": "Whole or chopped nuts"
+   "choking": "Whole or chopped nuts",
+   "group": "Nuts & seeds",
+   "emoji": "🌰"
   },
   {
    "name": "Cashew",
@@ -306,7 +372,9 @@
    "prep": "Grind to a fine powder or smooth butter and stir into food.",
    "older": "Same, or a thin spread.",
    "allergen": "Tree nut",
-   "choking": "Whole or chopped nuts"
+   "choking": "Whole or chopped nuts",
+   "group": "Nuts & seeds",
+   "emoji": "🌰"
   },
   {
    "name": "Walnut",
@@ -315,7 +383,9 @@
    "prep": "Grind finely and stir into food.",
    "older": "Same.",
    "allergen": "Tree nut",
-   "choking": "Whole or chopped nuts"
+   "choking": "Whole or chopped nuts",
+   "group": "Nuts & seeds",
+   "emoji": "🌰"
   },
   {
    "name": "Coconut",
@@ -324,7 +394,9 @@
    "prep": "Grind fresh coconut finely into food.",
    "older": "Finely grated in soft food.",
    "allergen": "",
-   "choking": "Hard pieces"
+   "choking": "Hard pieces",
+   "group": "Nuts & seeds",
+   "emoji": "🥥"
   },
   {
    "name": "Makhana",
@@ -333,7 +405,9 @@
    "prep": "Grind to powder and cook into porridge.",
    "older": "Same. Not whole.",
    "allergen": "",
-   "choking": "Whole puffs"
+   "choking": "Whole puffs",
+   "group": "Nuts & seeds",
+   "emoji": "🌰"
   },
   {
    "name": "Potato",
@@ -342,7 +416,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft wedges, no skin.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥔"
   },
   {
    "name": "Yam",
@@ -351,7 +427,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft mashed pieces.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥗"
   },
   {
    "name": "Pumpkin",
@@ -360,7 +438,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft sticks.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥗"
   },
   {
    "name": "Bottle gourd",
@@ -369,7 +449,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft pieces.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥗"
   },
   {
    "name": "Ridge gourd",
@@ -378,7 +460,9 @@
    "prep": "Peel, cook soft and mash. Discard if bitter.",
    "older": "Soft pieces.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥗"
   },
   {
    "name": "Ash gourd",
@@ -387,7 +471,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft pieces.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥗"
   },
   {
    "name": "Beetroot",
@@ -396,7 +482,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft sticks or grated.",
    "allergen": "",
-   "choking": "Raw chunks"
+   "choking": "Raw chunks",
+   "group": "Vegetables",
+   "emoji": "🥗"
   },
   {
    "name": "Spinach",
@@ -405,7 +493,9 @@
    "prep": "Wash, cook and blend.",
    "older": "Finely chopped in dal.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥬"
   },
   {
    "name": "Amaranth leaves",
@@ -414,7 +504,9 @@
    "prep": "Wash, cook and blend.",
    "older": "Finely chopped in dal.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥬"
   },
   {
    "name": "Drumstick leaves",
@@ -423,7 +515,9 @@
    "prep": "Cook well and blend into dal.",
    "older": "Finely chopped in dal.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🌿"
   },
   {
    "name": "Green beans",
@@ -432,7 +526,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft whole beans as finger food.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥗"
   },
   {
    "name": "Okra",
@@ -441,7 +537,9 @@
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft chopped pieces.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥗"
   },
   {
    "name": "Cauliflower",
@@ -450,7 +548,9 @@
    "prep": "Steam until soft and mash.",
    "older": "Soft florets.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥗"
   },
   {
    "name": "Broccoli",
@@ -459,7 +559,9 @@
    "prep": "Steam until soft and mash.",
    "older": "Soft florets.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Vegetables",
+   "emoji": "🥦"
   },
   {
    "name": "Tomato",
@@ -468,7 +570,9 @@
    "prep": "Cook, remove skin and seeds.",
    "older": "Cooked, chopped.",
    "allergen": "",
-   "choking": "Whole cherry tomatoes"
+   "choking": "Whole cherry tomatoes",
+   "group": "Vegetables",
+   "emoji": "🍅"
   },
   {
    "name": "Papaya",
@@ -477,7 +581,9 @@
    "prep": "Ripe, seeds removed, mashed.",
    "older": "Soft strips.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Fruits",
+   "emoji": "🍓"
   },
   {
    "name": "Mango",
@@ -486,7 +592,9 @@
    "prep": "Ripe, mashed.",
    "older": "Soft strips.",
    "allergen": "",
-   "choking": "Slippery large chunks"
+   "choking": "Slippery large chunks",
+   "group": "Fruits",
+   "emoji": "🥭"
   },
   {
    "name": "Chikoo",
@@ -495,7 +603,9 @@
    "prep": "Ripe, peeled, seeds removed, mashed.",
    "older": "Small soft pieces.",
    "allergen": "",
-   "choking": "Seeds"
+   "choking": "Seeds",
+   "group": "Fruits",
+   "emoji": "🍓"
   },
   {
    "name": "Guava",
@@ -504,7 +614,9 @@
    "prep": "Cook soft and sieve out all seeds.",
    "older": "Same.",
    "allergen": "",
-   "choking": "Seeds and hard flesh"
+   "choking": "Seeds and hard flesh",
+   "group": "Fruits",
+   "emoji": "🍓"
   },
   {
    "name": "Custard apple",
@@ -513,7 +625,9 @@
    "prep": "Remove every seed and mash the pulp.",
    "older": "Same.",
    "allergen": "",
-   "choking": "Seeds"
+   "choking": "Seeds",
+   "group": "Fruits",
+   "emoji": "🍓"
   },
   {
    "name": "Orange",
@@ -522,7 +636,9 @@
    "prep": "Remove skin, membrane and pips. Mash.",
    "older": "Small pieces without membrane.",
    "allergen": "",
-   "choking": "Whole segments and pips"
+   "choking": "Whole segments and pips",
+   "group": "Fruits",
+   "emoji": "🍊"
   },
   {
    "name": "Watermelon",
@@ -531,7 +647,9 @@
    "prep": "Remove seeds and mash.",
    "older": "Thin soft slices.",
    "allergen": "",
-   "choking": "Seeds"
+   "choking": "Seeds",
+   "group": "Fruits",
+   "emoji": "🍉"
   },
   {
    "name": "Muskmelon",
@@ -540,7 +658,9 @@
    "prep": "Ripe, seeds removed, mashed.",
    "older": "Thin soft slices.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Fruits",
+   "emoji": "🍈"
   },
   {
    "name": "Pear",
@@ -549,7 +669,9 @@
    "prep": "Cook soft and mash.",
    "older": "Very ripe thin slices.",
    "allergen": "",
-   "choking": "Raw hard chunks"
+   "choking": "Raw hard chunks",
+   "group": "Fruits",
+   "emoji": "🍐"
   },
   {
    "name": "Avocado",
@@ -558,7 +680,9 @@
    "prep": "Ripe, mashed.",
    "older": "Soft slices.",
    "allergen": "",
-   "choking": ""
+   "choking": "",
+   "group": "Fruits",
+   "emoji": "🥑"
   },
   {
    "name": "Dates",
@@ -567,7 +691,9 @@
    "prep": "Remove stone, soak, and blend into food.",
    "older": "Finely chopped and soft.",
    "allergen": "",
-   "choking": "Stones and sticky whole dates"
+   "choking": "Stones and sticky whole dates",
+   "group": "Fruits",
+   "emoji": "🍓"
   }
  ],
  "play": [

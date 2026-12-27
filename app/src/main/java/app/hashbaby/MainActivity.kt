@@ -18,7 +18,8 @@ private fun load(context: Context): Content {
     return Content(
         root.getJSONArray("foods").map {
             Food(it.getString("name"), it.getString("local"), it.getInt("minMonths"), it.getString("prep"),
-                it.getString("older"), it.getString("allergen"), it.getString("choking"))
+                it.getString("older"), it.getString("allergen"), it.getString("choking"),
+                it.getString("group"), it.getString("emoji"))
         },
         root.getJSONArray("play").map {
             Play(it.getInt("minMonths"), it.getInt("maxMonths"), it.getString("kind"), it.getString("title"),
