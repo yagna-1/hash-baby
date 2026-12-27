@@ -17,7 +17,9 @@ for r in rows():
     f={k:r.get(k,"") for k in ("name","local","prep","older","allergen","choking","group")}
     f["minMonths"]=6; f["emoji"]=emoji.get(f["group"],"🍽"); c["foods"].append(f)
 for n,r in indian.items():
-    if n not in names:
+    old=next((x for x in c["foods"] if x["name"]==n),None)
+    if old: old.update({k:r[k] for k in ("local","prep","older","allergen","choking","group","minMonths")})
+    else:
         f={k:r[k] for k in ("name","local","prep","older","allergen","choking","group","minMonths")}
         f["emoji"]=emoji.get(f["group"],"🍽"); c["foods"].append(f)
     ABOUT[n]=(r["nutrients"],r["about"])

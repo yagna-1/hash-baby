@@ -2195,7 +2195,7 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "minMonths": 8,
+   "minMonths": 12,
    "emoji": "🍅",
    "nutrients": [
     "Iron",
@@ -2331,7 +2331,7 @@
    "allergen": "",
    "choking": "Stone and whole fruit",
    "group": "Fruits",
-   "minMonths": 9,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Vitamin C",
@@ -2348,7 +2348,7 @@
    "allergen": "",
    "choking": "Stone, skin and whole fruit",
    "group": "Fruits",
-   "minMonths": 10,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Vitamin C",
@@ -2366,7 +2366,7 @@
    "allergen": "",
    "choking": "Whole fruit and seed",
    "group": "Fruits",
-   "minMonths": 9,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Vitamin C"
@@ -2382,7 +2382,7 @@
    "allergen": "",
    "choking": "Seeds and fibres",
    "group": "Fruits",
-   "minMonths": 9,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Calcium",
@@ -2434,7 +2434,7 @@
    "allergen": "",
    "choking": "Firm pieces",
    "group": "Vegetables",
-   "minMonths": 9,
+   "minMonths": 12,
    "emoji": "🍅",
    "nutrients": [
     "Vitamin C",
@@ -2483,7 +2483,7 @@
    "allergen": "Shellfish",
    "choking": "Shell pieces",
    "group": "Protein",
-   "minMonths": 9,
+   "minMonths": 12,
    "emoji": "🦐",
    "nutrients": [
     "Protein",
