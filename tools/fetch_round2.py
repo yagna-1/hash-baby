@@ -77,11 +77,11 @@ pear|pears fruit
 orange|orange fruit slices
 carrot|carrots"""
 def get(url):
-    for n in range(5):
+    for n in range(3):
         try:
             with urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=60) as r: return r.read()
         except Exception as e:
-            print("retry",n,e,flush=True); time.sleep(10*(n+1))
+            print("retry",n,e,flush=True); time.sleep(5*(n+1))
 def api(**kw):
     kw.update(format="json",formatversion=2)
     for n in range(4):
@@ -90,7 +90,7 @@ def api(**kw):
         if "error" not in j: return j
         print("api error",j["error"],flush=True); time.sleep(15*(n+1))
     return {}
-os.makedirs("out",exist_ok=True); meta={}
+os.makedirs("out",exist_ok=True); meta={}; START=time.time()
 for line in Q.split("\n"):
     slug,qs=line.split("|",1)
     if not qs: continue
@@ -101,7 +101,7 @@ for line in Q.split("\n"):
         time.sleep(1)
     found={}
     for k in range(0,len(titles[:20]),10):
-        j=api(action="query",titles="|".join(titles[k:k+10]),prop="imageinfo",iiprop="url|extmetadata|mime",iiurlwidth=640); time.sleep(1)
+        j=api(action="query",titles="|".join(titles[k:k+10]),prop="imageinfo",iiprop="url|extmetadata|mime",iiurlwidth=500); time.sleep(1)
         found.update({p["title"]:p["imageinfo"][0] for p in j.get("query",{}).get("pages",[]) if "imageinfo" in p})
     got=0; meta[slug]=[]
     for t in titles:
@@ -115,6 +115,8 @@ for line in Q.split("\n"):
         meta[slug].append(dict(n=got+4,file=t,license=lic,page=i["descriptionurl"],
             author=re.sub("<[^>]+>","",m.get("Artist",{}).get("value","Unknown")).strip()[:80]))
         got+=1; time.sleep(1)
-        if got==5: break
+        if got==3: break
     print(slug,got,flush=True)
+    json.dump(meta,open("out/meta2.json","w"),indent=1)
+    if time.time()-START>780: print("time budget reached",flush=True); break
 json.dump(meta,open("out/meta2.json","w"),indent=1)
