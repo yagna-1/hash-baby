@@ -1,12 +1,19 @@
-# Hash Baby
+# Little Days
 
-Offline Android app: first foods and play, birth to 3.
+A free, offline Android app for parents, from birth to age three: first foods, play, crying and a day-one-to-three journey.
 
 **Status: early draft, not released.**
 
-## Build
-Push to GitHub; the "Build APK" action produces `app-debug.apk`. Or open in Android Studio.
+- 105 foods with photos, how to serve them, allergen and choking notes, and what each one gives
+- Age in months and days
+- Play ideas without screens
+- A crying check-list with warning signs
+- Choking and allergy first aid
 
-## Content
-Everything is in `app/src/main/assets/content.json`. Sources: WHO, NHS, CDC. Entries have not been individually reviewed by a paediatrician.
-A licence for code and for content is still to be chosen.
+**Sources:** WHO, NHS, CDC and India's ICMR-NIN food tables. The full list, and what was and was not checked, is in [SOURCES.md](SOURCES.md).
+Photo credits are in [PHOTO_CREDITS.md](PHOTO_CREDITS.md).
+
+## Build
+Push to GitHub; the "Build APK" action runs the tests, saves screenshots to the `screenshots` branch and produces `app-debug.apk`.
+
+A licence for the code and text is still to be chosen.

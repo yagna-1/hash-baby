@@ -1,5 +1,5 @@
 {
- "version": "0.3",
+ "version": "0.4",
  "foods": [
   {
    "name": "Ragi porridge",
@@ -10,7 +10,13 @@
    "allergen": "",
    "choking": "",
    "group": "Grains",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "nutrients": [
+    "Calcium",
+    "Iron",
+    "Fibre"
+   ],
+   "about": "Ragi has far more calcium than rice or wheat, which helps growing bones. It also carries iron, and it cooks into a smooth porridge that is easy to swallow."
   },
   {
    "name": "Rice and moong dal khichdi",
@@ -21,7 +27,13 @@
    "allergen": "Pulses",
    "choking": "",
    "group": "Grains",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "nutrients": [
+    "Protein",
+    "Energy",
+    "Folate"
+   ],
+   "about": "Rice and dal together give a fuller mix of protein than either alone. It is soft, gentle on the tummy and easy to add vegetables to."
   },
   {
    "name": "Banana",
@@ -32,7 +44,13 @@
    "allergen": "",
    "choking": "",
    "group": "Fruits",
-   "emoji": "🍌"
+   "emoji": "🍌",
+   "nutrients": [
+    "Potassium",
+    "Energy",
+    "Vitamin B"
+   ],
+   "about": "A ready-made soft food. It gives quick energy and potassium, which muscles use, and needs no cooking."
   },
   {
    "name": "Carrot",
@@ -43,7 +61,12 @@
    "allergen": "",
    "choking": "Raw or hard carrot",
    "group": "Vegetables",
-   "emoji": "🥕"
+   "emoji": "🥕",
+   "nutrients": [
+    "Vitamin A",
+    "Fibre"
+   ],
+   "about": "The orange colour is beta-carotene, which the body turns into vitamin A for eyes and immunity."
   },
   {
    "name": "Sweet potato",
@@ -54,7 +77,13 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🍠"
+   "emoji": "🍠",
+   "nutrients": [
+    "Vitamin A",
+    "Fibre",
+    "Energy"
+   ],
+   "about": "Filling and naturally sweet. Orange-fleshed ones are a good source of vitamin A, and the fibre helps with hard stools."
   },
   {
    "name": "Curd",
@@ -65,7 +94,13 @@
    "allergen": "Milk",
    "choking": "",
    "group": "Dairy",
-   "emoji": "🥣"
+   "emoji": "🥣",
+   "nutrients": [
+    "Calcium",
+    "Protein",
+    "Probiotics"
+   ],
+   "about": "Gives calcium and protein, and live cultures that may be good for the gut. Use plain curd made from pasteurised or boiled milk."
   },
   {
    "name": "Egg",
@@ -76,7 +111,13 @@
    "allergen": "Egg",
    "choking": "",
    "group": "Protein",
-   "emoji": "🥚"
+   "emoji": "🥚",
+   "nutrients": [
+    "Protein",
+    "Vitamin B12",
+    "Healthy fats"
+   ],
+   "about": "One of the most complete foods you can offer. It has protein, B12 and choline, which the brain uses as it grows."
   },
   {
    "name": "Peanut",
@@ -87,7 +128,13 @@
    "allergen": "Peanut",
    "choking": "Whole or chopped nuts, and thick paste",
    "group": "Nuts & seeds",
-   "emoji": "🥜"
+   "emoji": "🥜",
+   "nutrients": [
+    "Protein",
+    "Healthy fats",
+    "Vitamin B"
+   ],
+   "about": "Energy-dense and rich in protein. Offering smooth peanut early and often is linked with a lower chance of peanut allergy."
   },
   {
    "name": "Fish",
@@ -98,7 +145,13 @@
    "allergen": "Fish",
    "choking": "Bones",
    "group": "Protein",
-   "emoji": "🐟"
+   "emoji": "🐟",
+   "nutrients": [
+    "Protein",
+    "Omega-3",
+    "Iodine"
+   ],
+   "about": "Soft protein, and oily fish bring omega-3 fats that support the brain and eyes. Check carefully for bones."
   },
   {
    "name": "Suji",
@@ -109,7 +162,12 @@
    "allergen": "Wheat (gluten)",
    "choking": "",
    "group": "Grains",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy",
+    "Vitamin B"
+   ],
+   "about": "A quick-cooking wheat porridge. It is mostly for energy, so stir in dal, curd or nut powder to make it richer."
   },
   {
    "name": "Sesame",
@@ -120,7 +178,13 @@
    "allergen": "Sesame",
    "choking": "",
    "group": "Nuts & seeds",
-   "emoji": "🌰"
+   "emoji": "🌰",
+   "nutrients": [
+    "Calcium",
+    "Iron",
+    "Healthy fats"
+   ],
+   "about": "Tiny seeds with a lot of calcium and iron. Grind them to a fine powder and sprinkle a little on food."
   },
   {
    "name": "Apple",
@@ -131,7 +195,12 @@
    "allergen": "",
    "choking": "Raw chunks",
    "group": "Fruits",
-   "emoji": "🍎"
+   "emoji": "🍎",
+   "nutrients": [
+    "Fibre",
+    "Vitamin C"
+   ],
+   "about": "Mild and familiar. Cooked soft it is easy to eat, and its fibre helps keep the tummy moving."
   },
   {
    "name": "Grapes",
@@ -142,7 +211,13 @@
    "allergen": "",
    "choking": "Whole grapes",
    "group": "Fruits",
-   "emoji": "🍇"
+   "emoji": "🍇",
+   "nutrients": [
+    "Water",
+    "Vitamin K",
+    "Energy"
+   ],
+   "about": "Juicy and sweet. Always cut them lengthways into quarters, because a whole grape can block a child's airway."
   },
   {
    "name": "Rice",
@@ -153,7 +228,11 @@
    "allergen": "",
    "choking": "",
    "group": "Grains",
-   "emoji": "🍚"
+   "emoji": "🍚",
+   "nutrients": [
+    "Energy"
+   ],
+   "about": "Easy to digest and rarely causes trouble. On its own it is mostly energy, so pair it with dal, vegetables, egg or meat."
   },
   {
    "name": "Jowar",
@@ -164,7 +243,13 @@
    "allergen": "",
    "choking": "",
    "group": "Grains",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "nutrients": [
+    "Fibre",
+    "Iron",
+    "Protein"
+   ],
+   "about": "A millet with plenty of fibre and some iron. Makes a good change from rice and wheat."
   },
   {
    "name": "Bajra",
@@ -175,7 +260,13 @@
    "allergen": "",
    "choking": "",
    "group": "Grains",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "nutrients": [
+    "Iron",
+    "Fibre",
+    "Protein"
+   ],
+   "about": "One of the better millets for iron. It is warming and filling."
   },
   {
    "name": "Oats",
@@ -186,7 +277,13 @@
    "allergen": "Gluten (check label)",
    "choking": "",
    "group": "Grains",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "nutrients": [
+    "Fibre",
+    "Iron",
+    "Vitamin B"
+   ],
+   "about": "Soft, filling and helpful for constipation. Cooks in minutes and takes fruit well."
   },
   {
    "name": "Wheat",
@@ -197,7 +294,13 @@
    "allergen": "Wheat (gluten)",
    "choking": "Dry, hard pieces",
    "group": "Grains",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy",
+    "Fibre",
+    "Protein"
+   ],
+   "about": "A daily staple with fibre and protein. Wheat is a common allergen, so introduce it on its own first."
   },
   {
    "name": "Poha",
@@ -208,7 +311,12 @@
    "allergen": "",
    "choking": "Whole peanuts in the dish",
    "group": "Grains",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy",
+    "Iron"
+   ],
+   "about": "Flattened rice that softens quickly. Add peas or peanut powder and a squeeze of lemon to help the iron absorb."
   },
   {
    "name": "Idli",
@@ -219,7 +327,13 @@
    "allergen": "",
    "choking": "",
    "group": "Grains",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy",
+    "Protein",
+    "Vitamin B"
+   ],
+   "about": "Steamed, soft and fermented, so it is easy to digest. Rice and urad dal together give useful protein."
   },
   {
    "name": "Toor dal",
@@ -230,7 +344,13 @@
    "allergen": "Pulses",
    "choking": "",
    "group": "Pulses",
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Folate",
+    "Fibre"
+   ],
+   "about": "The everyday dal. A good plant protein that also brings folate for new blood cells."
   },
   {
    "name": "Masoor dal",
@@ -241,7 +361,13 @@
    "allergen": "Pulses",
    "choking": "",
    "group": "Pulses",
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Folate"
+   ],
+   "about": "Cooks fast and breaks down soft. Gives iron and protein for growth."
   },
   {
    "name": "Chickpeas",
@@ -252,7 +378,13 @@
    "allergen": "Pulses",
    "choking": "Whole chickpeas",
    "group": "Pulses",
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Fibre",
+    "Iron"
+   ],
+   "about": "Filling and rich in fibre. Mash them well or make a smooth hummus without added salt."
   },
   {
    "name": "Rajma",
@@ -263,7 +395,13 @@
    "allergen": "Pulses",
    "choking": "Whole beans",
    "group": "Pulses",
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Fibre"
+   ],
+   "about": "A hearty bean with iron and protein. Cook it until very soft, and mash it."
   },
   {
    "name": "Green peas",
@@ -274,7 +412,13 @@
    "allergen": "Pulses",
    "choking": "Whole peas",
    "group": "Pulses",
-   "emoji": "🫛"
+   "emoji": "🫛",
+   "nutrients": [
+    "Protein",
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "Sweet, with more protein than most vegetables. Squash each pea so it is not a choking risk."
   },
   {
    "name": "Tofu (soya)",
@@ -285,7 +429,13 @@
    "allergen": "Soya",
    "choking": "",
    "group": "Pulses",
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Calcium",
+    "Iron"
+   ],
+   "about": "Soft protein that needs almost no chewing. Tofu set with calcium is good for bones too."
   },
   {
    "name": "Paneer",
@@ -296,7 +446,12 @@
    "allergen": "Milk",
    "choking": "Hard cubes",
    "group": "Dairy",
-   "emoji": "🥣"
+   "emoji": "🥣",
+   "nutrients": [
+    "Protein",
+    "Calcium"
+   ],
+   "about": "Fresh cheese with plenty of protein and calcium. Soft pieces are a great first finger food."
   },
   {
    "name": "Cow's milk",
@@ -307,7 +462,13 @@
    "allergen": "Milk",
    "choking": "",
    "group": "Dairy",
-   "emoji": "🥛"
+   "emoji": "🥛",
+   "nutrients": [
+    "Calcium",
+    "Protein",
+    "Vitamin B12"
+   ],
+   "about": "Fine in cooking from 6 months, but not as a main drink before 12 months, as it is low in iron."
   },
   {
    "name": "Ghee",
@@ -318,7 +479,12 @@
    "allergen": "",
    "choking": "",
    "group": "Dairy",
-   "emoji": "🧈"
+   "emoji": "🧈",
+   "nutrients": [
+    "Healthy fats",
+    "Energy"
+   ],
+   "about": "A small spoon adds energy and helps the body absorb vitamin A from vegetables."
   },
   {
    "name": "Chicken",
@@ -329,7 +495,13 @@
    "allergen": "",
    "choking": "Bones and stringy chunks",
    "group": "Protein",
-   "emoji": "🍗"
+   "emoji": "🍗",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Zinc"
+   ],
+   "about": "Meat iron is absorbed much better than plant iron. Also gives zinc for immunity."
   },
   {
    "name": "Mutton",
@@ -340,7 +512,13 @@
    "allergen": "",
    "choking": "Bones and chewy pieces",
    "group": "Protein",
-   "emoji": "🍖"
+   "emoji": "🍖",
+   "nutrients": [
+    "Iron",
+    "Zinc",
+    "Vitamin B12"
+   ],
+   "about": "One of the best foods for iron, which babies start to run low on around 6 months."
   },
   {
    "name": "Prawns",
@@ -351,7 +529,13 @@
    "allergen": "Shellfish",
    "choking": "Whole prawns",
    "group": "Protein",
-   "emoji": "🦐"
+   "emoji": "🦐",
+   "nutrients": [
+    "Protein",
+    "Iodine",
+    "Vitamin B12"
+   ],
+   "about": "Lean protein with iodine and B12. Shellfish is a common allergen, so start with a small amount."
   },
   {
    "name": "Almond",
@@ -362,7 +546,13 @@
    "allergen": "Tree nut",
    "choking": "Whole or chopped nuts",
    "group": "Nuts & seeds",
-   "emoji": "🌰"
+   "emoji": "🌰",
+   "nutrients": [
+    "Healthy fats",
+    "Calcium",
+    "Vitamin E"
+   ],
+   "about": "Good fats and some calcium. Never whole: use fine powder or a thin smooth butter."
   },
   {
    "name": "Cashew",
@@ -373,7 +563,13 @@
    "allergen": "Tree nut",
    "choking": "Whole or chopped nuts",
    "group": "Nuts & seeds",
-   "emoji": "🌰"
+   "emoji": "🌰",
+   "nutrients": [
+    "Healthy fats",
+    "Iron",
+    "Zinc"
+   ],
+   "about": "Creamy when ground, with iron and zinc. It makes porridge richer. Never give whole."
   },
   {
    "name": "Walnut",
@@ -384,7 +580,12 @@
    "allergen": "Tree nut",
    "choking": "Whole or chopped nuts",
    "group": "Nuts & seeds",
-   "emoji": "🌰"
+   "emoji": "🌰",
+   "nutrients": [
+    "Healthy fats",
+    "Omega-3"
+   ],
+   "about": "A plant source of omega-3 fat. Grind it fine before adding to food."
   },
   {
    "name": "Coconut",
@@ -395,7 +596,13 @@
    "allergen": "",
    "choking": "Hard pieces",
    "group": "Nuts & seeds",
-   "emoji": "🥥"
+   "emoji": "🥥",
+   "nutrients": [
+    "Healthy fats",
+    "Energy",
+    "Fibre"
+   ],
+   "about": "Adds energy and flavour. Use it finely grated or as milk, not in hard pieces."
   },
   {
    "name": "Makhana",
@@ -406,7 +613,13 @@
    "allergen": "",
    "choking": "Whole puffs",
    "group": "Nuts & seeds",
-   "emoji": "🌰"
+   "emoji": "🌰",
+   "nutrients": [
+    "Energy",
+    "Protein",
+    "Magnesium"
+   ],
+   "about": "Light puffed lotus seeds. Roast and powder them for porridge. Whole ones are for older children who chew well."
   },
   {
    "name": "Potato",
@@ -417,7 +630,13 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥔"
+   "emoji": "🥔",
+   "nutrients": [
+    "Energy",
+    "Potassium",
+    "Vitamin C"
+   ],
+   "about": "Soft, mild and filling. Mash with the cooking water or a little milk and ghee."
   },
   {
    "name": "Yam",
@@ -428,7 +647,13 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "nutrients": [
+    "Energy",
+    "Fibre",
+    "Potassium"
+   ],
+   "about": "A starchy root that keeps a child full. Cook it right through, as it can itch when undercooked."
   },
   {
    "name": "Pumpkin",
@@ -439,7 +664,12 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "nutrients": [
+    "Vitamin A",
+    "Fibre"
+   ],
+   "about": "Sweet and soft, with beta-carotene for eyes and immunity."
   },
   {
    "name": "Bottle gourd",
@@ -450,7 +680,12 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "nutrients": [
+    "Water",
+    "Fibre"
+   ],
+   "about": "Very light and watery, so it is kind to the tummy, especially on hot days."
   },
   {
    "name": "Ridge gourd",
@@ -461,7 +696,12 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "nutrients": [
+    "Water",
+    "Fibre"
+   ],
+   "about": "A mild vegetable that cooks soft in minutes. Peel off the tough ridges first."
   },
   {
    "name": "Ash gourd",
@@ -472,7 +712,12 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "nutrients": [
+    "Water",
+    "Fibre"
+   ],
+   "about": "Cooling and very mild. Good mixed into dal or soup."
   },
   {
    "name": "Beetroot",
@@ -483,7 +728,12 @@
    "allergen": "",
    "choking": "Raw chunks",
    "group": "Vegetables",
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "nutrients": [
+    "Folate",
+    "Fibre"
+   ],
+   "about": "Sweet and bright, with folate. Do not be surprised if it turns stool or urine red."
   },
   {
    "name": "Spinach",
@@ -494,7 +744,13 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥬"
+   "emoji": "🥬",
+   "nutrients": [
+    "Iron",
+    "Vitamin A",
+    "Folate"
+   ],
+   "about": "Leafy greens bring iron, vitamin A and folate. Cook well and chop very fine."
   },
   {
    "name": "Amaranth leaves",
@@ -505,7 +761,13 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥬"
+   "emoji": "🥬",
+   "nutrients": [
+    "Calcium",
+    "Iron",
+    "Vitamin A"
+   ],
+   "about": "Richer in calcium and iron than spinach. A very good everyday green."
   },
   {
    "name": "Drumstick leaves",
@@ -516,7 +778,13 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🌿"
+   "emoji": "🌿",
+   "nutrients": [
+    "Calcium",
+    "Iron",
+    "Vitamin A"
+   ],
+   "about": "Small leaves packed with vitamin A, calcium and iron. A pinch in dal goes a long way."
   },
   {
    "name": "Green beans",
@@ -527,7 +795,13 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "nutrients": [
+    "Fibre",
+    "Vitamin C",
+    "Folate"
+   ],
+   "about": "Crisp when raw but soft when cooked through. Whole soft beans are easy to hold."
   },
   {
    "name": "Okra",
@@ -538,7 +812,12 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "nutrients": [
+    "Fibre",
+    "Folate"
+   ],
+   "about": "Soft when cooked, with fibre that helps with constipation."
   },
   {
    "name": "Cauliflower",
@@ -549,7 +828,12 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "nutrients": [
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "Mild, with vitamin C. A soft floret is easy for small hands to hold."
   },
   {
    "name": "Broccoli",
@@ -560,7 +844,13 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "emoji": "🥦"
+   "emoji": "🥦",
+   "nutrients": [
+    "Vitamin C",
+    "Folate",
+    "Fibre"
+   ],
+   "about": "Gives vitamin C, which helps the body take in iron from the same meal."
   },
   {
    "name": "Tomato",
@@ -571,7 +861,11 @@
    "allergen": "",
    "choking": "Whole cherry tomatoes",
    "group": "Vegetables",
-   "emoji": "🍅"
+   "emoji": "🍅",
+   "nutrients": [
+    "Vitamin C"
+   ],
+   "about": "Adds tang and vitamin C to dal and grains. It can redden the skin around the mouth, which is usually just the acid."
   },
   {
    "name": "Papaya",
@@ -582,7 +876,13 @@
    "allergen": "",
    "choking": "",
    "group": "Fruits",
-   "emoji": "🍓"
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C",
+    "Vitamin A",
+    "Fibre"
+   ],
+   "about": "Very soft when ripe and well known for easing hard stools."
   },
   {
    "name": "Mango",
@@ -593,7 +893,12 @@
    "allergen": "",
    "choking": "Slippery large chunks",
    "group": "Fruits",
-   "emoji": "🥭"
+   "emoji": "🥭",
+   "nutrients": [
+    "Vitamin A",
+    "Vitamin C"
+   ],
+   "about": "Sweet and soft, with vitamins A and C. Ripe mango needs no sugar at all."
   },
   {
    "name": "Chikoo",
@@ -604,7 +909,12 @@
    "allergen": "",
    "choking": "Seeds",
    "group": "Fruits",
-   "emoji": "🍓"
+   "emoji": "🍓",
+   "nutrients": [
+    "Energy",
+    "Fibre"
+   ],
+   "about": "Very sweet and soft, with fibre. Remove every seed."
   },
   {
    "name": "Guava",
@@ -615,7 +925,12 @@
    "allergen": "",
    "choking": "Seeds and hard flesh",
    "group": "Fruits",
-   "emoji": "🍓"
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "Extremely rich in vitamin C. Take out the hard seeds by sieving the pulp."
   },
   {
    "name": "Custard apple",
@@ -626,7 +941,12 @@
    "allergen": "",
    "choking": "Seeds",
    "group": "Fruits",
-   "emoji": "🍓"
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C",
+    "Energy"
+   ],
+   "about": "Creamy and sweet. Pick out all the black seeds before serving."
   },
   {
    "name": "Orange",
@@ -637,7 +957,12 @@
    "allergen": "",
    "choking": "Whole segments and pips",
    "group": "Fruits",
-   "emoji": "🍊"
+   "emoji": "🍊",
+   "nutrients": [
+    "Vitamin C",
+    "Water"
+   ],
+   "about": "A good partner for iron foods. Remove seeds and the tough skin around each piece."
   },
   {
    "name": "Watermelon",
@@ -648,7 +973,12 @@
    "allergen": "",
    "choking": "Seeds",
    "group": "Fruits",
-   "emoji": "🍉"
+   "emoji": "🍉",
+   "nutrients": [
+    "Water",
+    "Vitamin C"
+   ],
+   "about": "Mostly water, which helps on hot days. Take out the seeds."
   },
   {
    "name": "Muskmelon",
@@ -659,7 +989,13 @@
    "allergen": "",
    "choking": "",
    "group": "Fruits",
-   "emoji": "🍈"
+   "emoji": "🍈",
+   "nutrients": [
+    "Water",
+    "Vitamin A",
+    "Vitamin C"
+   ],
+   "about": "Soft and hydrating. Orange-fleshed melon also gives vitamin A."
   },
   {
    "name": "Pear",
@@ -670,7 +1006,12 @@
    "allergen": "",
    "choking": "Raw hard chunks",
    "group": "Fruits",
-   "emoji": "🍐"
+   "emoji": "🍐",
+   "nutrients": [
+    "Fibre",
+    "Water"
+   ],
+   "about": "Gentle and often helps with constipation. Steam it if it is firm."
   },
   {
    "name": "Avocado",
@@ -681,7 +1022,13 @@
    "allergen": "",
    "choking": "",
    "group": "Fruits",
-   "emoji": "🥑"
+   "emoji": "🥑",
+   "nutrients": [
+    "Healthy fats",
+    "Folate",
+    "Potassium"
+   ],
+   "about": "Soft, creamy and full of good fats that a growing brain uses. No cooking needed."
   },
   {
    "name": "Dates",
@@ -692,7 +1039,698 @@
    "allergen": "",
    "choking": "Stones and sticky whole dates",
    "group": "Fruits",
-   "emoji": "🍓"
+   "emoji": "🍓",
+   "nutrients": [
+    "Energy",
+    "Iron",
+    "Fibre"
+   ],
+   "about": "A natural sweetener with fibre and some iron. Soak and blend to a paste; the fruit is sticky so avoid chunks."
+  },
+  {
+   "name": "Moong dal",
+   "local": "Pesara pappu",
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Thick dal or soft moong pancake.",
+   "allergen": "Pulses",
+   "choking": "",
+   "group": "Pulses",
+   "minMonths": 6,
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Folate",
+    "Iron"
+   ],
+   "about": "The easiest dal to digest, so a common first protein."
+  },
+  {
+   "name": "Urad dal",
+   "local": "Minapappu",
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft idli or dosa strips without salt.",
+   "allergen": "Pulses",
+   "choking": "",
+   "group": "Pulses",
+   "minMonths": 6,
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Calcium"
+   ],
+   "about": "A rich dal with iron and protein, familiar in idli and dosa batter."
+  },
+  {
+   "name": "Horse gram",
+   "local": "Ulavalu",
+   "prep": "Cook very soft and blend.",
+   "older": "Thick soup with rice.",
+   "allergen": "Pulses",
+   "choking": "Whole beans",
+   "group": "Pulses",
+   "minMonths": 6,
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Calcium"
+   ],
+   "about": "A tough little pulse with plenty of iron. Soak, pressure cook and mash well."
+  },
+  {
+   "name": "Black-eyed peas",
+   "local": "Alasandalu",
+   "prep": "Cook very soft and mash.",
+   "older": "Flattened soft beans.",
+   "allergen": "Pulses",
+   "choking": "Whole beans",
+   "group": "Pulses",
+   "minMonths": 6,
+   "emoji": "🫘",
+   "nutrients": [
+    "Protein",
+    "Folate",
+    "Fibre"
+   ],
+   "about": "Soft, mild beans with folate and fibre."
+  },
+  {
+   "name": "Foxtail millet",
+   "local": "Korralu",
+   "prep": "Wash, soak and cook into a soft porridge.",
+   "older": "Soft millet khichdi.",
+   "allergen": "",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Fibre",
+    "Energy",
+    "Protein"
+   ],
+   "about": "A small millet that cooks soft. Soak it first."
+  },
+  {
+   "name": "Little millet",
+   "local": "Samalu",
+   "prep": "Wash, soak and cook into a soft porridge.",
+   "older": "Soft millet khichdi.",
+   "allergen": "",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Fibre",
+    "Energy"
+   ],
+   "about": "A tiny grain that works like rice and adds variety."
+  },
+  {
+   "name": "Barley",
+   "local": "Barli",
+   "prep": "Grind and cook into a soft porridge.",
+   "older": "Porridge. No whole grains.",
+   "allergen": "Gluten",
+   "choking": "Whole grains",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Fibre",
+    "Energy"
+   ],
+   "about": "A soothing grain with lots of fibre. It contains gluten."
+  },
+  {
+   "name": "Quinoa",
+   "local": "",
+   "prep": "Rinse well and cook very soft. Mash.",
+   "older": "Mixed into soft food.",
+   "allergen": "",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Protein",
+    "Iron",
+    "Fibre"
+   ],
+   "about": "A seed cooked like a grain, with more protein than rice. Rinse it well to remove bitterness."
+  },
+  {
+   "name": "Dosa",
+   "local": "Dosa",
+   "prep": "Soft, unsalted dosa soaked in dal or curd.",
+   "older": "Soft strips.",
+   "allergen": "Pulses",
+   "choking": "Crisp edges",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy",
+    "Protein",
+    "Vitamin B"
+   ],
+   "about": "Fermented rice and dal. Soft pieces are easy to pick up."
+  },
+  {
+   "name": "Chapati",
+   "local": "Chapathi",
+   "prep": "Soak small pieces in dal until soft.",
+   "older": "Soft strips with no salt.",
+   "allergen": "Wheat (gluten)",
+   "choking": "Dry pieces",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy",
+    "Fibre"
+   ],
+   "about": "Everyday flatbread. Soften strips in dal or curd for little gums."
+  },
+  {
+   "name": "Vermicelli",
+   "local": "Semiya",
+   "prep": "Cook very soft and chop. No sugar.",
+   "older": "Soft, short pieces.",
+   "allergen": "Wheat (gluten)",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy"
+   ],
+   "about": "Fine noodles that cook very soft. Mostly energy, so add vegetables or dal."
+  },
+  {
+   "name": "Bread",
+   "local": "",
+   "prep": "Choose low-salt bread. Offer soft toasted fingers.",
+   "older": "Soft fingers with a thin spread.",
+   "allergen": "Wheat (gluten)",
+   "choking": "Sticky lumps and seeded crusts",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy",
+    "Vitamin B"
+   ],
+   "about": "Handy as toast fingers. Choose lower-salt bread."
+  },
+  {
+   "name": "Pasta",
+   "local": "",
+   "prep": "Cook very soft and chop.",
+   "older": "Soft large shapes.",
+   "allergen": "Wheat (gluten)",
+   "choking": "",
+   "group": "Grains",
+   "minMonths": 6,
+   "emoji": "🌾",
+   "nutrients": [
+    "Energy",
+    "Vitamin B"
+   ],
+   "about": "Soft-cooked shapes are fun to pick up. Serve with vegetables or lentil sauce, without added salt."
+  },
+  {
+   "name": "Buttermilk",
+   "local": "Majjiga",
+   "prep": "Plain, unsalted, from pasteurised curd, mixed into rice.",
+   "older": "A little in a cup with meals. No salt.",
+   "allergen": "Milk",
+   "choking": "",
+   "group": "Dairy",
+   "minMonths": 6,
+   "emoji": "🧈",
+   "nutrients": [
+    "Calcium",
+    "Water",
+    "Probiotics"
+   ],
+   "about": "Thin, cooling and lighter than curd. Make it fresh, with no salt for babies."
+  },
+  {
+   "name": "Cheese",
+   "local": "",
+   "prep": "Pasteurised full-fat, low-salt, grated or melted.",
+   "older": "Thin soft strips.",
+   "allergen": "Milk",
+   "choking": "Large cubes",
+   "group": "Dairy",
+   "minMonths": 6,
+   "emoji": "🧈",
+   "nutrients": [
+    "Calcium",
+    "Protein",
+    "Healthy fats"
+   ],
+   "about": "Rich in calcium. Choose pasteurised, lower-salt kinds and give only small amounts."
+  },
+  {
+   "name": "Salmon",
+   "local": "",
+   "prep": "Cook through, remove every bone, flake and mash.",
+   "older": "Soft flakes.",
+   "allergen": "Fish",
+   "choking": "Bones",
+   "group": "Protein",
+   "minMonths": 6,
+   "emoji": "🦐",
+   "nutrients": [
+    "Omega-3",
+    "Vitamin D",
+    "Protein"
+   ],
+   "about": "An oily fish with omega-3 fats and vitamin D."
+  },
+  {
+   "name": "Sardine",
+   "local": "Kavallu",
+   "prep": "Cook fresh fish through, remove all bones, mash.",
+   "older": "Soft flakes.",
+   "allergen": "Fish",
+   "choking": "Bones",
+   "group": "Protein",
+   "minMonths": 6,
+   "emoji": "🦐",
+   "nutrients": [
+    "Omega-3",
+    "Calcium",
+    "Vitamin D"
+   ],
+   "about": "Small oily fish, low in mercury. Mashed soft bones add calcium, but check there are no hard ones."
+  },
+  {
+   "name": "Pistachio",
+   "local": "Pista",
+   "prep": "Grind unsalted nuts to a fine powder or smooth butter.",
+   "older": "Same, or a thin spread.",
+   "allergen": "Tree nut",
+   "choking": "Whole or chopped nuts",
+   "group": "Nuts & seeds",
+   "minMonths": 6,
+   "emoji": "🌰",
+   "nutrients": [
+    "Healthy fats",
+    "Protein",
+    "Potassium"
+   ],
+   "about": "Good fats and protein. Grind to a fine powder, unsalted."
+  },
+  {
+   "name": "Flaxseed",
+   "local": "Avise ginjalu",
+   "prep": "Grind finely and stir a little into food.",
+   "older": "Same.",
+   "allergen": "",
+   "choking": "Whole seeds",
+   "group": "Nuts & seeds",
+   "minMonths": 6,
+   "emoji": "🌰",
+   "nutrients": [
+    "Omega-3",
+    "Fibre"
+   ],
+   "about": "Ground flax gives plant omega-3 and fibre. A small pinch is enough."
+  },
+  {
+   "name": "Pumpkin seeds",
+   "local": "",
+   "prep": "Grind finely and stir into food.",
+   "older": "Same.",
+   "allergen": "",
+   "choking": "Whole seeds",
+   "group": "Nuts & seeds",
+   "minMonths": 6,
+   "emoji": "🌰",
+   "nutrients": [
+    "Zinc",
+    "Iron",
+    "Magnesium"
+   ],
+   "about": "Seeds with zinc and iron. Roast without salt and powder finely."
+  },
+  {
+   "name": "Chia seeds",
+   "local": "",
+   "prep": "Soak well until gel-like and mix into food.",
+   "older": "Same.",
+   "allergen": "",
+   "choking": "Dry seeds",
+   "group": "Nuts & seeds",
+   "minMonths": 6,
+   "emoji": "🌰",
+   "nutrients": [
+    "Fibre",
+    "Omega-3",
+    "Calcium"
+   ],
+   "about": "Swell into a soft gel. Always soak first, never give dry."
+  },
+  {
+   "name": "Strawberry",
+   "local": "",
+   "prep": "Wash and mash.",
+   "older": "Quartered lengthways or thin slices.",
+   "allergen": "",
+   "choking": "Whole berries",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C"
+   ],
+   "about": "Bright and rich in vitamin C. Mash or cut; do not serve small ones whole."
+  },
+  {
+   "name": "Blueberry",
+   "local": "",
+   "prep": "Cook or mash well.",
+   "older": "Flatten each berry.",
+   "allergen": "",
+   "choking": "Whole berries",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "Small and sweet. Flatten each berry before serving."
+  },
+  {
+   "name": "Kiwi",
+   "local": "",
+   "prep": "Ripe, peeled, mashed.",
+   "older": "Soft thin slices.",
+   "allergen": "",
+   "choking": "",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "Loaded with vitamin C and helpful for hard stools."
+  },
+  {
+   "name": "Pineapple",
+   "local": "Anasa",
+   "prep": "Very ripe or cooked, finely mashed.",
+   "older": "Small soft pieces.",
+   "allergen": "",
+   "choking": "Fibrous chunks",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C"
+   ],
+   "about": "Tangy and juicy. The core is hard, so leave it out."
+  },
+  {
+   "name": "Jackfruit",
+   "local": "Panasa",
+   "prep": "Ripe, seed removed, cooked soft and mashed.",
+   "older": "Finely shredded.",
+   "allergen": "",
+   "choking": "Fibrous pieces and seeds",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Energy",
+    "Vitamin B",
+    "Fibre"
+   ],
+   "about": "Sweet and filling. Remove seeds and cut the fibrous bulbs small."
+  },
+  {
+   "name": "Peach",
+   "local": "",
+   "prep": "Ripe, peeled, stone removed, mashed.",
+   "older": "Thin soft slices.",
+   "allergen": "",
+   "choking": "Stone",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C",
+    "Water"
+   ],
+   "about": "Soft and juicy when ripe. Remove the stone and skin."
+  },
+  {
+   "name": "Plum",
+   "local": "",
+   "prep": "Ripe or cooked, peeled, stone removed, mashed.",
+   "older": "Thin soft slices.",
+   "allergen": "",
+   "choking": "Stone",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Fibre",
+    "Vitamin C"
+   ],
+   "about": "Helps with constipation. Ripe or stewed, without the stone."
+  },
+  {
+   "name": "Fig",
+   "local": "Anjeer",
+   "prep": "Ripe or soaked, finely mashed.",
+   "older": "Small soft pieces.",
+   "allergen": "",
+   "choking": "Whole dried figs",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Fibre",
+    "Calcium"
+   ],
+   "about": "Soft fig gives fibre and a little calcium."
+  },
+  {
+   "name": "Pomegranate",
+   "local": "Danimma",
+   "prep": "Mash the arils and sieve out every seed.",
+   "older": "Same.",
+   "allergen": "",
+   "choking": "Seeds",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C",
+    "Fibre"
+   ],
+   "about": "The whole seeds are a choking risk for babies, so mash and strain them."
+  },
+  {
+   "name": "Amla",
+   "local": "Usirikaya",
+   "prep": "Steam, remove stone, mash a little into food.",
+   "older": "Same.",
+   "allergen": "",
+   "choking": "Whole fruit",
+   "group": "Fruits",
+   "minMonths": 6,
+   "emoji": "🍓",
+   "nutrients": [
+    "Vitamin C"
+   ],
+   "about": "One of the richest fruits in vitamin C. Very sour, so cook it and mix a little into food."
+  },
+  {
+   "name": "Cucumber",
+   "local": "Dosakaya",
+   "prep": "Peel and steam soft, or grate finely.",
+   "older": "Thin soft strips.",
+   "allergen": "",
+   "choking": "Raw round slices",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Water"
+   ],
+   "about": "Mostly water and cooling. Grate it, or give a long soft peeled stick under watch."
+  },
+  {
+   "name": "Brinjal",
+   "local": "Vankaya",
+   "prep": "Cook very soft, remove skin, mash.",
+   "older": "Soft pieces.",
+   "allergen": "",
+   "choking": "",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Fibre"
+   ],
+   "about": "Turns very soft when cooked, and takes on the flavour of dal well."
+  },
+  {
+   "name": "Ivy gourd",
+   "local": "Dondakaya",
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft, finely chopped.",
+   "allergen": "",
+   "choking": "Raw rounds",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Fibre",
+    "Vitamin A"
+   ],
+   "about": "A small gourd. Cook it through and chop finely."
+  },
+  {
+   "name": "Cluster beans",
+   "local": "Goruchikkudu",
+   "prep": "Cook very soft and blend.",
+   "older": "Finely chopped.",
+   "allergen": "",
+   "choking": "Fibrous strings",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Fibre",
+    "Calcium",
+    "Iron"
+   ],
+   "about": "A fibre-rich bean with some calcium and iron. Remove strings and cook very soft."
+  },
+  {
+   "name": "Colocasia",
+   "local": "Chamadumpa",
+   "prep": "Cook thoroughly until very soft and mash.",
+   "older": "Soft mashed pieces.",
+   "allergen": "",
+   "choking": "",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Energy",
+    "Fibre"
+   ],
+   "about": "A soft, starchy root. Cook it fully to stop any itch."
+  },
+  {
+   "name": "Raw banana",
+   "local": "Aratikaya",
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft mashed pieces.",
+   "allergen": "",
+   "choking": "",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Energy",
+    "Fibre",
+    "Potassium"
+   ],
+   "about": "Starchy green banana, often used when stools are loose. Cook until soft."
+  },
+  {
+   "name": "Cabbage",
+   "local": "",
+   "prep": "Cook very soft and chop finely or blend.",
+   "older": "Finely chopped.",
+   "allergen": "",
+   "choking": "Raw shreds",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Vitamin C",
+    "Vitamin K",
+    "Fibre"
+   ],
+   "about": "Cheap and full of vitamin C. Shred finely and cook soft."
+  },
+  {
+   "name": "Radish",
+   "local": "Mullangi",
+   "prep": "Cook until soft and mash.",
+   "older": "Soft pieces.",
+   "allergen": "",
+   "choking": "Raw chunks",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Vitamin C",
+    "Water"
+   ],
+   "about": "A sharp root that turns mild when cooked."
+  },
+  {
+   "name": "Capsicum",
+   "local": "",
+   "prep": "Cook soft, remove skin and seeds, mash.",
+   "older": "Soft strips.",
+   "allergen": "",
+   "choking": "Raw pieces",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Vitamin C",
+    "Vitamin A"
+   ],
+   "about": "Very high in vitamin C. Roast and peel it for a soft, sweet taste."
+  },
+  {
+   "name": "Zucchini",
+   "local": "",
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft sticks.",
+   "allergen": "",
+   "choking": "",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Water",
+    "Vitamin C"
+   ],
+   "about": "Mild and quick to cook. Soft sticks are easy to hold."
+  },
+  {
+   "name": "Fenugreek leaves",
+   "local": "Menthi kura",
+   "prep": "Cook well and blend into dal.",
+   "older": "Finely chopped in dal.",
+   "allergen": "",
+   "choking": "",
+   "group": "Vegetables",
+   "minMonths": 6,
+   "emoji": "🍅",
+   "nutrients": [
+    "Iron",
+    "Calcium",
+    "Vitamin A"
+   ],
+   "about": "A slightly bitter green with iron and calcium. Mix a little into dal or roti dough."
   }
  ],
  "play": [
@@ -1069,87 +2107,572 @@
   {
    "mistake": "Starting solids before 6 months",
    "why": "Milk gives what most babies need until about 6 months.",
-   "fix": "Start at about 6 months. Ask your doctor if you think your baby needs it sooner."
+   "fix": "Start at about 6 months. Ask your doctor if you think your baby needs it sooner.",
+   "min": 0,
+   "max": 5
   },
   {
    "mistake": "Giving water before 6 months",
    "why": "It can replace milk your baby needs.",
-   "fix": "Offer breast milk or formula only."
+   "fix": "Offer breast milk or formula only.",
+   "min": 0,
+   "max": 5
   },
   {
    "mistake": "Honey before 12 months",
    "why": "It can cause infant botulism.",
-   "fix": "Leave it out completely, including on a pacifier."
+   "fix": "Leave it out completely, including on a pacifier.",
+   "min": 0,
+   "max": 11
   },
   {
    "mistake": "Adding salt, sugar or jaggery",
    "why": "Babies do not need them.",
-   "fix": "Cook baby's portion first, then season the family's."
+   "fix": "Cook baby's portion first, then season the family's.",
+   "min": 5,
+   "max": 23
   },
   {
    "mistake": "Only thin foods such as dal water",
    "why": "They fill the stomach with little nourishment.",
-   "fix": "Make food thick enough to stay on the spoon."
+   "fix": "Make food thick enough to stay on the spoon.",
+   "min": 5,
+   "max": 11
   },
   {
    "mistake": "Staying on smooth purees too long",
    "why": "Babies need practice with texture.",
-   "fix": "Move to lumps and soft finger foods by about 9 months."
+   "fix": "Move to lumps and soft finger foods by about 9 months.",
+   "min": 7,
+   "max": 12
   },
   {
    "mistake": "Delaying egg and peanut",
    "why": "Delay may raise allergy risk.",
-   "fix": "Offer from about 6 months in safe forms. See a doctor first if there is eczema or allergy."
+   "fix": "Offer from about 6 months in safe forms. See a doctor first if there is eczema or allergy.",
+   "min": 5,
+   "max": 11
   },
   {
    "mistake": "Giving up after one refusal",
    "why": "A new food can take 10 tries or more.",
-   "fix": "Offer it again another day, without pressure."
+   "fix": "Offer it again another day, without pressure.",
+   "min": 6,
+   "max": 36
   },
   {
    "mistake": "Forcing one more spoon",
    "why": "It overrides fullness.",
-   "fix": "Stop when your child turns away or closes their mouth."
+   "fix": "Stop when your child turns away or closes their mouth.",
+   "min": 6,
+   "max": 36
   },
   {
    "mistake": "Phone or TV to get food in",
    "why": "The child stops noticing food and fullness.",
-   "fix": "Eat together with screens off."
+   "fix": "Eat together with screens off.",
+   "min": 6,
+   "max": 36
   },
   {
    "mistake": "Juice instead of fruit",
    "why": "Juice and smoothies are high in sugar.",
-   "fix": "Avoid them before 12 months. Offer soft fruit instead."
+   "fix": "Avoid them before 12 months. Offer soft fruit instead.",
+   "min": 5,
+   "max": 36
   },
   {
    "mistake": "Cereal in the feeding bottle",
    "why": "It is a choking risk.",
-   "fix": "Feed cereal from a spoon."
+   "fix": "Feed cereal from a spoon.",
+   "min": 0,
+   "max": 11
   },
   {
    "mistake": "Whole nuts or whole grapes",
    "why": "Both can block the airway.",
-   "fix": "Grind nuts. Quarter grapes lengthways."
+   "fix": "Grind nuts. Quarter grapes lengthways.",
+   "min": 6,
+   "max": 36
   },
   {
    "mistake": "Feeding while lying down or moving",
    "why": "Choking is more likely.",
-   "fix": "Sit your child upright. Not in a car seat or stroller."
+   "fix": "Sit your child upright. Not in a car seat or stroller.",
+   "min": 5,
+   "max": 36
   },
   {
    "mistake": "Keeping half-eaten food for later",
    "why": "Saliva lets germs grow.",
-   "fix": "Serve a small bowl and throw away what is left in it."
+   "fix": "Serve a small bowl and throw away what is left in it.",
+   "min": 5,
+   "max": 36
   },
   {
    "mistake": "Comparing with other children",
    "why": "Children develop at different speeds.",
-   "fix": "Follow your child. Ask a paediatrician if worried or if a skill is lost."
+   "fix": "Follow your child. Ask a paediatrician if worried or if a skill is lost.",
+   "min": 0,
+   "max": 36
   },
   {
    "mistake": "Cow's milk as a drink before 12 months",
    "why": "It should not replace breast milk or formula as the main drink.",
-   "fix": "Small amounts in cooking are fine from about 6 months."
+   "fix": "Small amounts in cooking are fine from about 6 months.",
+   "min": 3,
+   "max": 11
+  },
+  {
+   "mistake": "Putting baby to sleep on the tummy",
+   "why": "It raises the risk of sudden infant death.",
+   "fix": "Always put your baby down on the back.",
+   "min": 0,
+   "max": 11
+  },
+  {
+   "mistake": "Propping up the bottle",
+   "why": "Milk can flow too fast and cause choking.",
+   "fix": "Hold your baby and the bottle, and watch.",
+   "min": 0,
+   "max": 11
+  },
+  {
+   "mistake": "Watching the clock instead of the baby",
+   "why": "Newborns need feeding when they are hungry, not on a timetable.",
+   "fix": "Feed at early signs: rooting and sucking hands.",
+   "min": 0,
+   "max": 5
+  }
+ ],
+ "journey": [
+  {
+   "fromDay": 0,
+   "whenLabel": "Day 1",
+   "title": "Welcome, little one",
+   "intro": "A big day for both of you. Rest, hold your baby close and let the team check you both.",
+   "skills": [
+    "Calms on your chest, skin to skin",
+    "Turns towards the breast",
+    "May be awake and alert for the first hour, then very sleepy"
+   ],
+   "feeding": "Start breastfeeding in the first hour if you can. The first thick yellow milk, colostrum, is small in amount and exactly enough.",
+   "care": "Keep your baby warm, skin to skin. Ask which birth vaccines and newborn checks are given where you live.",
+   "watch": "Get help at once for hard or fast breathing, blue or grey lips, floppiness, or if your baby will not feed."
+  },
+  {
+   "fromDay": 1,
+   "whenLabel": "Days 2 to 6",
+   "title": "Learning to feed",
+   "intro": "Feeds are frequent and sleep comes in short bursts. That is normal.",
+   "skills": [
+    "Wakes to feed",
+    "Grips your finger",
+    "Startles at sudden sounds"
+   ],
+   "feeding": "Feed whenever your baby asks, usually 8 to 12 times a day, day and night. Wet nappies should increase each day.",
+   "care": "Keep the cord stump clean and dry. Always put your baby to sleep on the back, on a firm flat surface with nothing loose around.",
+   "watch": "See a doctor the same day for yellow skin or eyes, very few wet nappies, unusual sleepiness, or a temperature that is too high or too low."
+  },
+  {
+   "fromDay": 7,
+   "whenLabel": "Weeks 1 to 2",
+   "title": "Settling in",
+   "intro": "Your baby is getting used to the world, and you are getting used to your baby.",
+   "skills": [
+    "Looks at faces close up",
+    "Likes your voice",
+    "Moves arms and legs"
+   ],
+   "feeding": "Breast milk or formula only. Most babies are back to their birth weight by about 2 to 3 weeks.",
+   "care": "Hold, talk and sing. Give a few minutes of tummy time while your baby is awake and you are watching.",
+   "watch": "A fever in a baby under 3 months needs a doctor straight away."
+  },
+  {
+   "fromDay": 14,
+   "whenLabel": "Weeks 2 to 8",
+   "title": "The crying weeks",
+   "intro": "Crying often builds up and is highest around 6 to 8 weeks, then eases. It is hard, and it passes.",
+   "skills": [
+    "Watches your face",
+    "Makes small sounds",
+    "Begins to smile"
+   ],
+   "feeding": "Keep feeding on demand. No water, juice or solids.",
+   "care": "Comfort as much as you like. You cannot spoil a newborn. If you feel overwhelmed, put your baby down safely and take a few minutes.",
+   "watch": "A weak, high-pitched or unusual cry is a warning sign. Get medical help. Also tell a doctor if you have felt low or anxious for more than two weeks."
+  },
+  {
+   "fromDay": 61,
+   "whenLabel": "2 to 3 months",
+   "title": "First smiles",
+   "intro": "Your baby starts to answer you with smiles and sounds.",
+   "skills": [
+    "By 2 months: calms when spoken to or picked up",
+    "Looks at your face and smiles back",
+    "Makes sounds other than crying",
+    "Holds head up during tummy time",
+    "Opens hands briefly"
+   ],
+   "feeding": "Milk only.",
+   "care": "Talk back when your baby coos. Offer a bright toy to watch.",
+   "watch": "Tell your doctor if your baby does not react to loud sounds or does not watch you."
+  },
+  {
+   "fromDay": 122,
+   "whenLabel": "4 to 5 months",
+   "title": "Reaching out",
+   "intro": "Hands become interesting and laughter is close.",
+   "skills": [
+    "By 4 months: smiles to get your attention and chuckles",
+    "Coos, and turns to your voice",
+    "Holds head steady",
+    "Holds a toy and swings at toys",
+    "Brings hands to mouth and pushes up on elbows"
+   ],
+   "feeding": "Milk only for now. Solids start at about 6 months.",
+   "care": "Plenty of floor time. Keep small objects far away, because everything goes to the mouth.",
+   "watch": "Speak up if your baby cannot hold the head steady or does not make sounds."
+  },
+  {
+   "fromDay": 183,
+   "whenLabel": "6 to 8 months",
+   "title": "First foods",
+   "intro": "Sitting and tasting begin. Food is for learning at first; milk still does most of the work.",
+   "skills": [
+    "By 6 months: knows familiar people and laughs",
+    "Blows raspberries and squeals",
+    "Reaches for a toy",
+    "Rolls from tummy to back",
+    "Leans on hands to sit"
+   ],
+   "feeding": "Start soft mashed foods, with iron foods early. Begin with 2 to 3 meals a day and keep breastfeeding.",
+   "care": "Offer a small open cup of water with meals. Child-proof before crawling starts.",
+   "watch": "Ask your doctor if your baby does not reach for things or cannot sit with support."
+  },
+  {
+   "fromDay": 274,
+   "whenLabel": "9 to 11 months",
+   "title": "On the move",
+   "intro": "Crawling, pointing and a new worry about strangers.",
+   "skills": [
+    "By 9 months: shy or clingy with strangers",
+    "Looks when you say the name",
+    "Says strings like mamama and babababa",
+    "Sits without support",
+    "Moves things from hand to hand"
+   ],
+   "feeding": "3 to 4 meals a day with thicker textures and soft finger foods. No added salt or sugar.",
+   "care": "Play peek-a-boo and name the things you use. Block stairs and cover sockets.",
+   "watch": "Tell your doctor if your baby does not sit, babble or respond to the name."
+  },
+  {
+   "fromDay": 365,
+   "whenLabel": "12 to 14 months",
+   "title": "One year old",
+   "intro": "Happy birthday. First words and first steps are near.",
+   "skills": [
+    "By 12 months: waves bye-bye",
+    "Calls a parent by a special name",
+    "Understands no",
+    "Pulls to stand and walks holding furniture",
+    "Picks up small things with thumb and finger"
+   ],
+   "feeding": "Family foods, cut safely. Whole milk can now be a drink. 3 meals and 2 snacks.",
+   "care": "Ask about vaccines due around the first birthday. Brush new teeth twice a day with a smear of fluoride toothpaste.",
+   "watch": "Speak to a doctor if your child does not point, wave or stand with support."
+  },
+  {
+   "fromDay": 456,
+   "whenLabel": "15 to 17 months",
+   "title": "Little copycat",
+   "intro": "Watching you closely and trying everything.",
+   "skills": [
+    "By 15 months: copies other children and claps",
+    "Tries one or two words",
+    "Points to ask for things",
+    "Takes a few steps alone",
+    "Feeds self with fingers"
+   ],
+   "feeding": "Let your child self-feed, mess and all.",
+   "care": "Read together daily. Avoid screens at this age, apart from video calls with family.",
+   "watch": "Tell your doctor if your child has lost a skill they used to have."
+  },
+  {
+   "fromDay": 548,
+   "whenLabel": "18 to 23 months",
+   "title": "My turn",
+   "intro": "Walking, climbing and strong opinions.",
+   "skills": [
+    "By 18 months: points to show you things",
+    "Tries three or more words",
+    "Follows a simple instruction",
+    "Walks alone and scribbles",
+    "Tries to use a spoon"
+   ],
+   "feeding": "Keep offering refused foods without pressure. It can take many tries.",
+   "care": "Give two simple choices. Keep medicines and chemicals locked away.",
+   "watch": "Ask for a development check if your child is not walking or does not point."
+  },
+  {
+   "fromDay": 730,
+   "whenLabel": "2 years",
+   "title": "Words together",
+   "intro": "Two-word sentences and lots of running.",
+   "skills": [
+    "By 24 months: notices when others are upset",
+    "Says two words together, like more milk",
+    "Points to body parts",
+    "Kicks a ball and runs",
+    "Eats with a spoon"
+   ],
+   "feeding": "Same healthy family meals. Still cut grapes and avoid whole nuts.",
+   "care": "Screens, if any, no more than an hour a day and watched together. Aim for plenty of active play.",
+   "watch": "Tell your doctor if there are no two-word phrases."
+  },
+  {
+   "fromDay": 913,
+   "whenLabel": "2 and a half years",
+   "title": "Pretend play",
+   "intro": "Imagination takes off.",
+   "skills": [
+    "By 30 months: says about 50 words",
+    "Pretends, like feeding a doll",
+    "Follows two-step instructions",
+    "Jumps with both feet",
+    "Turns book pages one at a time"
+   ],
+   "feeding": "Let your child help wash and serve food.",
+   "care": "Play pretend, sort colours, and give time with other children.",
+   "watch": "Speak up if speech is very hard to understand or your child rarely joins in."
+  },
+  {
+   "fromDay": 1095,
+   "whenLabel": "3 years",
+   "title": "Three already",
+   "intro": "Full of questions and ready for friends.",
+   "skills": [
+    "By 3 years: joins other children to play",
+    "Talks in back-and-forth conversation and asks why",
+    "Says their first name",
+    "Draws a circle when shown",
+    "Puts on some clothes and uses a fork"
+   ],
+   "feeding": "Balanced family meals, water as the main drink.",
+   "care": "Keep reading, talking and playing outdoors every day.",
+   "watch": "A doctor can arrange extra support early if anything worries you. Early help works best."
+  }
+ ],
+ "cry": {
+  "intro": "Your baby cannot say what is wrong yet. Go down this list one by one. You will learn your own baby's patterns faster than any chart.",
+  "reasons": [
+   {
+    "title": "Hungry",
+    "signs": "Rooting, sucking hands, smacking lips, or it has been a while since the last feed.",
+    "tries": "Offer a feed. Crying is a late sign, so try to start at the first signals."
+   },
+   {
+    "title": "Tired",
+    "signs": "Yawning, rubbing eyes, looking away, getting fussier.",
+    "tries": "Dim the lights, lower the noise, hold and rock gently."
+   },
+   {
+    "title": "Needs a change",
+    "signs": "Wet or dirty nappy, or a sore red bottom.",
+    "tries": "Change and let the skin dry. See a pharmacist or doctor if a rash spreads or blisters."
+   },
+   {
+    "title": "Wind",
+    "signs": "Squirming or pulling up legs, often after a feed.",
+    "tries": "Hold upright against your shoulder and pat or rub the back."
+   },
+   {
+    "title": "Too hot or too cold",
+    "signs": "Sweaty, or a cold chest and back.",
+    "tries": "Feel the chest or back of the neck, not hands and feet. Add or remove one layer."
+   },
+   {
+    "title": "Wants to be held",
+    "signs": "Stops as soon as you pick your baby up.",
+    "tries": "Hold close, skin to skin or in a safe sling. This does not spoil a baby."
+   },
+   {
+    "title": "Too much going on",
+    "signs": "Turns away, arches, cries more with play or visitors.",
+    "tries": "Go somewhere quiet and dim. Soft steady sound can help."
+   },
+   {
+    "title": "Bored",
+    "signs": "Fussing while wide awake and fed.",
+    "tries": "Talk, sing, walk around and show something new."
+   },
+   {
+    "title": "Teething or unwell",
+    "signs": "Drooling and chewing may be teeth. Fever is not just teething.",
+    "tries": "A clean cool teether can help. Check the temperature if your baby feels hot."
+   }
+  ],
+  "soothe": [
+   "Hold close and sway, walk or sing",
+   "Offer the breast, or a feed",
+   "Soft steady sound such as a fan or a gentle hush",
+   "A walk outside or in a pram",
+   "Stroke the back, or try a warm bath"
+  ],
+  "urgent": [
+   "A weak or high-pitched cry, or one that does not sound like your baby",
+   "Hard or fast breathing, grunting, or blue, grey or very pale skin",
+   "A fit, floppiness, or cannot be woken properly",
+   "A rash that does not fade when a glass is pressed on it",
+   "Fever in a baby under 3 months"
+  ],
+  "doctor": [
+   "Not feeding well or repeated vomiting",
+   "Fewer wet nappies than usual",
+   "Crying that you cannot explain and that worries you",
+   "Not gaining weight"
+  ],
+  "colic": "If a healthy baby cries more than 3 hours a day, on 3 days a week, for a week or more, it may be colic. It usually passes by 3 to 4 months. Still see a doctor to rule out other causes.",
+  "parent": "Never shake a baby. If you are at the end of your patience, put your baby down on their back in a safe cot, step out, breathe, and call someone. Go back in a few minutes.",
+  "decoding": "You may have seen videos or apps that say each cry sound means one thing. In a 2023 study of nearly 40,000 cries, neither computers nor trained adults could tell hunger, discomfort and wanting company apart much better than guessing. So we do not offer cry sounds to match. Watch your baby's signals and the situation instead."
+ },
+ "guide": [
+  {
+   "title": "Is my baby getting enough milk?",
+   "emoji": "🍼",
+   "min": 0,
+   "max": 5,
+   "points": [
+    "Feeds 8 to 12 times a day in the early weeks",
+    "By about day 5, several wet nappies a day, around 6 or more",
+    "Gaining weight after the first two weeks",
+    "Seems settled after most feeds"
+   ],
+   "doctor": "Very few wet nappies, very sleepy and hard to wake for feeds, or not gaining weight."
+  },
+  {
+   "title": "Nappies and poo",
+   "emoji": "🧷",
+   "min": 0,
+   "max": 11,
+   "points": [
+    "The first poos are dark and sticky. This changes to yellow or brown within a few days",
+    "Breastfed poo is often soft, runny and yellow. It can happen after every feed or only every few days",
+    "Colour changes again when solid food starts"
+   ],
+   "doctor": "White or very pale grey poo, blood, black poo after the first few days, or watery poo many times a day."
+  },
+  {
+   "title": "Safe sleep",
+   "emoji": "🌙",
+   "min": 0,
+   "max": 11,
+   "points": [
+    "Always on the back, for naps and nights",
+    "A firm, flat mattress with no pillow, duvet, bumper or soft toys",
+    "Same room as you for the first 6 months",
+    "No smoke around your baby. Not too hot",
+    "Never sleep with your baby on a sofa or chair"
+   ],
+   "doctor": "Breathing that is hard, pauses for long, or lips that turn blue or grey. This is an emergency."
+  },
+  {
+   "title": "Fever",
+   "emoji": "🌡️",
+   "min": 0,
+   "max": 36,
+   "points": [
+    "38°C or higher is a fever. Use a digital thermometer under the arm",
+    "Offer plenty of feeds and drinks. Do not wrap up too warmly",
+    "Ask a doctor or pharmacist before any medicine, and follow the dose for your child's age"
+   ],
+   "doctor": "38°C or higher under 3 months, or 39°C or higher at 3 to 6 months: get help now. Also for a fit, a rash that does not fade, or a very floppy child."
+  },
+  {
+   "title": "Teething",
+   "emoji": "🦷",
+   "min": 3,
+   "max": 30,
+   "points": [
+    "First teeth often show around 6 months, but earlier or later is fine",
+    "Drooling and chewing are common",
+    "A clean cool teething ring can help",
+    "Brush new teeth twice a day with a smear of fluoride toothpaste"
+   ],
+   "doctor": "Teething does not cause high fever or diarrhoea. Get those checked."
+  },
+  {
+   "title": "Spitting up",
+   "emoji": "💧",
+   "min": 0,
+   "max": 11,
+   "points": [
+    "Bringing up a little milk is very common",
+    "Hold upright for a while after feeds",
+    "It usually gets better as your baby starts to sit"
+   ],
+   "doctor": "Forceful vomiting, green or bloody vomit, poor weight gain or clear distress with feeds."
+  },
+  {
+   "title": "Yellow skin in a newborn",
+   "emoji": "🌼",
+   "min": 0,
+   "max": 0,
+   "points": [
+    "Mild jaundice is common in the first two weeks",
+    "Feeding often helps it clear"
+   ],
+   "doctor": "Yellow in the first 24 hours, spreading or deep yellow, a sleepy baby who will not feed, or still yellow after 2 weeks."
+  },
+  {
+   "title": "Gagging or choking?",
+   "emoji": "🥄",
+   "min": 5,
+   "max": 14,
+   "points": [
+    "Gagging is loud, with coughing and a red face. It is how babies learn to manage food",
+    "Choking is often quiet: no cough, no cry, no breath",
+    "Stay calm while your child can cough"
+   ],
+   "doctor": "Cannot breathe, cry or cough: start choking first aid and call your local emergency number."
+  },
+  {
+   "title": "Fussy eating",
+   "emoji": "🥦",
+   "min": 9,
+   "max": 36,
+   "points": [
+    "Refusing new food is normal around the second year",
+    "Offer it again another day with no pressure",
+    "Eat the same food together",
+    "Appetite goes up and down with growth"
+   ],
+   "doctor": "Weight loss, very few foods accepted, or gagging and distress at most meals."
+  },
+  {
+   "title": "Tantrums",
+   "emoji": "🌧️",
+   "min": 12,
+   "max": 36,
+   "points": [
+    "Big feelings come before the words for them",
+    "Stay close and calm. Keep your child safe",
+    "Name the feeling, then move on",
+    "Simple routines and two choices help"
+   ],
+   "doctor": "Tantrums with breath holding and fainting, self-injury, or loss of skills your child had."
+  },
+  {
+   "title": "Looking after you",
+   "emoji": "💛",
+   "min": 0,
+   "max": 12,
+   "points": [
+    "Tiredness and tears in the first week or two are common",
+    "Sleep when you can. Say yes to help",
+    "Eat and drink regularly"
+   ],
+   "doctor": "Low mood or worry lasting more than two weeks, or any thought of harming yourself or your baby: tell a doctor today."
   }
  ]
 }

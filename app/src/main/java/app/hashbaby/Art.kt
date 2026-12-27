@@ -1,21 +1,33 @@
 package app.hashbaby
 
+import android.content.Context
 import android.graphics.BitmapFactory
+import android.util.LruCache
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
+import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.material3.Text
 import androidx.compose.ui.unit.TextUnit
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+
+private val cache = LruCache<String, ImageBitmap>(48)
+
+/** Screenshot tests set this so that photos are on screen in the first frame. */
+var loadPhotosAtOnce = false
+
+private fun decode(context: Context, key: String): ImageBitmap? = runCatching {
+    context.assets.open("photos/$key.jpg").use { BitmapFactory.decodeStream(it).asImageBitmap() }
+}.getOrNull()?.also { cache.put(key, it) }
 
 private fun tint(group: String): List<Color> = when (group) {
     "Grains" -> listOf(Color(0xFFFFF0CC), Color(0xFFF6D58E))
@@ -27,16 +39,13 @@ private fun tint(group: String): List<Color> = when (group) {
     else -> listOf(Color(0xFFEFE6DC), Color(0xFFD5C2AA))
 }
 
-/** Shows assets/photos/<name>.jpg when it exists, and a tinted illustration tile until then. */
+/** The food's photo from assets, with a tinted tile while loading or if there is none. */
 @Composable
 fun FoodArt(food: Food, emojiSize: TextUnit, modifier: Modifier = Modifier) {
     val context = LocalContext.current
-    val photo by produceState<androidx.compose.ui.graphics.ImageBitmap?>(null, food.name) {
-        value = withContext(Dispatchers.IO) {
-            runCatching {
-                context.assets.open("photos/${slug(food.name)}.jpg").use { BitmapFactory.decodeStream(it).asImageBitmap() }
-            }.getOrNull()
-        }
+    val key = slug(food.name)
+    val photo by produceState(cache.get(key) ?: if (loadPhotosAtOnce) decode(context, key) else null, key) {
+        if (value == null) value = withContext(Dispatchers.IO) { decode(context, key) }
     }
     Box(modifier.background(Brush.linearGradient(tint(food.group))), contentAlignment = Alignment.Center) {
         val image = photo

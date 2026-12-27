@@ -4,6 +4,7 @@ import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
@@ -16,43 +17,48 @@ private val Nunito = FontFamily(
 )
 
 private val Light = lightColorScheme(
-    primary = Color(0xFF1F5C4A), onPrimary = Color.White,
-    primaryContainer = Color(0xFFDCEFE4), onPrimaryContainer = Color(0xFF0C2E24),
-    secondaryContainer = Color(0xFFFFE3C2), onSecondaryContainer = Color(0xFF4A2B05),
-    background = Color(0xFFFBF7F0), onBackground = Color(0xFF1E2421),
-    surface = Color(0xFFFBF7F0), onSurface = Color(0xFF1E2421),
-    surfaceVariant = Color(0xFFF1EADF), onSurfaceVariant = Color(0xFF5F6661),
+    primary = Color(0xFF23483B), onPrimary = Color.White,
+    primaryContainer = Color(0xFFE1EDE4), onPrimaryContainer = Color(0xFF142F25),
+    secondary = Color(0xFFB4532F), onSecondary = Color.White,
+    secondaryContainer = Color(0xFFFBE6D9), onSecondaryContainer = Color(0xFF5C2812),
+    background = Color(0xFFFAF6F0), onBackground = Color(0xFF23211D),
+    surface = Color(0xFFFAF6F0), onSurface = Color(0xFF23211D),
+    surfaceVariant = Color(0xFFF1EBE1), onSurfaceVariant = Color(0xFF6B665E),
     surfaceContainer = Color(0xFFFFFFFF), surfaceContainerLow = Color(0xFFFFFFFF),
-    error = Color(0xFFB3382C), errorContainer = Color(0xFFFFE1DC), onErrorContainer = Color(0xFF5A130C)
+    surfaceContainerHigh = Color(0xFFFFFFFF), outlineVariant = Color(0xFFE7E0D4),
+    error = Color(0xFFB3382C), errorContainer = Color(0xFFFCE4E0), onErrorContainer = Color(0xFF5E150E)
 )
 
 private val Dark = darkColorScheme(
-    primary = Color(0xFF9AD6BC), onPrimary = Color(0xFF00382A),
-    primaryContainer = Color(0xFF1D4A3B), onPrimaryContainer = Color(0xFFDCEFE4),
-    secondaryContainer = Color(0xFF5C3F17), onSecondaryContainer = Color(0xFFFFE3C2),
-    background = Color(0xFF121513), surface = Color(0xFF121513),
-    surfaceVariant = Color(0xFF272C29), surfaceContainer = Color(0xFF1C211E),
-    surfaceContainerLow = Color(0xFF1C211E)
+    primary = Color(0xFFA7D5BF), onPrimary = Color(0xFF0C3326),
+    primaryContainer = Color(0xFF22443A), onPrimaryContainer = Color(0xFFDDEDE3),
+    secondary = Color(0xFFF2A987), onSecondary = Color(0xFF4A1F0C),
+    secondaryContainer = Color(0xFF4E2F20), onSecondaryContainer = Color(0xFFFFDCCB),
+    background = Color(0xFF151412), surface = Color(0xFF151412),
+    onBackground = Color(0xFFEDE8E0), onSurface = Color(0xFFEDE8E0),
+    surfaceVariant = Color(0xFF2B2925), onSurfaceVariant = Color(0xFFB8B2A8),
+    surfaceContainer = Color(0xFF201E1B), surfaceContainerLow = Color(0xFF201E1B),
+    surfaceContainerHigh = Color(0xFF272521), outlineVariant = Color(0xFF38352F),
+    errorContainer = Color(0xFF52201A), onErrorContainer = Color(0xFFFFDAD5)
 )
 
-private fun type(): Typography {
-    val base = Typography()
-    fun androidx.compose.ui.text.TextStyle.n(w: FontWeight = FontWeight.Normal) = copy(fontFamily = Nunito, fontWeight = w)
-    return Typography(
-        displayMedium = base.displayMedium.n(FontWeight.ExtraBold),
-        headlineLarge = base.headlineLarge.n(FontWeight.ExtraBold).copy(fontSize = 34.sp),
-        headlineMedium = base.headlineMedium.n(FontWeight.ExtraBold),
-        titleLarge = base.titleLarge.n(FontWeight.ExtraBold),
-        titleMedium = base.titleMedium.n(FontWeight.Bold),
-        bodyLarge = base.bodyLarge.n(),
-        bodyMedium = base.bodyMedium.n(),
-        bodySmall = base.bodySmall.n(),
-        labelLarge = base.labelLarge.n(FontWeight.Bold),
-        labelMedium = base.labelMedium.n(FontWeight.Bold),
-        labelSmall = base.labelSmall.n(FontWeight.Bold)
-    )
-}
+private fun style(size: Int, line: Int, weight: FontWeight, spacing: Float = 0f) = TextStyle(
+    fontFamily = Nunito, fontSize = size.sp, lineHeight = line.sp, fontWeight = weight, letterSpacing = spacing.sp)
+
+private val Type = Typography(
+    displayMedium = style(44, 50, FontWeight.ExtraBold, -0.5f),
+    headlineLarge = style(30, 36, FontWeight.ExtraBold, -0.3f),
+    headlineMedium = style(25, 31, FontWeight.ExtraBold, -0.2f),
+    titleLarge = style(20, 26, FontWeight.ExtraBold),
+    titleMedium = style(16, 22, FontWeight.Bold),
+    bodyLarge = style(16, 25, FontWeight.Normal),
+    bodyMedium = style(14, 21, FontWeight.Normal),
+    bodySmall = style(12, 17, FontWeight.Normal),
+    labelLarge = style(14, 20, FontWeight.Bold),
+    labelMedium = style(12, 16, FontWeight.Bold, 0.3f),
+    labelSmall = style(11, 15, FontWeight.Bold, 0.8f)
+)
 
 @Composable
-fun HashBabyTheme(content: @Composable () -> Unit) =
-    MaterialTheme(colorScheme = if (isSystemInDarkTheme()) Dark else Light, typography = type(), content = content)
+fun LittleTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) =
+    MaterialTheme(colorScheme = if (dark) Dark else Light, typography = Type, content = content)

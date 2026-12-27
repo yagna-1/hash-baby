@@ -1,18 +1,52 @@
 package app.hashbaby
 
+import java.time.LocalDate
+import java.time.temporal.ChronoUnit
+
 data class Food(val name: String, val local: String, val minMonths: Int, val prep: String,
                 val older: String, val allergen: String, val choking: String,
-                val group: String = "", val emoji: String = "")
+                val group: String = "", val emoji: String = "",
+                val about: String = "", val nutrients: List<String> = emptyList())
 data class Play(val minMonths: Int, val maxMonths: Int, val kind: String, val title: String,
                 val how: String, val safety: String)
+data class Mistake(val mistake: String, val why: String, val fix: String,
+                   val minMonths: Int = 0, val maxMonths: Int = MAX_MONTHS)
+/** An "Is this normal?" topic. */
+data class Topic(val title: String, val emoji: String, val minMonths: Int, val maxMonths: Int,
+                 val points: List<String>, val doctor: String)
 
-data class Mistake(val mistake: String, val why: String, val fix: String)
+/** One stop on the birth-to-three timeline. It starts on day [fromDay] of life. */
+data class Stage(val fromDay: Int, val whenLabel: String, val title: String, val intro: String,
+                 val skills: List<String>, val feeding: String, val care: String, val watch: String)
+
+data class CryReason(val title: String, val signs: String, val tries: String)
+class Cry(val intro: String, val reasons: List<CryReason>, val soothe: List<String>,
+          val urgent: List<String>, val doctor: List<String>, val colic: String, val parent: String, val decoding: String)
 
 const val MAX_MONTHS = 36
 
-fun monthIndex(year: Int, month: Int) = year * 12 + month - 1
+/** Age as parents say it: completed months plus the days since. [totalDays] is 0 on the day of birth. */
+data class Age(val months: Int, val days: Int, val totalDays: Int) {
+    val label: String get() = when {
+        months == 0 -> plural(days, "day")
+        days == 0 -> plural(months, "month")
+        else -> "${plural(months, "month")} ${plural(days, "day")}"
+    }
+}
 
-fun ageMonths(birth: Int, now: Int) = (now - birth).coerceIn(0, MAX_MONTHS)
+private fun plural(n: Int, word: String) = if (n == 1) "1 $word" else "$n ${word}s"
+
+fun ageOn(birth: LocalDate, today: LocalDate): Age {
+    val b = if (birth.isAfter(today)) today else birth
+    val months = ChronoUnit.MONTHS.between(b, today).toInt()
+    val days = ChronoUnit.DAYS.between(b.plusMonths(months.toLong()), today).toInt()
+    return Age(months.coerceAtMost(MAX_MONTHS), if (months >= MAX_MONTHS) 0 else days,
+        ChronoUnit.DAYS.between(b, today).toInt())
+}
+
+/** The birth date for "so many months and days old". */
+fun birthFor(months: Int, days: Int, today: LocalDate): LocalDate =
+    today.minusMonths(months.toLong()).minusDays(days.toLong())
 
 /** Photo file name for a food, e.g. "Sweet potato" -> "sweet-potato". */
 fun slug(name: String) = name.lowercase().replace(Regex("[^a-z0-9]+"), "-").trim('-')
@@ -23,9 +57,12 @@ fun ideasFor(all: List<Play>, age: Int, day: Long, offsets: Map<String, Int>): L
         .groupBy { it.kind }
         .map { (kind, list) -> list[((day + (offsets[kind] ?: 0)) % list.size).toInt()] }
 
+fun stageFor(all: List<Stage>, totalDays: Int): Stage = all.lastOrNull { totalDays >= it.fromDay } ?: all.first()
+
 fun searchFoods(all: List<Food>, query: String): List<Food> {
     val q = query.trim()
     return all.filter {
-        q.isEmpty() || it.name.contains(q, true) || it.local.contains(q, true) || it.allergen.contains(q, true)
+        q.isEmpty() || it.name.contains(q, true) || it.local.contains(q, true) ||
+            it.allergen.contains(q, true) || it.nutrients.any { n -> n.contains(q, true) }
     }
 }
