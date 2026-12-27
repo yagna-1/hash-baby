@@ -27,6 +27,12 @@ class LogicTest {
             }
     }
 
+    @Test fun diaryKeepsAWeek() {
+        val d = Diary().log(Kind.Feed, 0).log(Kind.Wet, Diary.WEEK - 1).log(Kind.Feed, Diary.WEEK)
+        assertEquals(listOf(Kind.Feed, Kind.Wet), d.entries.map { it.kind })
+        assertEquals(1, d.count(Kind.Feed, 1))
+    }
+
     @Test fun tryAnotherMovesOn() {
         val all = listOf("a", "b").map { Play(0, 5, "Senses", it, "", "") }
         assertEquals("a", ideasFor(all, 3, 0, emptyMap()).single().title)

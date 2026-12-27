@@ -67,11 +67,19 @@ class ScreenshotTest {
         Case("full-mistakes", 8, 0, Tab.Today, Route.MISTAKES),
         Case("full-sources", 8, 0, Tab.Today, Route.SOURCES),
         Case("full-guide", 8, 0, Tab.Today, Route.GUIDE),
-        Case("full-guide-newborn", 0, 2, Tab.Today, Route.GUIDE)))
+        Case("full-guide-newborn", 0, 2, Tab.Today, Route.GUIDE),
+        Case("full-diary", 2, 0, Tab.Today, Route.DIARY)))
 
     @Test fun everyFood() = draw(content.foods.map {
         Case("food-${slug(it.name)}", 8, 0, Tab.Today, Route.food(it.name))
     })
+
+    @Test fun oneTapLogsAFeed() {
+        compose.setContent { LittleTheme(false) { App(content, birthFor(2, 0, today), LocalDate.now(), startRoute = Route.DIARY) {} } }
+        compose.onNodeWithText("🍼  Feed").performClick()
+        compose.onNodeWithText("Feeds 1  ·  Wet 0  ·  Dirty 0").assertExists()
+        shot("diary-logged")
+    }
 
     @Test fun tappingOpensCryReason() {
         compose.setContent { LittleTheme(false) { App(content, birthFor(2, 0, today), today, Tab.Crying) {} } }

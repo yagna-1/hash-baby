@@ -2258,7 +2258,7 @@
    ],
    "feeding": "Start breastfeeding in the first hour if you can. The first thick yellow milk, colostrum, is small in amount and exactly enough.",
    "care": "Keep your baby warm, skin to skin. Ask which birth vaccines and newborn checks are given where you live.",
-   "watch": "Get help at once for hard or fast breathing, blue or grey lips, floppiness, or if your baby will not feed."
+   "watch": "Go to a doctor at once for hard or fast breathing, blue or grey lips, floppiness, or if your baby will not feed."
   },
   {
    "fromDay": 1,
@@ -2574,7 +2574,7 @@
     "No smoke around your baby. Not too hot",
     "Never sleep with your baby on a sofa or chair"
    ],
-   "doctor": "Breathing that is hard, pauses for long, or lips that turn blue or grey. This is an emergency."
+   "doctor": "Breathing that is hard, pauses for long, or lips that turn blue or grey. Go to a hospital at once."
   },
   {
    "title": "Fever",
@@ -2586,7 +2586,7 @@
     "Offer plenty of feeds and drinks. Do not wrap up too warmly",
     "Ask a doctor or pharmacist before any medicine, and follow the dose for your child's age"
    ],
-   "doctor": "38°C or higher under 3 months, or 39°C or higher at 3 to 6 months: get help now. Also for a fit, a rash that does not fade, or a very floppy child."
+   "doctor": "38°C or higher under 3 months, or 39°C or higher at 3 to 6 months: visit a doctor now. Also for a fit, a rash that does not fade, or a very floppy child."
   },
   {
    "title": "Teething",
@@ -2634,7 +2634,7 @@
     "Choking is often quiet: no cough, no cry, no breath",
     "Stay calm while your child can cough"
    ],
-   "doctor": "Cannot breathe, cry or cough: start choking first aid and call your local emergency number."
+   "doctor": "Cannot breathe, cry or cough: start choking first aid and have someone get an ambulance."
   },
   {
    "title": "Fussy eating",

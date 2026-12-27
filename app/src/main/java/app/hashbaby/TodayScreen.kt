@@ -62,6 +62,19 @@ fun TodayScreen(content: Content, age: Age, day: Long, go: (String) -> Unit, ope
             }
         }
         item {
+            Block(onClick = { go(Route.DIARY) }) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Mark("📝")
+                    Spacer(Modifier.width(14.dp))
+                    Column {
+                        Text("Daily log", style = MaterialTheme.typography.titleMedium)
+                        Text("Feeds, nappies, sleep and doctor questions", style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+            }
+        }
+        item {
             Block(color = MaterialTheme.colorScheme.primary, onClick = { open(Tab.Journey) }) {
                 val ink = MaterialTheme.colorScheme.onPrimary
                 Eyebrow(stage.whenLabel, ink.copy(alpha = 0.75f))

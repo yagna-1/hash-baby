@@ -6,7 +6,7 @@ S(0,"Day 1","Welcome, little one","A big day for both of you. Rest, hold your ba
  ["Calms on your chest, skin to skin","Turns towards the breast","May be awake and alert for the first hour, then very sleepy"],
  "Start breastfeeding in the first hour if you can. The first thick yellow milk, colostrum, is small in amount and exactly enough.",
  "Keep your baby warm, skin to skin. Ask which birth vaccines and newborn checks are given where you live.",
- "Get help at once for hard or fast breathing, blue or grey lips, floppiness, or if your baby will not feed."),
+ "Go to a doctor at once for hard or fast breathing, blue or grey lips, floppiness, or if your baby will not feed."),
 S(1,"Days 2 to 6","Learning to feed","Feeds are frequent and sleep comes in short bursts. That is normal.",
  ["Wakes to feed","Grips your finger","Startles at sudden sounds"],
  "Feed whenever your baby asks, usually 8 to 12 times a day, day and night. Wet nappies should increase each day.",

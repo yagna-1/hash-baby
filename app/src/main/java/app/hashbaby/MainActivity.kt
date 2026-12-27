@@ -18,7 +18,9 @@ class MainActivity : ComponentActivity() {
             LittleTheme {
                 App(content, saved, LocalDate.now(),
                     savedTried = prefs.getStringSet("tried", emptySet()).orEmpty().toSet(),
-                    saveTried = { prefs.edit().putStringSet("tried", it).apply() }) { prefs.edit().putLong("birthDay", it.toEpochDay()).apply() }
+                    saveTried = { prefs.edit().putStringSet("tried", it).apply() },
+                    savedDiary = Diary.read(prefs.getString("diary", null)),
+                    saveDiary = { prefs.edit().putString("diary", it.write()).apply() }) { prefs.edit().putLong("birthDay", it.toEpochDay()).apply() }
             }
         }
     }

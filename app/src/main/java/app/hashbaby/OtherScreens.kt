@@ -73,9 +73,9 @@ fun CryScreen(cry: Cry, go: (String) -> Unit) {
         item { Heading("Why is my baby crying?", cry.intro) }
         item {
             Block(color = MaterialTheme.colorScheme.errorContainer) {
-                Eyebrow("Get medical help now", alarm)
+                Eyebrow("Visit a doctor now", alarm)
                 cry.urgent.forEach { CompositionLocalProvider(LocalContentColor provides alarm) { Bullet(it, alarm) } }
-                Text("Call your local emergency number.", style = MaterialTheme.typography.titleMedium, color = alarm)
+                Text("Go to a hospital or your doctor straight away.", style = MaterialTheme.typography.titleMedium, color = alarm)
             }
         }
         item { Section("Check these one by one") }
@@ -177,7 +177,7 @@ fun FirstAidScreen(back: () -> Unit) = SubPage("First aid", back) {
         Block(color = MaterialTheme.colorScheme.errorContainer) {
             CompositionLocalProvider(LocalContentColor provides MaterialTheme.colorScheme.onErrorContainer) {
                 Eyebrow("Choking: cannot cough, cry or breathe", MaterialTheme.colorScheme.onErrorContainer)
-                Text("Shout for help. Have someone call your local emergency number.", style = MaterialTheme.typography.titleMedium)
+                Text("Start at once and shout for help. Someone else should get an ambulance.", style = MaterialTheme.typography.titleMedium)
                 Text("Under 1 year", style = MaterialTheme.typography.titleLarge)
                 Text("Up to 5 back blows, face down with the head low and supported. Then up to 5 chest thrusts. Never press on the tummy of a baby.")
                 Text("Over 1 year", style = MaterialTheme.typography.titleLarge)
@@ -187,7 +187,7 @@ fun FirstAidScreen(back: () -> Unit) = SubPage("First aid", back) {
         }
     }
     item { Block { Eyebrow("Severe allergic reaction")
-        Text("Trouble breathing, swollen tongue or throat, or pale and floppy: call your local emergency number at once.") } }
+        Text("Trouble breathing, swollen tongue or throat, or pale and floppy: this cannot wait. Get an ambulance.") } }
     item { Block { Eyebrow("Before trying allergens")
         Text("See a doctor first if your child has eczema or a food allergy, or your family has allergy, eczema, asthma or hay fever.")
         Text("Offer one new allergen at a time.") } }

@@ -8,6 +8,7 @@ A free, offline Android app for parents, from birth to age three: first foods, p
 - Age in months and days
 - Play ideas without screens
 - A crying check-list with warning signs
+- An "Is this normal?" guide, a one-tap daily log and doctor questions
 - Choking and allergy first aid
 
 **Sources:** WHO, NHS, CDC and India's ICMR-NIN food tables. The full list, and what was and was not checked, is in [SOURCES.md](SOURCES.md).

@@ -24,16 +24,19 @@ object Route {
     const val MISTAKES = "mistakes"
     const val SOURCES = "sources"
     const val GUIDE = "guide"
+    const val DIARY = "diary"
     fun food(name: String) = "food:$name"
 }
 
 @Composable
 fun App(content: Content, savedBirth: LocalDate?, today: LocalDate, start: Tab = Tab.Today,
         startRoute: String = "",
-        savedTried: Set<String> = emptySet(), saveTried: (Set<String>) -> Unit = {}, saveBirth: (LocalDate) -> Unit) {
+        savedTried: Set<String> = emptySet(), saveTried: (Set<String>) -> Unit = {},
+        savedDiary: Diary = Diary(), saveDiary: (Diary) -> Unit = {}, saveBirth: (LocalDate) -> Unit) {
     var birthDay by rememberSaveable { mutableStateOf(savedBirth?.toEpochDay()) }
     var route by rememberSaveable { mutableStateOf(if (savedBirth == null) Route.AGE else startRoute) }
     var tab by rememberSaveable { mutableStateOf(start) }
+    var diary by remember { mutableStateOf(savedDiary) }
     var tried by remember { mutableStateOf(savedTried) }
     val toggleTried: (String) -> Unit = { tried = if (it in tried) tried - it else tried + it; saveTried(tried) }
     val birth = birthDay?.let(LocalDate::ofEpochDay) ?: birthFor(6, 0, today)
@@ -53,6 +56,7 @@ fun App(content: Content, savedBirth: LocalDate?, today: LocalDate, start: Tab =
             route == Route.AID -> FirstAidScreen(back)
             route == Route.MISTAKES -> MistakesScreen(content.mistakes, age, back)
             route == Route.GUIDE -> GuideScreen(content.guide, age, back)
+            route == Route.DIARY -> DiaryScreen(diary, today, { diary = it; saveDiary(it) }, back)
             route == Route.SOURCES -> SourcesScreen(content.credits, back)
         }
         return
