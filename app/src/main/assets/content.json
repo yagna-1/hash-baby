@@ -404,7 +404,7 @@
    "allergen": "Pulses",
    "choking": "",
    "group": "Pulses",
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Folate",
@@ -424,7 +424,7 @@
    "allergen": "Pulses",
    "choking": "",
    "group": "Pulses",
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Iron",
@@ -444,7 +444,7 @@
    "allergen": "Pulses",
    "choking": "Whole chickpeas",
    "group": "Pulses",
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Fibre",
@@ -464,7 +464,7 @@
    "allergen": "Pulses",
    "choking": "Whole beans",
    "group": "Pulses",
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Iron",
@@ -484,7 +484,7 @@
    "allergen": "Pulses",
    "choking": "Whole peas",
    "group": "Pulses",
-   "emoji": "🫛",
+   "emoji": "🥗",
    "nutrients": [
     "Protein",
     "Vitamin C",
@@ -504,7 +504,7 @@
    "allergen": "Soya",
    "choking": "",
    "group": "Pulses",
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Calcium",
@@ -1245,7 +1245,7 @@
    "choking": "",
    "group": "Pulses",
    "minMonths": 6,
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Folate",
@@ -1265,7 +1265,7 @@
    "choking": "",
    "group": "Pulses",
    "minMonths": 6,
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Iron",
@@ -1285,7 +1285,7 @@
    "choking": "Whole beans",
    "group": "Pulses",
    "minMonths": 6,
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Iron",
@@ -1305,7 +1305,7 @@
    "choking": "Whole beans",
    "group": "Pulses",
    "minMonths": 6,
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Folate",
@@ -2056,7 +2056,7 @@
    "choking": "",
    "group": "Pulses",
    "minMonths": 6,
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Iron",
@@ -2077,7 +2077,7 @@
    "choking": "Whole firm beans",
    "group": "Pulses",
    "minMonths": 8,
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Iron",
@@ -2098,7 +2098,7 @@
    "choking": "Whole peas",
    "group": "Pulses",
    "minMonths": 8,
-   "emoji": "🫘",
+   "emoji": "🥣",
    "nutrients": [
     "Protein",
     "Iron",

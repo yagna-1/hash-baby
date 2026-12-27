@@ -24,7 +24,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 private fun groupMark(group: String) = when (group) {
-    "Grains" -> "🌾"; "Vegetables" -> "🥕"; "Fruits" -> "🍎"; "Pulses" -> "🫘"; "Dairy" -> "🥛"
+    "Grains" -> "🌾"; "Vegetables" -> "🥕"; "Fruits" -> "🍎"; "Pulses" -> "🥣"; "Dairy" -> "🥛"
     "Protein" -> "🥚"; "Nuts & seeds" -> "🥜"; "Dishes" -> "🍲"; else -> "🌈"
 }
 
