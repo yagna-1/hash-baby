@@ -7,7 +7,7 @@ data class Food(val name: String, val local: String, val minMonths: Int, val pre
                 val older: String, val allergen: String, val choking: String,
                 val group: String = "", val emoji: String = "",
                 val about: String = "", val nutrients: List<String> = emptyList(),
-                val icmr: Boolean = false)
+                val icmr: Boolean = false, val basis: String = "", val why: String = "")
 data class Play(val minMonths: Int, val maxMonths: Int, val kind: String, val title: String,
                 val how: String, val safety: String)
 data class Mistake(val mistake: String, val why: String, val fix: String,
@@ -60,6 +60,26 @@ fun ideasFor(all: List<Play>, age: Int, day: Long, offsets: Map<String, Int>): L
     all.filter { age in it.minMonths..it.maxMonths }
         .groupBy { it.kind }
         .map { (kind, list) -> list[((day + (offsets[kind] ?: 0)) % list.size).toInt()] }
+
+/** Foods that have just opened up: those whose starting age is the latest one this child has reached. */
+fun newFoods(all: List<Food>, months: Int): Pair<Int, List<Food>> {
+    val latest = all.map { it.minMonths }.filter { it <= months }.maxOrNull() ?: return 0 to emptyList()
+    return latest to all.filter { it.minMonths == latest }
+}
+
+/** How to feed at an age, from ICMR-NIN 2024 (meals, thickness) and the NHS (textures). */
+data class Eating(val meals: String, val texture: String)
+fun eatingAt(months: Int): Eating? = when {
+    months < 6 -> null
+    months < 7 -> Eating("Start with 2 or 3 teaspoons. Build up to 2 meals a day, along with breast milk.",
+        "Thick and soft, mashed or pureed. Not watery.")
+    months < 9 -> Eating("At least 2 meals a day, along with breast milk.",
+        "Thick mashed food with some soft lumps. Soft finger foods when your baby is ready.")
+    months < 12 -> Eating("At least 3 meals a day, along with breast milk.",
+        "Mashed, chopped and soft finger foods.")
+    else -> Eating("At least 3 meals a day. Keep breastfeeding if you can, up to 2 years.",
+        "Soft family food, cut small. No added sugar before 2 years, and go very easy on salt.")
+}
 
 fun stageFor(all: List<Stage>, totalDays: Int): Stage = all.lastOrNull { totalDays >= it.fromDay } ?: all.first()
 

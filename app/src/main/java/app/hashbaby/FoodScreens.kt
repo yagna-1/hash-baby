@@ -104,9 +104,12 @@ fun FoodScreen(food: Food, age: Age, tried: Boolean, toggleTried: () -> Unit, ba
             }
         }
         item { Text(food.about, Modifier.padding(horizontal = Edge)) }
-        if (food.icmr) item {
-            Text("✓ Named in ICMR-NIN's infant feeding guidance", Modifier.padding(horizontal = Edge),
-                style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
+        item {
+            Block(color = Pastel.violet) {
+                Eyebrow("Why from ${food.minMonths} months")
+                Text(food.basis, style = MaterialTheme.typography.titleMedium)
+                Text(food.why, style = MaterialTheme.typography.bodyMedium)
+            }
         }
         if (age.months < food.minMonths) item {
             Block(color = MaterialTheme.colorScheme.errorContainer) {
@@ -118,12 +121,14 @@ fun FoodScreen(food: Food, age: Age, tried: Boolean, toggleTried: () -> Unit, ba
             Block(color = Pastel.green) {
                 Text(if (food.minMonths < 9) "${food.minMonths} to 8 months" else "Getting started",
                     style = MaterialTheme.typography.titleMedium)
+                if (age.months >= food.minMonths && age.months < 9) ForNow()
                 Text(food.prep)
             }
         }
         item {
             Block(color = Pastel.blue) {
                 Text(if (food.minMonths < 9) "9 months and up" else "Later on", style = MaterialTheme.typography.titleMedium)
+                if (food.minMonths < 9 && age.months >= 9) ForNow()
                 Text(food.older)
             }
         }
@@ -159,3 +164,6 @@ fun FoodScreen(food: Food, age: Age, tried: Boolean, toggleTried: () -> Unit, ba
         item { TextButton({ go(Route.AID) }, Modifier.padding(horizontal = 8.dp)) { Text("Choking and allergy first aid") } }
     }
 }
+
+@Composable
+private fun ForNow() = Chip("For your child now", Color.White, MaterialTheme.colorScheme.secondary)

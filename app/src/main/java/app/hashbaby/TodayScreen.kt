@@ -73,6 +73,15 @@ fun TodayScreen(content: Content, age: Age, day: Long, go: (String) -> Unit, ope
                 Tile(stage.title, stage.whenLabel, Pastel.blue, Modifier.weight(1f), { Blocks(50.dp) }) { open(Tab.Journey) }
             }
         }
+        eatingAt(age.months)?.let { eating ->
+            item {
+                Block(color = Pastel.orange) {
+                    Eyebrow("Eating at this age")
+                    Text(eating.meals, style = MaterialTheme.typography.titleMedium)
+                    Text(eating.texture)
+                }
+            }
+        }
         if (foods.isEmpty()) {
             item {
                 Block(color = Pastel.green) {
@@ -84,6 +93,11 @@ fun TodayScreen(content: Content, age: Age, day: Long, go: (String) -> Unit, ope
         } else {
             val pick = foods[(day % foods.size).toInt()]
             item { PhotoHero(pick, "Try today") { go(Route.food(pick.name)) } }
+            val (since, fresh) = newFoods(content.foods, age.months)
+            if (since > 6) {
+                item { Section("New since $since months") }
+                item { Shelf(fresh, go) }
+            }
             listOf("Iron" to "Iron-rich foods", "Vitamin C" to "Vitamin C, helps iron soak in", "Calcium" to "For growing bones")
                 .forEach { (nutrient, title) ->
                     item { Section(title) }

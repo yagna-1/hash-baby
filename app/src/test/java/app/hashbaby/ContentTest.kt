@@ -23,6 +23,15 @@ class ContentTest {
         }
     }
 
+    @Test fun everyFoodSaysWhyItStartsWhenItDoes() {
+        for (f in content.foods) {
+            assertTrue(f.name, f.basis.isNotBlank() && f.why.isNotBlank() && f.minMonths >= 6)
+            if (f.basis == "Family food from 1 year") assertTrue("${f.name} must wait", f.minMonths >= 12)
+        }
+        for (name in listOf("Egg", "Fish", "Chicken", "Mutton", "Prawns", "Rohu"))
+            assertTrue(name, content.foods.first { it.name == name }.minMonths >= 8)
+    }
+
     @Test fun everyMonthHasPlayAndEveryDayHasAStage() {
         for (m in 0..MAX_MONTHS) assertTrue("month $m", ideasFor(content.play, m, 0, emptyMap()).isNotEmpty())
         assertEquals(0, content.journey.first().fromDay)

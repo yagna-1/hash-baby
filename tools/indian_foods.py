@@ -40,18 +40,6 @@ Catla|Botchee|Protein|8|Cook through, remove every bone and mash.|Soft flakes.|F
 Crab|Peethalu|Protein|12|Cook thoroughly and mash only the meat, checking for shell.|Finely shredded meat.|Shellfish|Shell pieces|Protein, Calcium|Soft crab meat gives protein and calcium. It is a common allergen, so start small.
 """
 # Foods that ICMR-NIN's Dietary Guidelines for Indians 2024 names in its infant feeding pages.
-ICMR = ["Ragi porridge","Rice and moong dal khichdi","Rice","Poha","Wheat","Bajra","Maize","Jowar",
-"Toor dal","Moong dal","Urad dal","Chana dal","Masoor dal","Black-eyed peas","Rajma","Spinach","Amaranth leaves",
-"Fenugreek leaves","Mint","Colocasia leaves","Bottle gourd","Ridge gourd","Ivy gourd","Malabar spinach",
-"Peanut","Almond","Cashew","Walnut","Pistachio","Coconut","Sesame","Egg","Fish","Chicken","Mutton",
-"Apple","Chikoo","Watermelon","Banana","Orange","Papaya","Mango"]
-# Added to the end of a food's description.
-NOTES = {n:" ICMR-NIN's sample menus bring this in from 8 months. WHO and NHS say it can start any time from 6 months."
-         for n in ["Egg","Fish","Chicken","Mutton"]}
-NOTES.update({n:" The Indian Academy of Pediatrics lists this among foods to hold back on while starting solids."
-              for n in ["Bread","Cheese"]})
-NOTES.update({n:" Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure."
-              for n in ["Indian jujube","Litchi","Wood apple","Jamun","Raw papaya","Crab","Gongura"]})
 def rows():
     keys="name local group minMonths prep older allergen choking nutrients about".split()
     out=[]

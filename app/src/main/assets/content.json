@@ -17,7 +17,9 @@
     "Fibre"
    ],
    "about": "Ragi has far more calcium than rice or wheat, which helps growing bones. It also carries iron, and it cooks into a smooth porridge that is easy to swallow.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Rice and moong dal khichdi",
@@ -35,7 +37,9 @@
     "Folate"
    ],
    "about": "Rice and dal together give a fuller mix of protein than either alone. It is soft, gentle on the tummy and easy to add vegetables to.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Banana",
@@ -53,7 +57,9 @@
     "Vitamin B"
    ],
    "about": "A ready-made soft food. It gives quick energy and potassium, which muscles use, and needs no cooking.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Carrot",
@@ -70,7 +76,9 @@
     "Fibre"
    ],
    "about": "The orange colour is beta-carotene, which the body turns into vitamin A for eyes and immunity.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Sweet potato",
@@ -88,7 +96,9 @@
     "Energy"
    ],
    "about": "Filling and naturally sweet. Orange-fleshed ones are a good source of vitamin A, and the fibre helps with hard stools.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Curd",
@@ -106,12 +116,14 @@
     "Probiotics"
    ],
    "about": "Gives calcium and protein, and live cultures that may be good for the gut. Use plain curd made from pasteurised or boiled milk.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Egg",
    "local": "Guddu",
-   "minMonths": 6,
+   "minMonths": 8,
    "prep": "Cook until white and yolk are solid, then mash.",
    "older": "Strips of well cooked omelette, no salt.",
    "allergen": "Egg",
@@ -123,8 +135,10 @@
     "Vitamin B12",
     "Healthy fats"
    ],
-   "about": "One of the most complete foods you can offer. It has protein, B12 and choline, which the brain uses as it grows. ICMR-NIN's sample menus bring this in from 8 months. WHO and NHS say it can start any time from 6 months.",
-   "icmr": true
+   "about": "One of the most complete foods you can offer. It has protein, B12 and choline, which the brain uses as it grows.",
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK). ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age."
   },
   {
    "name": "Peanut",
@@ -142,12 +156,14 @@
     "Vitamin B"
    ],
    "about": "Energy-dense and rich in protein. Offering smooth peanut early and often is linked with a lower chance of peanut allergy.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Fish",
    "local": "Chepa",
-   "minMonths": 6,
+   "minMonths": 8,
    "prep": "Cook fully, remove every bone, flake and mash.",
    "older": "Soft boneless flakes.",
    "allergen": "Fish",
@@ -159,8 +175,10 @@
     "Omega-3",
     "Iodine"
    ],
-   "about": "Soft protein, and oily fish bring omega-3 fats that support the brain and eyes. Check carefully for bones. ICMR-NIN's sample menus bring this in from 8 months. WHO and NHS say it can start any time from 6 months.",
-   "icmr": true
+   "about": "Soft protein, and oily fish bring omega-3 fats that support the brain and eyes. Check carefully for bones.",
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK). ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age."
   },
   {
    "name": "Suji",
@@ -177,7 +195,9 @@
     "Vitamin B"
    ],
    "about": "A quick-cooking wheat porridge. It is mostly for energy, so stir in dal, curd or nut powder to make it richer.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Sesame",
@@ -195,7 +215,9 @@
     "Healthy fats"
    ],
    "about": "Tiny seeds with a lot of calcium and iron. Grind them to a fine powder and sprinkle a little on food.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Apple",
@@ -212,12 +234,14 @@
     "Vitamin C"
    ],
    "about": "Mild and familiar. Cooked soft it is easy to eat, and its fibre helps keep the tummy moving.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Grapes",
    "local": "Draksha",
-   "minMonths": 6,
+   "minMonths": 12,
    "prep": "Remove seeds and skin, then mash.",
    "older": "Quarter lengthways.",
    "allergen": "",
@@ -230,7 +254,9 @@
     "Energy"
    ],
    "about": "Juicy and sweet. Always cut them lengthways into quarters, because a whole grape can block a child's airway.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Rice",
@@ -246,7 +272,9 @@
     "Energy"
    ],
    "about": "Easy to digest and rarely causes trouble. On its own it is mostly energy, so pair it with dal, vegetables, egg or meat.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Jowar",
@@ -264,7 +292,9 @@
     "Protein"
    ],
    "about": "A millet with plenty of fibre and some iron. Makes a good change from rice and wheat.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Bajra",
@@ -282,7 +312,9 @@
     "Protein"
    ],
    "about": "One of the better millets for iron. It is warming and filling.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Oats",
@@ -300,7 +332,9 @@
     "Vitamin B"
    ],
    "about": "Soft, filling and helpful for constipation. Cooks in minutes and takes fruit well.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Wheat",
@@ -318,7 +352,9 @@
     "Protein"
    ],
    "about": "A daily staple with fibre and protein. Wheat is a common allergen, so introduce it on its own first.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Poha",
@@ -335,12 +371,14 @@
     "Iron"
    ],
    "about": "Flattened rice that softens quickly. Add peas or peanut powder and a squeeze of lemon to help the iron absorb.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Idli",
    "local": "Idli",
-   "minMonths": 6,
+   "minMonths": 8,
    "prep": "Mash with a little water. Use batter without salt.",
    "older": "Soft strips.",
    "allergen": "",
@@ -353,7 +391,9 @@
     "Vitamin B"
    ],
    "about": "Steamed, soft and fermented, so it is easy to digest. Rice and urad dal together give useful protein.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies. A cooked dish with several ingredients and a firmer texture, so we suggest it from 8 months."
   },
   {
    "name": "Toor dal",
@@ -371,7 +411,9 @@
     "Fibre"
    ],
    "about": "The everyday dal. A good plant protein that also brings folate for new blood cells.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Masoor dal",
@@ -389,7 +431,9 @@
     "Folate"
    ],
    "about": "Cooks fast and breaks down soft. Gives iron and protein for growth.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Chickpeas",
@@ -407,7 +451,9 @@
     "Iron"
    ],
    "about": "Filling and rich in fibre. Mash them well or make a smooth hummus without added salt.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Rajma",
@@ -425,7 +471,9 @@
     "Fibre"
    ],
    "about": "A hearty bean with iron and protein. Cook it until very soft, and mash it.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Green peas",
@@ -443,7 +491,9 @@
     "Fibre"
    ],
    "about": "Sweet, with more protein than most vegetables. Squash each pea so it is not a choking risk.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Tofu (soya)",
@@ -461,7 +511,9 @@
     "Iron"
    ],
    "about": "Soft protein that needs almost no chewing. Tofu set with calcium is good for bones too.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Paneer",
@@ -478,7 +530,9 @@
     "Calcium"
    ],
    "about": "Fresh cheese with plenty of protein and calcium. Soft pieces are a great first finger food.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names milk foods, though not this one by name."
   },
   {
    "name": "Cow's milk",
@@ -496,7 +550,9 @@
     "Vitamin B12"
    ],
    "about": "Fine in cooking from 6 months, but not as a main drink before 12 months, as it is low in iron.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Ghee",
@@ -513,12 +569,14 @@
     "Energy"
    ],
    "about": "A small spoon adds energy and helps the body absorb vitamin A from vegetables.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Chicken",
    "local": "Kodi mamsam",
-   "minMonths": 6,
+   "minMonths": 8,
    "prep": "Cook through, then mince finely.",
    "older": "Soft shreds. No skin or bone.",
    "allergen": "",
@@ -530,13 +588,15 @@
     "Iron",
     "Zinc"
    ],
-   "about": "Meat iron is absorbed much better than plant iron. Also gives zinc for immunity. ICMR-NIN's sample menus bring this in from 8 months. WHO and NHS say it can start any time from 6 months.",
-   "icmr": true
+   "about": "Meat iron is absorbed much better than plant iron. Also gives zinc for immunity.",
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK). ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age."
   },
   {
    "name": "Mutton",
    "local": "Meka mamsam",
-   "minMonths": 6,
+   "minMonths": 8,
    "prep": "Cook until very tender, then mince.",
    "older": "Soft mince.",
    "allergen": "",
@@ -548,13 +608,15 @@
     "Zinc",
     "Vitamin B12"
    ],
-   "about": "One of the best foods for iron, which babies start to run low on around 6 months. ICMR-NIN's sample menus bring this in from 8 months. WHO and NHS say it can start any time from 6 months.",
-   "icmr": true
+   "about": "One of the best foods for iron, which babies start to run low on around 6 months.",
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK). ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age."
   },
   {
    "name": "Prawns",
    "local": "Royyalu",
-   "minMonths": 6,
+   "minMonths": 8,
    "prep": "Cook through and mince.",
    "older": "Finely chopped.",
    "allergen": "Shellfish",
@@ -567,7 +629,9 @@
     "Vitamin B12"
    ],
    "about": "Lean protein with iodine and B12. Shellfish is a common allergen, so start with a small amount.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names fish, though not this one by name. ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age."
   },
   {
    "name": "Almond",
@@ -585,7 +649,9 @@
     "Vitamin E"
    ],
    "about": "Good fats and some calcium. Never whole: use fine powder or a thin smooth butter.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Cashew",
@@ -603,7 +669,9 @@
     "Zinc"
    ],
    "about": "Creamy when ground, with iron and zinc. It makes porridge richer. Never give whole.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Walnut",
@@ -620,7 +688,9 @@
     "Omega-3"
    ],
    "about": "A plant source of omega-3 fat. Grind it fine before adding to food.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Coconut",
@@ -638,12 +708,14 @@
     "Fibre"
    ],
    "about": "Adds energy and flavour. Use it finely grated or as milk, not in hard pieces.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Makhana",
    "local": "",
-   "minMonths": 6,
+   "minMonths": 12,
    "prep": "Grind to powder and cook into porridge.",
    "older": "Same. Not whole.",
    "allergen": "",
@@ -656,7 +728,9 @@
     "Magnesium"
    ],
    "about": "Light puffed lotus seeds. Roast and powder them for porridge. Whole ones are for older children who chew well.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Potato",
@@ -674,12 +748,14 @@
     "Vitamin C"
    ],
    "about": "Soft, mild and filling. Mash with the cooking water or a little milk and ghee.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Yam",
    "local": "Kanda",
-   "minMonths": 6,
+   "minMonths": 12,
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft mashed pieces.",
    "allergen": "",
@@ -692,7 +768,9 @@
     "Potassium"
    ],
    "about": "A starchy root that keeps a child full. Cook it right through, as it can itch when undercooked.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Pumpkin",
@@ -709,7 +787,9 @@
     "Fibre"
    ],
    "about": "Sweet and soft, with beta-carotene for eyes and immunity.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Bottle gourd",
@@ -726,7 +806,9 @@
     "Fibre"
    ],
    "about": "Very light and watery, so it is kind to the tummy, especially on hot days.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Ridge gourd",
@@ -743,12 +825,14 @@
     "Fibre"
    ],
    "about": "A mild vegetable that cooks soft in minutes. Peel off the tough ridges first.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Ash gourd",
    "local": "Boodida gummadikaya",
-   "minMonths": 6,
+   "minMonths": 12,
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft pieces.",
    "allergen": "",
@@ -760,12 +844,14 @@
     "Fibre"
    ],
    "about": "Cooling and very mild. Good mixed into dal or soup.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Beetroot",
    "local": "",
-   "minMonths": 6,
+   "minMonths": 12,
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft sticks or grated.",
    "allergen": "",
@@ -777,7 +863,9 @@
     "Fibre"
    ],
    "about": "Sweet and bright, with folate. Do not be surprised if it turns stool or urine red.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Spinach",
@@ -795,7 +883,9 @@
     "Folate"
    ],
    "about": "Leafy greens bring iron, vitamin A and folate. Cook well and chop very fine.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Amaranth leaves",
@@ -813,7 +903,9 @@
     "Vitamin A"
    ],
    "about": "Richer in calcium and iron than spinach. A very good everyday green.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Drumstick leaves",
@@ -831,7 +923,9 @@
     "Vitamin A"
    ],
    "about": "Small leaves packed with vitamin A, calcium and iron. A pinch in dal goes a long way.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names green leafy vegetables, though not this one by name."
   },
   {
    "name": "Green beans",
@@ -849,12 +943,14 @@
     "Folate"
    ],
    "about": "Crisp when raw but soft when cooked through. Whole soft beans are easy to hold.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Okra",
    "local": "Bendakaya",
-   "minMonths": 6,
+   "minMonths": 12,
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft chopped pieces.",
    "allergen": "",
@@ -866,7 +962,9 @@
     "Folate"
    ],
    "about": "Soft when cooked, with fibre that helps with constipation.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Cauliflower",
@@ -883,7 +981,9 @@
     "Fibre"
    ],
    "about": "Mild, with vitamin C. A soft floret is easy for small hands to hold.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Broccoli",
@@ -901,7 +1001,9 @@
     "Fibre"
    ],
    "about": "Gives vitamin C, which helps the body take in iron from the same meal.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Tomato",
@@ -917,7 +1019,9 @@
     "Vitamin C"
    ],
    "about": "Adds tang and vitamin C to dal and grains. It can redden the skin around the mouth, which is usually just the acid.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Papaya",
@@ -935,7 +1039,9 @@
     "Fibre"
    ],
    "about": "Very soft when ripe and well known for easing hard stools.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Mango",
@@ -952,7 +1058,9 @@
     "Vitamin C"
    ],
    "about": "Sweet and soft, with vitamins A and C. Ripe mango needs no sugar at all.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Chikoo",
@@ -969,12 +1077,14 @@
     "Fibre"
    ],
    "about": "Very sweet and soft, with fibre. Remove every seed.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Guava",
    "local": "Jama pandu",
-   "minMonths": 6,
+   "minMonths": 12,
    "prep": "Cook soft and sieve out all seeds.",
    "older": "Same.",
    "allergen": "",
@@ -986,12 +1096,14 @@
     "Fibre"
    ],
    "about": "Extremely rich in vitamin C. Take out the hard seeds by sieving the pulp.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Custard apple",
    "local": "Seethaphalam",
-   "minMonths": 6,
+   "minMonths": 12,
    "prep": "Remove every seed and mash the pulp.",
    "older": "Same.",
    "allergen": "",
@@ -1003,7 +1115,9 @@
     "Energy"
    ],
    "about": "Creamy and sweet. Pick out all the black seeds before serving.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Orange",
@@ -1020,7 +1134,9 @@
     "Water"
    ],
    "about": "A good partner for iron foods. Remove seeds and the tough skin around each piece.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Watermelon",
@@ -1037,7 +1153,9 @@
     "Vitamin C"
    ],
    "about": "Mostly water, which helps on hot days. Take out the seeds.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Muskmelon",
@@ -1055,7 +1173,9 @@
     "Vitamin C"
    ],
    "about": "Soft and hydrating. Orange-fleshed melon also gives vitamin A.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Pear",
@@ -1072,7 +1192,9 @@
     "Water"
    ],
    "about": "Gentle and often helps with constipation. Steam it if it is firm.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Avocado",
@@ -1090,12 +1212,14 @@
     "Potassium"
    ],
    "about": "Soft, creamy and full of good fats that a growing brain uses. No cooking needed.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Dates",
    "local": "Kharjuram",
-   "minMonths": 6,
+   "minMonths": 12,
    "prep": "Remove stone, soak, and blend into food.",
    "older": "Finely chopped and soft.",
    "allergen": "",
@@ -1108,7 +1232,9 @@
     "Fibre"
    ],
    "about": "A natural sweetener with fibre and some iron. Soak and blend to a paste; the fruit is sticky so avoid chunks.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Moong dal",
@@ -1126,7 +1252,9 @@
     "Iron"
    ],
    "about": "The easiest dal to digest, so a common first protein.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Urad dal",
@@ -1144,7 +1272,9 @@
     "Calcium"
    ],
    "about": "A rich dal with iron and protein, familiar in idli and dosa batter.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Horse gram",
@@ -1162,7 +1292,9 @@
     "Calcium"
    ],
    "about": "A tough little pulse with plenty of iron. Soak, pressure cook and mash well.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names pulses and beans, though not this one by name."
   },
   {
    "name": "Black-eyed peas",
@@ -1180,7 +1312,9 @@
     "Fibre"
    ],
    "about": "Soft, mild beans with folate and fibre.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Foxtail millet",
@@ -1198,7 +1332,9 @@
     "Protein"
    ],
    "about": "A small millet that cooks soft. Soak it first.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names millets, though not this one by name."
   },
   {
    "name": "Little millet",
@@ -1215,7 +1351,9 @@
     "Energy"
    ],
    "about": "A tiny grain that works like rice and adds variety.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names millets, though not this one by name."
   },
   {
    "name": "Barley",
@@ -1232,7 +1370,9 @@
     "Energy"
    ],
    "about": "A soothing grain with lots of fibre. It contains gluten.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names wheat, barley and other cereals, though not this one by name."
   },
   {
    "name": "Quinoa",
@@ -1250,7 +1390,9 @@
     "Fibre"
    ],
    "about": "A seed cooked like a grain, with more protein than rice. Rinse it well to remove bitterness.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Dosa",
@@ -1260,7 +1402,7 @@
    "allergen": "Pulses",
    "choking": "Crisp edges",
    "group": "Grains",
-   "minMonths": 6,
+   "minMonths": 8,
    "emoji": "🌾",
    "nutrients": [
     "Energy",
@@ -1268,7 +1410,9 @@
     "Vitamin B"
    ],
    "about": "Fermented rice and dal. Soft pieces are easy to pick up.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies. A cooked dish with several ingredients and a firmer texture, so we suggest it from 8 months."
   },
   {
    "name": "Chapati",
@@ -1285,7 +1429,9 @@
     "Fibre"
    ],
    "about": "Everyday flatbread. Soften strips in dal or curd for little gums.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Vermicelli",
@@ -1295,13 +1441,15 @@
    "allergen": "Wheat (gluten)",
    "choking": "",
    "group": "Grains",
-   "minMonths": 6,
+   "minMonths": 8,
    "emoji": "🌾",
    "nutrients": [
     "Energy"
    ],
    "about": "Fine noodles that cook very soft. Mostly energy, so add vegetables or dal.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names wheat, barley and other cereals, though not this one by name. A cooked dish with several ingredients and a firmer texture, so we suggest it from 8 months."
   },
   {
    "name": "Bread",
@@ -1311,14 +1459,16 @@
    "allergen": "Wheat (gluten)",
    "choking": "Sticky lumps and seeded crusts",
    "group": "Grains",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🌾",
    "nutrients": [
     "Energy",
     "Vitamin B"
    ],
-   "about": "Handy as toast fingers. Choose lower-salt bread. The Indian Academy of Pediatrics lists this among foods to hold back on while starting solids.",
-   "icmr": false
+   "about": "Handy as toast fingers. Choose lower-salt bread.",
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK). The Indian Academy of Pediatrics advises holding this back while starting solids, so we wait until 1 year. The NHS allows it from 6 months."
   },
   {
    "name": "Pasta",
@@ -1335,7 +1485,9 @@
     "Vitamin B"
    ],
    "about": "Soft-cooked shapes are fun to pick up. Serve with vegetables or lentil sauce, without added salt.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Buttermilk",
@@ -1353,7 +1505,9 @@
     "Probiotics"
    ],
    "about": "Thin, cooling and lighter than curd. Make it fresh, with no salt for babies.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names milk foods, though not this one by name."
   },
   {
    "name": "Cheese",
@@ -1363,15 +1517,17 @@
    "allergen": "Milk",
    "choking": "Large cubes",
    "group": "Dairy",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🧈",
    "nutrients": [
     "Calcium",
     "Protein",
     "Healthy fats"
    ],
-   "about": "Rich in calcium. Choose pasteurised, lower-salt kinds and give only small amounts. The Indian Academy of Pediatrics lists this among foods to hold back on while starting solids.",
-   "icmr": false
+   "about": "Rich in calcium. Choose pasteurised, lower-salt kinds and give only small amounts.",
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK). The Indian Academy of Pediatrics advises holding this back while starting solids, so we wait until 1 year. The NHS allows it from 6 months."
   },
   {
    "name": "Salmon",
@@ -1381,7 +1537,7 @@
    "allergen": "Fish",
    "choking": "Bones",
    "group": "Protein",
-   "minMonths": 6,
+   "minMonths": 8,
    "emoji": "🦐",
    "nutrients": [
     "Omega-3",
@@ -1389,7 +1545,9 @@
     "Protein"
    ],
    "about": "An oily fish with omega-3 fats and vitamin D.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names fish, though not this one by name. ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age."
   },
   {
    "name": "Sardine",
@@ -1399,7 +1557,7 @@
    "allergen": "Fish",
    "choking": "Bones",
    "group": "Protein",
-   "minMonths": 6,
+   "minMonths": 8,
    "emoji": "🦐",
    "nutrients": [
     "Omega-3",
@@ -1407,7 +1565,9 @@
     "Vitamin D"
    ],
    "about": "Small oily fish, low in mercury. Mashed soft bones add calcium, but check there are no hard ones.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names fish, though not this one by name. ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age."
   },
   {
    "name": "Pistachio",
@@ -1425,7 +1585,9 @@
     "Potassium"
    ],
    "about": "Good fats and protein. Grind to a fine powder, unsalted.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Flaxseed",
@@ -1442,7 +1604,9 @@
     "Fibre"
    ],
    "about": "Ground flax gives plant omega-3 and fibre. A small pinch is enough.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names nuts and oilseeds, though not this one by name."
   },
   {
    "name": "Pumpkin seeds",
@@ -1460,7 +1624,9 @@
     "Magnesium"
    ],
    "about": "Seeds with zinc and iron. Roast without salt and powder finely.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names nuts and oilseeds, though not this one by name."
   },
   {
    "name": "Chia seeds",
@@ -1478,7 +1644,9 @@
     "Calcium"
    ],
    "about": "Swell into a soft gel. Always soak first, never give dry.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names nuts and oilseeds, though not this one by name."
   },
   {
    "name": "Strawberry",
@@ -1494,7 +1662,9 @@
     "Vitamin C"
    ],
    "about": "Bright and rich in vitamin C. Mash or cut; do not serve small ones whole.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Blueberry",
@@ -1511,7 +1681,9 @@
     "Fibre"
    ],
    "about": "Small and sweet. Flatten each berry before serving.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Kiwi",
@@ -1528,7 +1700,9 @@
     "Fibre"
    ],
    "about": "Loaded with vitamin C and helpful for hard stools.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Pineapple",
@@ -1544,7 +1718,9 @@
     "Vitamin C"
    ],
    "about": "Tangy and juicy. The core is hard, so leave it out.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Jackfruit",
@@ -1554,7 +1730,7 @@
    "allergen": "",
    "choking": "Fibrous pieces and seeds",
    "group": "Fruits",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Energy",
@@ -1562,7 +1738,9 @@
     "Fibre"
    ],
    "about": "Sweet and filling. Remove seeds and cut the fibrous bulbs small.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Peach",
@@ -1579,7 +1757,9 @@
     "Water"
    ],
    "about": "Soft and juicy when ripe. Remove the stone and skin.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Plum",
@@ -1596,7 +1776,9 @@
     "Vitamin C"
    ],
    "about": "Helps with constipation. Ripe or stewed, without the stone.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Fig",
@@ -1606,14 +1788,16 @@
    "allergen": "",
    "choking": "Whole dried figs",
    "group": "Fruits",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Fibre",
     "Calcium"
    ],
    "about": "Soft fig gives fibre and a little calcium.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Pomegranate",
@@ -1623,14 +1807,16 @@
    "allergen": "",
    "choking": "Seeds",
    "group": "Fruits",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Vitamin C",
     "Fibre"
    ],
    "about": "The whole seeds are a choking risk for babies, so mash and strain them.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Amla",
@@ -1640,13 +1826,15 @@
    "allergen": "",
    "choking": "Whole fruit",
    "group": "Fruits",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Vitamin C"
    ],
    "about": "One of the richest fruits in vitamin C. Very sour, so cook it and mix a little into food.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Cucumber",
@@ -1656,13 +1844,15 @@
    "allergen": "",
    "choking": "Raw round slices",
    "group": "Vegetables",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🍅",
    "nutrients": [
     "Water"
    ],
    "about": "Mostly water and cooling. Grate it, or give a long soft peeled stick under watch.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Brinjal",
@@ -1672,13 +1862,15 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🍅",
    "nutrients": [
     "Fibre"
    ],
    "about": "Turns very soft when cooked, and takes on the flavour of dal well.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Ivy gourd",
@@ -1695,7 +1887,9 @@
     "Vitamin A"
    ],
    "about": "A small gourd. Cook it through and chop finely.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Cluster beans",
@@ -1713,7 +1907,9 @@
     "Iron"
    ],
    "about": "A fibre-rich bean with some calcium and iron. Remove strings and cook very soft.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names pulses and beans, though not this one by name."
   },
   {
    "name": "Colocasia",
@@ -1723,14 +1919,16 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🍅",
    "nutrients": [
     "Energy",
     "Fibre"
    ],
    "about": "A soft, starchy root. Cook it fully to stop any itch.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Raw banana",
@@ -1740,7 +1938,7 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🍅",
    "nutrients": [
     "Energy",
@@ -1748,7 +1946,9 @@
     "Potassium"
    ],
    "about": "Starchy green banana, often used when stools are loose. Cook until soft.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Cabbage",
@@ -1766,7 +1966,9 @@
     "Fibre"
    ],
    "about": "Cheap and full of vitamin C. Shred finely and cook soft.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Radish",
@@ -1776,14 +1978,16 @@
    "allergen": "",
    "choking": "Raw chunks",
    "group": "Vegetables",
-   "minMonths": 6,
+   "minMonths": 12,
    "emoji": "🍅",
    "nutrients": [
     "Vitamin C",
     "Water"
    ],
    "about": "A sharp root that turns mild when cooked.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Capsicum",
@@ -1800,7 +2004,9 @@
     "Vitamin A"
    ],
    "about": "Very high in vitamin C. Roast and peel it for a soft, sweet taste.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Zucchini",
@@ -1817,7 +2023,9 @@
     "Vitamin C"
    ],
    "about": "Mild and quick to cook. Soft sticks are easy to hold.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Fenugreek leaves",
@@ -1835,7 +2043,9 @@
     "Vitamin A"
    ],
    "about": "A slightly bitter green with iron and calcium. Mix a little into dal or roti dough.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Chana dal",
@@ -1854,7 +2064,9 @@
     "Fibre"
    ],
    "about": "Split Bengal gram. It gives protein for growth, iron for blood and fibre that keeps the tummy moving.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Moth bean",
@@ -1873,7 +2085,9 @@
     "Fibre"
    ],
    "about": "A small brown bean with plenty of protein, iron and calcium. Cook it really soft.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names pulses and beans, though not this one by name."
   },
   {
    "name": "Dry peas",
@@ -1892,7 +2106,9 @@
     "Fibre"
    ],
    "about": "Dried peas are filling and give protein, iron and fibre.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Field beans",
@@ -1910,7 +2126,9 @@
     "Fibre"
    ],
    "about": "Tender broad field beans give protein, calcium and fibre.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names pulses and beans, though not this one by name."
   },
   {
    "name": "Maize",
@@ -1927,7 +2145,9 @@
     "Fibre"
    ],
    "about": "A sweet, filling grain that gives energy and fibre. Skins and whole kernels are hard to manage, so blend or sieve it.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
   },
   {
    "name": "Daliya",
@@ -1945,7 +2165,9 @@
     "Fibre"
    ],
    "about": "Broken wheat keeps more of the grain than fine rava, so it brings fibre and some iron.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Kodo millet",
@@ -1963,7 +2185,9 @@
     "Fibre"
    ],
    "about": "A small millet with fibre and some iron. Clean and wash it well before cooking.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names millets, though not this one by name."
   },
   {
    "name": "Barnyard millet",
@@ -1979,7 +2203,9 @@
     "Energy"
    ],
    "about": "A light millet that cooks quickly and makes a soft porridge.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names millets, though not this one by name."
   },
   {
    "name": "Amaranth seed",
@@ -1989,7 +2215,7 @@
    "allergen": "",
    "choking": "",
    "group": "Grains",
-   "minMonths": 8,
+   "minMonths": 12,
    "emoji": "🌾",
    "nutrients": [
     "Protein",
@@ -1998,7 +2224,9 @@
     "Fibre"
    ],
    "about": "Tiny seeds that are rich in iron, calcium and protein for their size.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Red rice",
@@ -2015,7 +2243,9 @@
     "Fibre"
    ],
    "about": "Rice that keeps its red bran, so it has more fibre than white rice. It needs longer cooking.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Curd rice",
@@ -2032,7 +2262,9 @@
     "Calcium"
    ],
    "about": "Cool and gentle on the tummy. Curd adds protein, calcium and friendly bacteria.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Dal rice",
@@ -2049,7 +2281,9 @@
     "Iron"
    ],
    "about": "The everyday Indian first meal. Grain and dal together give better protein than either alone.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Vegetable khichdi",
@@ -2067,7 +2301,9 @@
     "Fibre"
    ],
    "about": "One pot with grain, dal and vegetables, so a single bowl covers a lot.",
-   "icmr": false
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Upma",
@@ -2083,7 +2319,9 @@
     "Energy"
    ],
    "about": "Soft, warm and quick to make. Keep it moist so it is easy to swallow.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Pongal",
@@ -2100,7 +2338,9 @@
     "Energy"
    ],
    "about": "Rice and moong cooked soft with ghee. It is easy to digest and gives energy.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Uttapam",
@@ -2116,7 +2356,9 @@
     "Protein"
    ],
    "about": "A soft fermented pancake of rice and urad dal that a baby can hold.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Idiyappam",
@@ -2132,7 +2374,9 @@
     "Energy"
    ],
    "about": "Steamed rice strings, soft and light. Chop them short.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Soft paratha",
@@ -2149,7 +2393,9 @@
     "Fibre"
    ],
    "about": "Soft flatbread for practising with fingers. Stuffing it with vegetables adds more goodness.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Sattu",
@@ -2167,7 +2413,9 @@
     "Fibre"
    ],
    "about": "Roasted gram flour that turns into porridge fast. It gives protein and iron.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Malabar spinach",
@@ -2185,7 +2433,9 @@
     "Vitamin C"
    ],
    "about": "A soft, thick-leaved green with iron, calcium and vitamin C.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Gongura",
@@ -2202,8 +2452,10 @@
     "Calcium",
     "Vitamin C"
    ],
-   "about": "Sour sorrel leaves, rich in iron. Use a little in plain dal. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
-   "icmr": false
+   "about": "Sour sorrel leaves, rich in iron. Use a little in plain dal.",
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Mint",
@@ -2219,7 +2471,9 @@
     "Flavour"
    ],
    "about": "A herb for fresh flavour without salt. A little is enough.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Coriander leaves",
@@ -2235,7 +2489,9 @@
     "Flavour"
    ],
    "about": "Adds taste without salt. Used in small amounts.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names green leafy vegetables, though not this one by name."
   },
   {
    "name": "Colocasia leaves",
@@ -2253,7 +2509,9 @@
     "Vitamin C"
    ],
    "about": "Iron and calcium-rich leaves. Raw ones itch the mouth and throat, so cook them well.",
-   "icmr": true
+   "icmr": true,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from ICMR-NIN (India)."
   },
   {
    "name": "Snake gourd",
@@ -2263,13 +2521,15 @@
    "allergen": "",
    "choking": "Seeds and skin",
    "group": "Vegetables",
-   "minMonths": 7,
+   "minMonths": 12,
    "emoji": "🍅",
    "nutrients": [
     "Fibre"
    ],
    "about": "A mild, watery gourd that is gentle and cooks soft.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Knol khol",
@@ -2279,14 +2539,16 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "minMonths": 8,
+   "minMonths": 12,
    "emoji": "🍅",
    "nutrients": [
     "Vitamin C",
     "Fibre"
    ],
    "about": "A mild vegetable in the cabbage family with good vitamin C.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Broad beans",
@@ -2305,7 +2567,9 @@
     "Fibre"
    ],
    "about": "Big green beans with protein, calcium and fibre.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Named by a health body",
+   "why": "Named in infant feeding advice from the NHS (UK)."
   },
   {
    "name": "Sweet lime",
@@ -2315,13 +2579,15 @@
    "allergen": "",
    "choking": "Seeds and membrane",
    "group": "Fruits",
-   "minMonths": 8,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Vitamin C"
    ],
    "about": "A mild citrus. Vitamin C helps the body take in iron from dal and greens.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Jamun",
@@ -2337,8 +2603,10 @@
     "Vitamin C",
     "Fibre"
    ],
-   "about": "A dark summer fruit with vitamin C and fibre. It stains, so use a bib. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
-   "icmr": false
+   "about": "A dark summer fruit with vitamin C and fibre. It stains, so use a bib.",
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Indian jujube",
@@ -2355,8 +2623,10 @@
     "Calcium",
     "Fibre"
    ],
-   "about": "Ber, or regi pandu, is rich in vitamin C. Never give it whole. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
-   "icmr": false
+   "about": "Ber, or regi pandu, is rich in vitamin C. Never give it whole.",
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Litchi",
@@ -2371,8 +2641,10 @@
    "nutrients": [
     "Vitamin C"
    ],
-   "about": "Juicy and rich in vitamin C. Give ripe fruit along with a meal, not on an empty stomach. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
-   "icmr": false
+   "about": "Juicy and rich in vitamin C. Give ripe fruit along with a meal, not on an empty stomach.",
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Wood apple",
@@ -2389,8 +2661,10 @@
     "Vitamin C",
     "Fibre"
    ],
-   "about": "A sour-sweet pulp with fibre and calcium. No jaggery for babies. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
-   "icmr": false
+   "about": "A sour-sweet pulp with fibre and calcium. No jaggery for babies.",
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Tender coconut flesh",
@@ -2406,7 +2680,9 @@
     "Energy"
    ],
    "about": "The soft malai inside a tender coconut gives energy and healthy fat.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Made from named foods",
+   "why": "Made from foods that ICMR-NIN or the NHS name for babies."
   },
   {
    "name": "Raisins",
@@ -2416,7 +2692,7 @@
    "allergen": "",
    "choking": "Whole raisins",
    "group": "Fruits",
-   "minMonths": 9,
+   "minMonths": 12,
    "emoji": "🍓",
    "nutrients": [
     "Iron",
@@ -2424,7 +2700,9 @@
     "Fibre"
    ],
    "about": "Sweet and iron-rich. Use a little as a paste instead of sugar.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Raw papaya",
@@ -2440,8 +2718,10 @@
     "Vitamin C",
     "Fibre"
    ],
-   "about": "Cooked like a vegetable. It turns soft and mild. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
-   "icmr": false
+   "about": "Cooked like a vegetable. It turns soft and mild.",
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   },
   {
    "name": "Rohu",
@@ -2457,7 +2737,9 @@
     "Protein"
    ],
    "about": "A common river fish with good protein. Its fine bones need careful picking.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names fish, though not this one by name. ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age."
   },
   {
    "name": "Catla",
@@ -2473,7 +2755,9 @@
     "Protein"
    ],
    "about": "A soft freshwater fish that gives protein. Check for bones twice.",
-   "icmr": false
+   "icmr": false,
+   "basis": "Its food family is named",
+   "why": "ICMR-NIN or NHS advice names fish, though not this one by name. ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age."
   },
   {
    "name": "Crab",
@@ -2489,8 +2773,10 @@
     "Protein",
     "Calcium"
    ],
-   "about": "Soft crab meat gives protein and calcium. It is a common allergen, so start small. Advice on how early to give this is not settled and Indian guidance does not name it, so we suggest waiting until 1 year. Ask your doctor if unsure.",
-   "icmr": false
+   "about": "Soft crab meat gives protein and calcium. It is a common allergen, so start small.",
+   "icmr": false,
+   "basis": "Family food from 1 year",
+   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
   }
  ],
  "play": [

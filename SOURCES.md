@@ -2,9 +2,15 @@
 
 Little Days is general guidance for parents. It is not medical advice, it has not been reviewed by a paediatrician, and none of the organisations below endorse it.
 
-## Indian foods
+## The age of each food
+Every food page says why it starts at that age:
 
-ICMR-NIN Dietary Guidelines for Indians 2024 (https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf): only foods marked "Named in ICMR-NIN's infant feeding guidance" come from its infant feeding pages. Other Indian foods are common home foods it does not name; their ages and preparation are our judgement on general safety rules (soft, no salt or sugar, nothing hard or round) and no doctor has reviewed them. The Indian Academy of Pediatrics advice on bread and cheese was seen as search excerpts, not the full document.
+- **Named by a health body:** ICMR-NIN Dietary Guidelines for Indians 2024, pages 27 to 36 (https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf), or the NHS [what to feed your baby](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/) pages name it.
+- **Its food family is named:** for example millets or pulses.
+- **Made from named foods:** cooked dishes.
+- **Family food from 1 year:** we found no body naming it for babies, so it waits until the age ICMR-NIN gives for family food.
+
+Where advice differs we take the later age: egg, fish and meat from 8 months (ICMR-NIN page 27; its sample diets and the NHS say 6), and bread and cheese from 1 year (Indian Academy of Pediatrics, seen as search excerpts only). The sorting is in [tools/backing.py](tools/backing.py). No doctor has reviewed it.
 
 ## Food and safety
 - [WHO guideline on complementary feeding, 6 to 23 months](https://www.who.int/publications/i/item/9789240081864)
