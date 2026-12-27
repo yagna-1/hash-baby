@@ -1,0 +1,21 @@
+name: Photo candidates round 6
+on:
+  push:
+    paths: ['tools/fetch_wiki.py', '.github/workflows/photos6.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/fetch_wiki.py
+      - name: Publish candidates to their own branch
+        run: |
+          cd out
+          git init -q -b photo-candidates-6
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add . && git commit -qm "Candidate photos, round 6"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" photo-candidates-6
