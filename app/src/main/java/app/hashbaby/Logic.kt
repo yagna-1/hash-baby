@@ -38,8 +38,11 @@ private fun plural(n: Int, word: String) = if (n == 1) "1 $word" else "$n ${word
 
 fun ageOn(birth: LocalDate, today: LocalDate): Age {
     val b = if (birth.isAfter(today)) today else birth
-    val months = ChronoUnit.MONTHS.between(b, today).toInt()
-    val days = ChronoUnit.DAYS.between(b.plusMonths(months.toLong()), today).toInt()
+    // Count back from today, so that this is the exact reverse of birthFor().
+    var months = ChronoUnit.MONTHS.between(b, today).toInt()
+    while (!today.minusMonths(months + 1L).isBefore(b)) months++
+    while (months > 0 && today.minusMonths(months.toLong()).isBefore(b)) months--
+    val days = ChronoUnit.DAYS.between(b, today.minusMonths(months.toLong())).toInt()
     return Age(months.coerceAtMost(MAX_MONTHS), if (months >= MAX_MONTHS) 0 else days,
         ChronoUnit.DAYS.between(b, today).toInt())
 }
