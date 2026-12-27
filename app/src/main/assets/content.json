@@ -1,6 +1,5 @@
 {
- "version": "0.1-draft",
- "reviewed": false,
+ "version": "0.3",
  "foods": [
   {
    "name": "Ragi porridge",
@@ -303,7 +302,7 @@
    "name": "Cow's milk",
    "local": "Aavu paalu",
    "minMonths": 6,
-   "prep": "Use pasteurised full-fat milk in cooking. As a main drink, ask your doctor before 12 months.",
+   "prep": "Use pasteurised full-fat milk in cooking only. Not as a drink before 12 months.",
    "older": "From 12 months, plain full-fat milk in a cup.",
    "allergen": "Milk",
    "choking": "",
@@ -699,258 +698,370 @@
  "play": [
   {
    "minMonths": 0,
-   "maxMonths": 5,
+   "maxMonths": 3,
    "kind": "Senses",
-   "title": "Soft and rough",
-   "how": "Stroke your baby's hand with cotton, then a towel.",
+   "title": "Sing to me",
+   "how": "Sing and talk often while you hold your baby.",
    "safety": "Stay within reach."
   },
   {
    "minMonths": 0,
-   "maxMonths": 5,
-   "kind": "Senses",
-   "title": "Gentle rattle",
-   "how": "Shake a rattle softly on one side, then the other.",
-   "safety": "Stay within reach."
-  },
-  {
-   "minMonths": 0,
-   "maxMonths": 5,
+   "maxMonths": 3,
    "kind": "Movement",
    "title": "Tummy time",
-   "how": "Lay your awake baby on their tummy and get down to their level.",
-   "safety": "Only while awake and watched."
+   "how": "Put toys at eye level while your awake baby lies on their tummy.",
+   "safety": "Never leave your baby alone on their tummy. Back to sleep."
   },
   {
    "minMonths": 0,
+   "maxMonths": 3,
+   "kind": "Thinking",
+   "title": "Learn the cues",
+   "how": "Watch for signs that your baby wants to play or needs a rest.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 0,
+   "maxMonths": 3,
+   "kind": "Talk",
+   "title": "Take turns",
+   "how": "When your baby makes a sound, answer warmly and wait.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 4,
+   "maxMonths": 5,
+   "kind": "Senses",
+   "title": "Easy to grip",
+   "how": "Offer a rattle or cloth book to hold and explore.",
+   "safety": "Nothing sharp, hot or small enough to choke on."
+  },
+  {
+   "minMonths": 4,
    "maxMonths": 5,
    "kind": "Movement",
-   "title": "Free kicks",
-   "how": "Let your baby kick on a clean floor mat.",
+   "title": "Reach and kick",
+   "how": "Lay your baby on a blanket with toys to reach for.",
    "safety": "Stay within reach."
   },
   {
-   "minMonths": 0,
+   "minMonths": 4,
    "maxMonths": 5,
    "kind": "Thinking",
-   "title": "Follow the cloth",
-   "how": "Move a bright cloth slowly from side to side.",
-   "safety": "Hold the cloth yourself. Never leave it with the baby."
+   "title": "Follow the toy",
+   "how": "Move a bright toy slowly side to side, then up and down.",
+   "safety": "Keep hold of the toy."
   },
   {
-   "minMonths": 0,
-   "maxMonths": 5,
-   "kind": "Thinking",
-   "title": "Mirror faces",
-   "how": "Show your baby a safe mirror and make faces together.",
-   "safety": "Stay within reach."
-  },
-  {
-   "minMonths": 0,
+   "minMonths": 4,
    "maxMonths": 5,
    "kind": "Talk",
-   "title": "Coo and pause",
-   "how": "Copy your baby's sound, then wait for a reply.",
+   "title": "Move and sing",
+   "how": "Gently move your baby's arms and legs while you sing.",
    "safety": "Stay within reach."
-  },
-  {
-   "minMonths": 0,
-   "maxMonths": 5,
-   "kind": "Talk",
-   "title": "Massage song",
-   "how": "Sing while you massage or bathe your baby.",
-   "safety": "Keep one hand on your baby in water."
   },
   {
    "minMonths": 6,
+   "maxMonths": 8,
+   "kind": "Senses",
+   "title": "Music time",
+   "how": "Sing and play music together.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 8,
+   "kind": "Movement",
+   "title": "Roll to it",
+   "how": "Put a toy just out of reach to encourage rolling.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 8,
+   "kind": "Thinking",
+   "title": "Picture hunt",
+   "how": "Look at colourful pictures and point to things.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 8,
+   "kind": "Talk",
+   "title": "Copy me",
+   "how": "Copy your baby's smiles and sounds, back and forth.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 9,
    "maxMonths": 11,
    "kind": "Senses",
-   "title": "Kitchen drum",
-   "how": "Tap a steel bowl with a wooden spoon, softly then louder.",
-   "safety": "Stay within reach."
+   "title": "Stack and dump",
+   "how": "Stack blocks, knock them over and tip them out.",
+   "safety": "Use blocks too big to choke on."
   },
   {
-   "minMonths": 6,
-   "maxMonths": 11,
-   "kind": "Senses",
-   "title": "Warm and cool",
-   "how": "Let your baby touch a warm cloth, then a cool one.",
-   "safety": "Test on your wrist first."
-  },
-  {
-   "minMonths": 6,
+   "minMonths": 9,
    "maxMonths": 11,
    "kind": "Movement",
-   "title": "Just out of reach",
-   "how": "Place a toy a little away so your baby rolls or crawls to it.",
+   "title": "Go and get it",
+   "how": "Put a toy a little away to encourage crawling or scooting.",
    "safety": "Stay within reach."
   },
   {
-   "minMonths": 6,
-   "maxMonths": 11,
-   "kind": "Movement",
-   "title": "Cushion climb",
-   "how": "Let your baby crawl over one firm cushion on the floor.",
-   "safety": "Stay within reach."
-  },
-  {
-   "minMonths": 6,
+   "minMonths": 9,
    "maxMonths": 11,
    "kind": "Thinking",
-   "title": "Where did it go?",
-   "how": "Hide a toy under a small cloth and find it together.",
-   "safety": "Stay within reach."
-  },
-  {
-   "minMonths": 6,
-   "maxMonths": 11,
-   "kind": "Thinking",
-   "title": "In and out",
-   "how": "Put large blocks into a tub and take them out.",
-   "safety": "Use pieces too big to choke on."
-  },
-  {
-   "minMonths": 6,
-   "maxMonths": 11,
-   "kind": "Talk",
-   "title": "Name it",
-   "how": "Say the name of whatever your baby looks at.",
-   "safety": "Stay within reach."
-  },
-  {
-   "minMonths": 6,
-   "maxMonths": 11,
-   "kind": "Talk",
    "title": "Peek-a-boo",
-   "how": "Hide your face, then appear with a smile.",
+   "how": "Hide your face, then appear.",
    "safety": "Stay within reach."
   },
   {
-   "minMonths": 12,
-   "maxMonths": 23,
-   "kind": "Senses",
-   "title": "Pasta play",
-   "how": "Let your child squeeze cooled, soft pasta cut short.",
-   "safety": "Sit with them. No dry pasta or beans."
-  },
-  {
-   "minMonths": 12,
-   "maxMonths": 23,
-   "kind": "Senses",
-   "title": "First scribbles",
-   "how": "Offer a chunky non-toxic crayon and large paper.",
-   "safety": "Stay within reach."
-  },
-  {
-   "minMonths": 12,
-   "maxMonths": 23,
-   "kind": "Movement",
-   "title": "Box push",
-   "how": "Push a sturdy box across the floor together.",
-   "safety": "Stay within reach."
-  },
-  {
-   "minMonths": 12,
-   "maxMonths": 23,
-   "kind": "Movement",
-   "title": "Roll the ball",
-   "how": "Sit apart and roll a soft ball to each other.",
-   "safety": "Stay within reach."
-  },
-  {
-   "minMonths": 12,
-   "maxMonths": 23,
+   "minMonths": 9,
+   "maxMonths": 11,
    "kind": "Thinking",
-   "title": "Cup tower",
-   "how": "Stack steel cups and knock them down.",
+   "title": "My turn, your turn",
+   "how": "Pass a toy back and forth.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 9,
+   "maxMonths": 11,
+   "kind": "Talk",
+   "title": "Wave bye-bye",
+   "how": "Show gestures such as waving and head shaking.",
    "safety": "Stay within reach."
   },
   {
    "minMonths": 12,
-   "maxMonths": 23,
+   "maxMonths": 14,
+   "kind": "Senses",
+   "title": "Kitchen band",
+   "how": "Give pots and pans to make noise with.",
+   "safety": "No sharp edges or glass."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 14,
+   "kind": "Movement",
+   "title": "Varied spoonfuls",
+   "how": "Let your child touch and taste foods of different textures.",
+   "safety": "Seated and watched."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 14,
    "kind": "Thinking",
-   "title": "Lid match",
-   "how": "Find which lid fits each large container.",
+   "title": "Look at that",
+   "how": "Point out animals and vehicles and name them.",
    "safety": "Stay within reach."
   },
   {
    "minMonths": 12,
-   "maxMonths": 23,
+   "maxMonths": 14,
    "kind": "Talk",
-   "title": "Point and read",
-   "how": "Look at a picture book and point to things.",
+   "title": "Answer the point",
+   "how": "When your child points, say what they are pointing at.",
    "safety": "Stay within reach."
   },
   {
-   "minMonths": 12,
-   "maxMonths": 23,
-   "kind": "Talk",
+   "minMonths": 15,
+   "maxMonths": 17,
+   "kind": "Senses",
+   "title": "Stack and crash",
+   "how": "Build a block tower and knock it down.",
+   "safety": "Use large blocks."
+  },
+  {
+   "minMonths": 15,
+   "maxMonths": 17,
+   "kind": "Movement",
+   "title": "Cup and spoon",
+   "how": "Practise with an open cup and a spoon.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 15,
+   "maxMonths": 17,
+   "kind": "Movement",
    "title": "Little helper",
-   "how": "Ask your child to bring one familiar thing.",
+   "how": "Let your child help with an everyday task.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 15,
+   "maxMonths": 17,
+   "kind": "Thinking",
+   "title": "Show and copy",
+   "how": "Show how something is used, then invite your child to try.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 15,
+   "maxMonths": 17,
+   "kind": "Talk",
+   "title": "Action songs",
+   "how": "Sing songs with gestures.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 18,
+   "maxMonths": 23,
+   "kind": "Senses",
+   "title": "Body parts",
+   "how": "Touch and name nose, toes and tummy.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 18,
+   "maxMonths": 23,
+   "kind": "Movement",
+   "title": "Cup and spoon",
+   "how": "Let your child practise feeding themselves.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 18,
+   "maxMonths": 23,
+   "kind": "Thinking",
+   "title": "Pretend play",
+   "how": "Feed a toy or put it to bed together.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 18,
+   "maxMonths": 23,
+   "kind": "Thinking",
+   "title": "Two choices",
+   "how": "Offer two things and let your child pick.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 18,
+   "maxMonths": 23,
+   "kind": "Talk",
+   "title": "What is that?",
+   "how": "Ask simple questions about things around you.",
    "safety": "Stay within reach."
   },
   {
    "minMonths": 24,
+   "maxMonths": 29,
+   "kind": "Senses",
+   "title": "Art together",
+   "how": "Do a simple art project.",
+   "safety": "Non-toxic materials."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 29,
+   "kind": "Movement",
+   "title": "Ball games",
+   "how": "Catch, kick and roll a ball.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 29,
+   "kind": "Thinking",
+   "title": "Buttons and results",
+   "how": "Play with toys where pressing something makes something happen.",
+   "safety": "No button batteries within reach."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 29,
+   "kind": "Thinking",
+   "title": "Dress-up",
+   "how": "Let your child try on hats and clothes.",
+   "safety": "No cords or scarves round the neck."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 29,
+   "kind": "Talk",
+   "title": "Ready, set, go",
+   "how": "Play a waiting game outdoors.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 30,
+   "maxMonths": 35,
+   "kind": "Senses",
+   "title": "Chalk and crayons",
+   "how": "Draw lines, then circles.",
+   "safety": "Non-toxic, large crayons."
+  },
+  {
+   "minMonths": 30,
+   "maxMonths": 35,
+   "kind": "Movement",
+   "title": "Park time",
+   "how": "Play freely outdoors.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 30,
+   "maxMonths": 35,
+   "kind": "Thinking",
+   "title": "Easy puzzles",
+   "how": "Do puzzles with shapes, colours or animals.",
+   "safety": "Large pieces only."
+  },
+  {
+   "minMonths": 30,
+   "maxMonths": 35,
+   "kind": "Talk",
+   "title": "Who, what, where",
+   "how": "Ask questions about a story.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 30,
+   "maxMonths": 35,
+   "kind": "Talk",
+   "title": "Opposites",
+   "how": "Use words such as big and small, fast and slow.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 36,
    "maxMonths": 36,
    "kind": "Senses",
-   "title": "Mystery bag",
-   "how": "Guess a familiar object in a bag by touch.",
-   "safety": "Use large, blunt objects only."
+   "title": "Kitchen helper",
+   "how": "Let your child help wash and mix.",
+   "safety": "Away from heat and knives."
   },
   {
-   "minMonths": 24,
-   "maxMonths": 36,
-   "kind": "Senses",
-   "title": "Dough time",
-   "how": "Knead and roll soft dough.",
-   "safety": "Not for eating. Watch for mouthing."
-  },
-  {
-   "minMonths": 24,
+   "minMonths": 36,
    "maxMonths": 36,
    "kind": "Movement",
-   "title": "Tape walk",
-   "how": "Walk along a line of tape on the floor.",
-   "safety": "Remove the tape afterwards."
-  },
-  {
-   "minMonths": 24,
-   "maxMonths": 36,
-   "kind": "Movement",
-   "title": "Jump and kick",
-   "how": "Jump together, then kick a soft ball.",
+   "title": "Follow my steps",
+   "how": "Give two or three step instructions to act out.",
    "safety": "Stay within reach."
   },
   {
-   "minMonths": 24,
+   "minMonths": 36,
    "maxMonths": 36,
    "kind": "Thinking",
-   "title": "Sort it out",
-   "how": "Sort spoons and cups into groups.",
-   "safety": "Use blunt spoons."
-  },
-  {
-   "minMonths": 24,
-   "maxMonths": 36,
-   "kind": "Thinking",
-   "title": "Colour hunt",
-   "how": "Find three things of one colour.",
+   "title": "Counting game",
+   "how": "Count things as you play.",
    "safety": "Stay within reach."
   },
   {
-   "minMonths": 24,
+   "minMonths": 36,
    "maxMonths": 36,
-   "kind": "Talk",
-   "title": "Pretend shop",
-   "how": "Take turns buying and selling vegetables.",
-   "safety": "Use large items only."
+   "kind": "Thinking",
+   "title": "Solve it",
+   "how": "Ask how to fix a small problem, then try the ideas.",
+   "safety": "Stay within reach."
   },
   {
-   "minMonths": 24,
+   "minMonths": 36,
    "maxMonths": 36,
    "kind": "Talk",
-   "title": "What next?",
-   "how": "Pause a story and ask what happens next.",
+   "title": "What happens next?",
+   "how": "Read together and guess what comes next.",
    "safety": "Stay within reach."
   }
  ],
@@ -992,7 +1103,7 @@
   },
   {
    "mistake": "Giving up after one refusal",
-   "why": "A new taste can take many tries.",
+   "why": "A new food can take 10 tries or more.",
    "fix": "Offer it again another day, without pressure."
   },
   {
@@ -1007,8 +1118,8 @@
   },
   {
    "mistake": "Juice instead of fruit",
-   "why": "Juice is sugary and loses fibre.",
-   "fix": "Give mashed or soft fruit, and water with meals after 6 months."
+   "why": "Juice and smoothies are high in sugar.",
+   "fix": "Avoid them before 12 months. Offer soft fruit instead."
   },
   {
    "mistake": "Cereal in the feeding bottle",
@@ -1023,7 +1134,7 @@
   {
    "mistake": "Feeding while lying down or moving",
    "why": "Choking is more likely.",
-   "fix": "Seat your child upright and stay with them."
+   "fix": "Sit your child upright. Not in a car seat or stroller."
   },
   {
    "mistake": "Keeping half-eaten food for later",
@@ -1034,6 +1145,11 @@
    "mistake": "Comparing with other children",
    "why": "Children develop at different speeds.",
    "fix": "Follow your child. Ask a paediatrician if worried or if a skill is lost."
+  },
+  {
+   "mistake": "Cow's milk as a drink before 12 months",
+   "why": "It should not replace breast milk or formula as the main drink.",
+   "fix": "Small amounts in cooking are fine from about 6 months."
   }
  ]
 }

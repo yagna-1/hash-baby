@@ -188,8 +188,8 @@ private fun TodayScreen(content: Content, age: Int, day: Long, openFood: (String
             }
         }
         item {
-            Text("Based partly on WHO and NHS guidance. Not yet reviewed by a paediatrician. Not medical advice.",
-                Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center,
+            Text("Sources: WHO, NHS and CDC. Details at the end of Safety.", Modifier.fillMaxWidth(),
+                style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center,
                 color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
@@ -325,6 +325,25 @@ private fun SafetyScreen() {
             Text("See a doctor first if your child has eczema or a food allergy, or your family has allergy, eczema, asthma or hay fever.")
             Text("Offer one allergen at a time.") } }
         item { Tile { Label("Avoid")
-            Text("Honey before 12 months. Added salt and sugar. Whole nuts under 5 years. Cut grapes into quarters lengthways.") } }
+            Text("Honey and fruit juice before 12 months. Cow's milk as a drink before 12 months. Added salt and sugar. Tea and coffee.")
+            Text("Whole nuts, popcorn, jelly cubes, marshmallows, hard or sticky sweets, chewing gum. Cut grapes into quarters lengthways.")
+            Text("Soft mould-ripened or unpasteurised cheese, raw shellfish, pâté, shark, swordfish and marlin.") } }
+        item { Tile { Label("At every meal")
+            Text("Sit your child upright and watch them. No eating while lying down, walking, or in a car seat or stroller.") } }
+        item {
+            Column(Modifier.padding(top = 16.dp)) {
+                Label("Where this comes from")
+                Text("Food preparation applies NHS and CDC safety rules to each food. Play ideas are adapted from CDC's free Learn the Signs. Act Early. materials. These organisations do not endorse this app. General guidance: ask your doctor about your child.",
+                    style = MaterialTheme.typography.bodySmall)
+                listOf(
+                    "WHO complementary feeding" to "https://www.who.int/publications/i/item/9789240081864",
+                    "WHO activity, screens and sleep" to "https://www.who.int/publications/i/item/9789241550536",
+                    "NHS foods to avoid" to "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+                    "NHS food allergies" to "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/",
+                    "CDC choking hazards" to "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+                    "CDC milestones and activities" to "https://www.cdc.gov/act-early/"
+                ).forEach { (name, url) -> TextButton({ open(Intent.ACTION_VIEW, url) }) { Text(name) } }
+            }
+        }
     }
 }
