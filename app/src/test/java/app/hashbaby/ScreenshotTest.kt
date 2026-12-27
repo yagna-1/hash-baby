@@ -37,11 +37,11 @@ class ScreenshotTest {
 
     private class Case(val name: String, val months: Int, val days: Int, val tab: Tab, val route: String)
 
-    private fun draw(cases: List<Case>, dark: Boolean = false) {
+    private fun draw(cases: List<Case>) {
         var at by mutableStateOf(cases.first())
         compose.setContent {
             key(at.name) {
-                LittleTheme(dark) {
+                LittleTheme {
                     App(content, birthFor(at.months, at.days, today), today, at.tab, at.route) {}
                 }
             }
@@ -56,8 +56,6 @@ class ScreenshotTest {
         Case("newborn-journey", 0, 1, Tab.Journey, ""),
         Case("age", 8, 12, Tab.Today, Route.AGE),
         Case("food-detail", 8, 12, Tab.Today, Route.food("Ragi porridge"))))
-
-    @Test fun dark() = draw(pages().map { Case("dark-${it.name}", 8, 12, it.tab, "") }, dark = true)
 
     @Config(qualifiers = TALL)
     @Test fun full() = draw(pages().map { Case("full-${it.name}", 8, 12, it.tab, "") } + listOf(
@@ -75,14 +73,23 @@ class ScreenshotTest {
     })
 
     @Test fun oneTapLogsAFeed() {
-        compose.setContent { LittleTheme(false) { App(content, birthFor(2, 0, today), LocalDate.now(), startRoute = Route.DIARY) {} } }
-        compose.onNodeWithText("🍼  Feed").performClick()
+        compose.setContent { LittleTheme { App(content, birthFor(2, 0, today), LocalDate.now(), startRoute = Route.DIARY) {} } }
+        compose.onNodeWithText("Feed").performClick()
         compose.onNodeWithText("Feeds 1  ·  Wet 0  ·  Dirty 0").assertExists()
         shot("diary-logged")
     }
 
+    @Test fun growthAndReactionsShowInTheDailyLog() {
+        val saved = Diary().react("Egg", "A few red spots around the mouth", today.toEpochDay() - 3)
+            .measure(today.toEpochDay() - 30, 7.6, 66.0).measure(today.toEpochDay(), 8.2, 68.5)
+        compose.setContent {
+            LittleTheme { App(content, birthFor(8, 0, today), today, startRoute = Route.DIARY, savedDiary = saved) {} }
+        }
+        shot("diary-filled")
+    }
+
     @Test fun tappingOpensCryReason() {
-        compose.setContent { LittleTheme(false) { App(content, birthFor(2, 0, today), today, Tab.Crying) {} } }
+        compose.setContent { LittleTheme { App(content, birthFor(2, 0, today), today, Tab.Crying) {} } }
         compose.onNodeWithText("Hungry").performClick()
         shot("cry-open")
     }

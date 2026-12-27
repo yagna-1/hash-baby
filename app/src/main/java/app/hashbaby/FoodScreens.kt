@@ -1,15 +1,12 @@
 package app.hashbaby
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyGridItemSpanScope
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -26,6 +23,12 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
+private fun groupMark(group: String) = when (group) {
+    "Grains" -> "🌾"; "Vegetables" -> "🥕"; "Fruits" -> "🍎"; "Pulses" -> "🫘"; "Dairy" -> "🥛"
+    "Protein" -> "🥚"; "Nuts & seeds" -> "🥜"; "Dishes" -> "🍲"; else -> "🌈"
+}
+
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun FoodsScreen(all: List<Food>, age: Age, tried: Set<String>, go: (String) -> Unit) {
     var query by rememberSaveable { mutableStateOf("") }
@@ -37,7 +40,12 @@ fun FoodsScreen(all: List<Food>, age: Age, tried: Set<String>, go: (String) -> U
     LazyVerticalGrid(GridCells.Adaptive(150.dp), Modifier.fillMaxSize(),
         contentPadding = PaddingValues(start = Edge, end = Edge, top = 16.dp, bottom = 28.dp),
         horizontalArrangement = Arrangement.spacedBy(14.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        item(span = wide) { Text("Food", style = MaterialTheme.typography.headlineLarge) }
+        item(span = wide) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Food", Modifier.weight(1f), style = MaterialTheme.typography.headlineLarge)
+                Duck(62.dp)
+            }
+        }
         item(span = wide) {
             TextField(query, { query = it }, Modifier.fillMaxWidth(), singleLine = true, shape = CircleShape,
                 leadingIcon = { Icon(Icons.Filled.Search, null) }, placeholder = { Text("Search a food, or iron, calcium…") },
@@ -47,16 +55,11 @@ fun FoodsScreen(all: List<Food>, age: Age, tried: Set<String>, go: (String) -> U
                     unfocusedContainerColor = MaterialTheme.colorScheme.surfaceContainer))
         }
         item(span = wide) {
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                items(listOf("All") + groups.keys.toList()) { name ->
-                    val face = groups[name]?.first() ?: all.first()
-                    Column(Modifier.clip(RoundedCornerShape(16.dp)).clickable { group = name },
-                        horizontalAlignment = Alignment.CenterHorizontally) {
-                        FoodArt(face, 24.sp, Modifier.size(62.dp).clip(CircleShape))
-                        Text(name, Modifier.padding(top = 4.dp),
-                            style = if (group == name) MaterialTheme.typography.labelLarge else MaterialTheme.typography.bodySmall,
-                            color = if (group == name) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.onSurfaceVariant)
-                    }
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                (listOf("All") + groups.keys).forEachIndexed { i, name ->
+                    FilterChip(group == name, { group = name }, { Text("${groupMark(name)} $name") }, shape = CircleShape,
+                        border = null, colors = FilterChipDefaults.filterChipColors(containerColor = Pastel.of(i),
+                            selectedContainerColor = Candy.grape, selectedLabelColor = Color.White))
                 }
             }
         }
@@ -77,55 +80,80 @@ fun FoodsScreen(all: List<Food>, age: Age, tried: Set<String>, go: (String) -> U
 }
 
 @Composable
-fun FoodScreen(food: Food, age: Age, tried: Boolean, toggleTried: () -> Unit, back: () -> Unit, go: (String) -> Unit) {
-    var older by rememberSaveable(food.name) { mutableStateOf(age.months >= 9) }
+fun FoodScreen(food: Food, age: Age, tried: Boolean, toggleTried: () -> Unit, back: () -> Unit, go: (String) -> Unit,
+               reactions: List<Reaction> = emptyList(), react: (String) -> Unit = {}) {
+    var note by rememberSaveable(food.name) { mutableStateOf("") }
     Page {
         item {
             Box(Modifier.offset(y = (-16).dp)) {
-                FoodArt(food, 120.sp, Modifier.fillMaxWidth().height(330.dp)
+                FoodArt(food, 120.sp, Modifier.fillMaxWidth().height(300.dp)
                     .clip(RoundedCornerShape(bottomStart = 32.dp, bottomEnd = 32.dp)))
                 FilledTonalIconButton(back, Modifier.statusBarsPadding().padding(12.dp)) {
                     Icon(Icons.Filled.ArrowBack, "Back")
                 }
             }
         }
-        item { Heading(food.name, listOf(food.local, food.group, "from ${food.minMonths} months").filter { it.isNotEmpty() }.joinToString("  ·  ")) }
-        if (food.icmr) item { Text("Named in ICMR-NIN's infant feeding guidance", style = MaterialTheme.typography.labelLarge,
-            color = MaterialTheme.colorScheme.secondary) }
+        item {
+            Header(food.name, listOf(food.local, food.group, "from ${food.minMonths} months").filter { it.isNotEmpty() }
+                .joinToString("  ·  ")) { Teddy(64.dp) }
+        }
         item {
             Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = Edge),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)) { food.nutrients.forEach { Chip(it) } }
-        }
-        item { Text(food.about, Modifier.padding(horizontal = Edge)) }
-        if (age.months < food.minMonths) item {
-            Block(color = MaterialTheme.colorScheme.errorContainer) {
-                Text("Not yet. Wait until about ${food.minMonths} months.", color = MaterialTheme.colorScheme.onErrorContainer)
+                horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                food.nutrients.forEachIndexed { i, n -> Chip(n, Pastel.of(i), MaterialTheme.colorScheme.onSurface) }
             }
         }
-        item {
-            Box(Modifier.padding(horizontal = Edge)) {
-                FilterChip(tried, toggleTried, { Text(if (tried) "✓ We have tried this" else "Mark as tried") }, shape = CircleShape)
+        item { Text(food.about, Modifier.padding(horizontal = Edge)) }
+        if (food.icmr) item {
+            Text("✓ Named in ICMR-NIN's infant feeding guidance", Modifier.padding(horizontal = Edge),
+                style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
+        }
+        if (age.months < food.minMonths) item {
+            Block(color = MaterialTheme.colorScheme.errorContainer) {
+                Text("Not yet. Wait until about ${food.minMonths} months.", style = MaterialTheme.typography.titleMedium)
             }
         }
         item { Section("How to serve") }
         item {
-            Row(Modifier.padding(horizontal = Edge), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                FilterChip(!older, { older = false }, { Text("6 to 8 months") }, shape = CircleShape)
-                FilterChip(older, { older = true }, { Text("9 months and up") }, shape = CircleShape)
+            Block(color = Pastel.green) {
+                Text(if (food.minMonths < 9) "${food.minMonths} to 8 months" else "Getting started",
+                    style = MaterialTheme.typography.titleMedium)
+                Text(food.prep)
             }
         }
-        item { Block { Text(if (older) food.older else food.prep) } }
+        item {
+            Block(color = Pastel.blue) {
+                Text(if (food.minMonths < 9) "9 months and up" else "Later on", style = MaterialTheme.typography.titleMedium)
+                Text(food.older)
+            }
+        }
         if (food.allergen.isNotEmpty()) item {
-            Block(color = MaterialTheme.colorScheme.secondaryContainer) {
+            Block(color = Pastel.yellow) {
                 Eyebrow("Allergen: ${food.allergen}")
-                Text("Offer it on its own the first time, a small amount, early in the day.",
-                    color = MaterialTheme.colorScheme.onSecondaryContainer)
+                Text("Offer it on its own the first time, a small amount, early in the day.")
             }
         }
         if (food.choking.isNotEmpty()) item {
-            Block(color = MaterialTheme.colorScheme.errorContainer) {
-                Eyebrow("Choking risk", MaterialTheme.colorScheme.onErrorContainer)
-                Text(food.choking, color = MaterialTheme.colorScheme.onErrorContainer)
+            Block(color = Pastel.orange) {
+                Eyebrow("Choking risk", MaterialTheme.colorScheme.error)
+                Text(food.choking)
+            }
+        }
+        item {
+            Button(toggleTried, Modifier.fillMaxWidth().padding(horizontal = Edge).height(54.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = if (tried) Candy.grape else MaterialTheme.colorScheme.secondary)) {
+                Text(if (tried) "✓ We have tried this" else "★ Mark as tried", style = MaterialTheme.typography.titleMedium)
+            }
+        }
+        item { Section("Noticed a reaction?") }
+        item {
+            Block(color = Pastel.pink) {
+                Text("Rash, vomiting, loose motions or anything unusual: note it here and show your doctor.")
+                Text("Trouble breathing, swelling of the tongue or throat, or pale and floppy: go to the nearest hospital now.",
+                    style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.error)
+                OutlinedTextField(note, { note = it }, Modifier.fillMaxWidth(), placeholder = { Text("What did you see?") })
+                Button({ react(note); note = "" }, enabled = note.isNotBlank()) { Text("Save note") }
+                reactions.forEach { Text("${dayText(it.day)}: ${it.note}") }
             }
         }
         item { TextButton({ go(Route.AID) }, Modifier.padding(horizontal = 8.dp)) { Text("Choking and allergy first aid") } }

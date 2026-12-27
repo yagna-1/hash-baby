@@ -1,6 +1,5 @@
 package app.hashbaby
 
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
@@ -10,36 +9,47 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
+/** Bright paint for toys and buttons. */
+object Candy {
+    val coral = Color(0xFFFF6B6B)
+    val sky = Color(0xFF3BB6E8)
+    val sun = Color(0xFFFFB020)
+    val leaf = Color(0xFF35C08A)
+    val grape = Color(0xFF7B61FF)
+}
+
+/** Soft card colours. Dark ink reads well on all of them. */
+object Pastel {
+    val pink = Color(0xFFFFE1EA)
+    val yellow = Color(0xFFFFF0C2)
+    val blue = Color(0xFFDCF1FF)
+    val green = Color(0xFFDDF6E9)
+    val violet = Color(0xFFEAE4FF)
+    val orange = Color(0xFFFFE6D2)
+    private val all = listOf(yellow, blue, pink, green, violet, orange)
+    fun of(index: Int) = all[index.mod(all.size)]
+}
+
 private val Nunito = FontFamily(
     Font(R.font.nunito_regular, FontWeight.Normal),
     Font(R.font.nunito_bold, FontWeight.Bold),
     Font(R.font.nunito_heavy, FontWeight.ExtraBold)
 )
 
-private val Light = lightColorScheme(
-    primary = Color(0xFF23483B), onPrimary = Color.White,
-    primaryContainer = Color(0xFFE1EDE4), onPrimaryContainer = Color(0xFF142F25),
-    secondary = Color(0xFFB4532F), onSecondary = Color.White,
-    secondaryContainer = Color(0xFFFBE6D9), onSecondaryContainer = Color(0xFF5C2812),
-    background = Color(0xFFFAF6F0), onBackground = Color(0xFF23211D),
-    surface = Color(0xFFFAF6F0), onSurface = Color(0xFF23211D),
-    surfaceVariant = Color(0xFFF1EBE1), onSurfaceVariant = Color(0xFF6B665E),
-    surfaceContainer = Color(0xFFFFFFFF), surfaceContainerLow = Color(0xFFFFFFFF),
-    surfaceContainerHigh = Color(0xFFFFFFFF), outlineVariant = Color(0xFFE7E0D4),
-    error = Color(0xFFB3382C), errorContainer = Color(0xFFFCE4E0), onErrorContainer = Color(0xFF5E150E)
-)
+private val Ink = Color(0xFF2E2545)
+private val Cream = Color(0xFFFFF8EE)
 
-private val Dark = darkColorScheme(
-    primary = Color(0xFFA7D5BF), onPrimary = Color(0xFF0C3326),
-    primaryContainer = Color(0xFF22443A), onPrimaryContainer = Color(0xFFDDEDE3),
-    secondary = Color(0xFFF2A987), onSecondary = Color(0xFF4A1F0C),
-    secondaryContainer = Color(0xFF4E2F20), onSecondaryContainer = Color(0xFFFFDCCB),
-    background = Color(0xFF151412), surface = Color(0xFF151412),
-    onBackground = Color(0xFFEDE8E0), onSurface = Color(0xFFEDE8E0),
-    surfaceVariant = Color(0xFF2B2925), onSurfaceVariant = Color(0xFFB8B2A8),
-    surfaceContainer = Color(0xFF201E1B), surfaceContainerLow = Color(0xFF201E1B),
-    surfaceContainerHigh = Color(0xFF272521), outlineVariant = Color(0xFF38352F),
-    errorContainer = Color(0xFF52201A), onErrorContainer = Color(0xFFFFDAD5)
+private val Colors = lightColorScheme(
+    primary = Color(0xFF5B45D6), onPrimary = Color.White,
+    primaryContainer = Pastel.violet, onPrimaryContainer = Ink,
+    secondary = Color(0xFF1E8C63), onSecondary = Color.White,
+    secondaryContainer = Pastel.orange, onSecondaryContainer = Ink,
+    background = Cream, onBackground = Ink,
+    surface = Cream, onSurface = Ink,
+    surfaceVariant = Color(0xFFF5ECDD), onSurfaceVariant = Color(0xFF6E6486),
+    surfaceContainer = Color.White, surfaceContainerLow = Color.White,
+    surfaceContainerHigh = Color.White, outlineVariant = Color(0xFFE9DFEF),
+    error = Color(0xFFB3261E), errorContainer = Color(0xFFFFD9D9), onErrorContainer = Color(0xFF7A150F)
 )
 
 private fun style(size: Int, line: Int, weight: FontWeight, spacing: Float = 0f) = TextStyle(
@@ -59,6 +69,7 @@ private val Type = Typography(
     labelSmall = style(11, 15, FontWeight.Bold, 0.8f)
 )
 
+/** One bright look, day and night: the app is meant to feel like a child's room. */
 @Composable
-fun LittleTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) =
-    MaterialTheme(colorScheme = if (dark) Dark else Light, typography = Type, content = content)
+fun LittleTheme(content: @Composable () -> Unit) =
+    MaterialTheme(colorScheme = Colors, typography = Type, content = content)

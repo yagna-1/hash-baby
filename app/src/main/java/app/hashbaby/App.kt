@@ -2,19 +2,20 @@ package app.hashbaby
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.Crossfade
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.foundation.layout.padding
-import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
 import java.time.LocalDate
 
-enum class Tab(val label: String, val icon: ImageVector) {
-    Today("Today", Icons.Filled.Home), Foods("Food", Icons.Filled.Search), Play("Play", Icons.Filled.Star),
-    Crying("Crying", Icons.Filled.Favorite), Journey("Journey", Icons.Filled.DateRange)
+enum class Tab(val label: String, val emoji: String, val tint: Color) {
+    Today("Today", "🧸", Pastel.pink), Foods("Food", "🥕", Pastel.green), Play("Play", "🎈", Pastel.blue),
+    Crying("Crying", "🌙", Pastel.violet), Journey("Journey", "🌱", Pastel.yellow)
 }
 
 /** Screens that cover the tabs. "" means none; a food is "food:<name>". */
@@ -52,7 +53,8 @@ fun App(content: Content, savedBirth: LocalDate?, today: LocalDate, start: Tab =
             route == Route.AGE -> AgeScreen(age, birthDay != null, today) {
                 birthDay = it.toEpochDay(); saveBirth(it); back()
             }
-            food != null -> FoodScreen(food, age, food.name in tried, { toggleTried(food.name) }, back, go)
+            food != null -> FoodScreen(food, age, food.name in tried, { toggleTried(food.name) }, back, go,
+                diary.reactions.filter { it.food == food.name }) { diary = diary.react(food.name, it, day); saveDiary(diary) }
             route == Route.AID -> FirstAidScreen(back)
             route == Route.MISTAKES -> MistakesScreen(content.mistakes, age, back)
             route == Route.GUIDE -> GuideScreen(content.guide, age, back)
@@ -63,14 +65,14 @@ fun App(content: Content, savedBirth: LocalDate?, today: LocalDate, start: Tab =
     }
     BackHandler(enabled = tab != Tab.Today) { tab = Tab.Today }
     Scaffold(bottomBar = {
-        NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
+        NavigationBar(Modifier.shadow(12.dp, RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp)),
+            containerColor = Color.White) {
             Tab.entries.forEach {
                 NavigationBarItem(selected = tab == it, onClick = { tab = it },
-                    icon = { Icon(it.icon, null) }, label = { Text(it.label, maxLines = 1) },
-                    colors = NavigationBarItemDefaults.colors(
-                        indicatorColor = MaterialTheme.colorScheme.primaryContainer,
-                        selectedIconColor = MaterialTheme.colorScheme.primary,
-                        selectedTextColor = MaterialTheme.colorScheme.primary))
+                    icon = { Text(it.emoji, style = MaterialTheme.typography.titleLarge) },
+                    label = { Text(it.label, maxLines = 1) },
+                    colors = NavigationBarItemDefaults.colors(indicatorColor = it.tint,
+                        selectedTextColor = MaterialTheme.colorScheme.onSurface))
             }
         }
     }) { padding ->

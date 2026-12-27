@@ -5,6 +5,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -31,8 +32,8 @@ private fun PhotoHero(food: Food, eyebrow: String, open: () -> Unit) =
 
 @Composable
 fun FoodCard(food: Food, modifier: Modifier = Modifier, open: () -> Unit) =
-    Column(modifier.clip(Round).clickable(onClick = open)) {
-        FoodArt(food, 52.sp, Modifier.fillMaxWidth().aspectRatio(1f).clip(Round))
+    Column(modifier.clip(Round).background(Pastel.of(food.name.length)).clickable(onClick = open).padding(8.dp)) {
+        FoodArt(food, 52.sp, Modifier.fillMaxWidth().aspectRatio(1.1f).clip(RoundedCornerShape(18.dp)))
         Text(food.name, Modifier.padding(start = 4.dp, top = 8.dp), style = MaterialTheme.typography.titleMedium,
             maxLines = 1, overflow = TextOverflow.Ellipsis)
         Text(food.nutrients.take(2).joinToString(" · "), Modifier.padding(start = 4.dp, bottom = 4.dp),
@@ -53,39 +54,28 @@ fun TodayScreen(content: Content, age: Age, day: Long, go: (String) -> Unit, ope
     val ideas = ideasFor(content.play, age.months, day, emptyMap())
     Page {
         item {
-            Row(Modifier.fillMaxWidth().padding(horizontal = Edge), verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) {
-                    Eyebrow("Today, your little one is")
-                    Text(age.label, style = MaterialTheme.typography.headlineMedium)
-                }
-                OutlinedButton({ go(Route.AGE) }) { Text("Edit") }
-            }
-        }
-        item {
-            Block(onClick = { go(Route.DIARY) }) {
+            Block(color = Pastel.pink) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Mark("📝")
-                    Spacer(Modifier.width(14.dp))
-                    Column {
-                        Text("Daily log", style = MaterialTheme.typography.titleMedium)
-                        Text("Feeds, nappies, sleep and doctor questions", style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Column(Modifier.weight(1f)) {
+                        Eyebrow("Today, your little one is", MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(age.label, style = MaterialTheme.typography.headlineMedium)
+                        Button({ go(Route.AGE) }, Modifier.padding(top = 6.dp),
+                            colors = ButtonDefaults.buttonColors(containerColor = Color.White,
+                                contentColor = MaterialTheme.colorScheme.onSurface)) { Text("Edit age") }
                     }
+                    Teddy(92.dp)
                 }
             }
         }
         item {
-            Block(color = MaterialTheme.colorScheme.primary, onClick = { open(Tab.Journey) }) {
-                val ink = MaterialTheme.colorScheme.onPrimary
-                Eyebrow(stage.whenLabel, ink.copy(alpha = 0.75f))
-                Text(stage.title, style = MaterialTheme.typography.headlineMedium, color = ink)
-                Text(stage.intro, color = ink)
-                Text("See the journey  →", Modifier.padding(top = 4.dp), style = MaterialTheme.typography.labelLarge, color = ink)
+            Row(Modifier.padding(horizontal = Edge).height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Tile("Daily log", "Feeds, sleep, growth", Pastel.yellow, Modifier.weight(1f), { Rattle(32.dp) }) { go(Route.DIARY) }
+                Tile(stage.title, stage.whenLabel, Pastel.blue, Modifier.weight(1f), { Blocks(50.dp) }) { open(Tab.Journey) }
             }
         }
         if (foods.isEmpty()) {
             item {
-                Block(color = MaterialTheme.colorScheme.secondaryContainer) {
+                Block(color = Pastel.green) {
                     Eyebrow("Food")
                     Text("Milk is all your baby needs", style = MaterialTheme.typography.titleLarge)
                     Text(stage.feeding)
@@ -102,12 +92,12 @@ fun TodayScreen(content: Content, age: Age, day: Long, go: (String) -> Unit, ope
         }
         item { Section("Play together") }
         items(ideas, key = { it.kind }) { idea ->
-            Block(onClick = { open(Tab.Play) }) {
+            Block(color = Pastel.of(idea.title.length), onClick = { open(Tab.Play) }) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Mark(playMark(idea.kind))
+                    PlayToy(idea.kind)
                     Spacer(Modifier.width(14.dp))
                     Column {
-                        Eyebrow(idea.kind)
+                        Eyebrow(idea.kind, MaterialTheme.colorScheme.onSurfaceVariant)
                         Text(idea.title, style = MaterialTheme.typography.titleMedium)
                     }
                 }
@@ -115,13 +105,13 @@ fun TodayScreen(content: Content, age: Age, day: Long, go: (String) -> Unit, ope
         }
         item { Section("Good to know") }
         item {
-            Block(onClick = { go(Route.GUIDE) }) {
+            Block(color = Pastel.violet, onClick = { go(Route.GUIDE) }) {
                 Text("Is this normal?", style = MaterialTheme.typography.titleMedium)
                 Text("Feeding, poo, sleep, fever, teething and more", color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
         item {
-            Block(onClick = { go(Route.MISTAKES) }) {
+            Block(color = Pastel.orange, onClick = { go(Route.MISTAKES) }) {
                 Text("Common mistakes", style = MaterialTheme.typography.titleMedium)
                 Text("Easy slips at this age, and what to do instead", color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
@@ -136,3 +126,12 @@ fun TodayScreen(content: Content, age: Age, day: Long, go: (String) -> Unit, ope
         item { TextButton({ go(Route.SOURCES) }, Modifier.padding(horizontal = 8.dp)) { Text("Where this comes from") } }
     }
 }
+
+@Composable
+private fun Tile(title: String, sub: String, color: Color, modifier: Modifier, art: @Composable () -> Unit, open: () -> Unit) =
+    Column(modifier.fillMaxHeight().clip(Round).background(color).clickable(onClick = open).padding(14.dp)) {
+        Text(title, style = MaterialTheme.typography.titleMedium)
+        Text(sub, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Spacer(Modifier.weight(1f))
+        Box(Modifier.align(Alignment.End).padding(top = 6.dp)) { art() }
+    }

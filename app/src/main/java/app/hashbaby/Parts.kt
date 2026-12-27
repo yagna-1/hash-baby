@@ -1,6 +1,5 @@
 package app.hashbaby
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -31,12 +30,14 @@ fun Page(content: LazyListScope.() -> Unit) = Surface(Modifier.fillMaxSize(), co
 
 /** A full screen opened on top of the tabs, with a back button. */
 @Composable
-fun SubPage(title: String, back: () -> Unit, content: LazyListScope.() -> Unit) =
+fun SubPage(title: String, back: () -> Unit, art: @Composable () -> Unit = {}, content: LazyListScope.() -> Unit) =
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         LazyColumn(Modifier.fillMaxSize().safeDrawingPadding(), contentPadding = PaddingValues(top = 8.dp, bottom = 28.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            item { IconButton(back, Modifier.padding(start = 8.dp)) { Icon(Icons.Filled.ArrowBack, "Back") } }
-            item { Heading(title) }
+            item { FilledIconButton(back, Modifier.padding(start = 14.dp),
+                colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color.White,
+                    contentColor = MaterialTheme.colorScheme.onSurface)) { Icon(Icons.Filled.ArrowBack, "Back") } }
+            item { Header(title, art = art) }
             content()
         }
     }
@@ -46,6 +47,14 @@ fun Heading(text: String, sub: String = "") = Column(Modifier.padding(horizontal
     Text(text, style = MaterialTheme.typography.headlineLarge)
     if (sub.isNotEmpty()) Text(sub, Modifier.padding(top = 4.dp), color = MaterialTheme.colorScheme.onSurfaceVariant)
 }
+
+/** A page title with a toy beside it. */
+@Composable
+fun Header(text: String, sub: String = "", art: @Composable () -> Unit = {}) =
+    Row(Modifier.fillMaxWidth().padding(end = Edge), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.weight(1f)) { Heading(text, sub) }
+        art()
+    }
 
 @Composable
 fun Section(text: String) = Text(text, Modifier.padding(start = Edge, end = Edge, top = 12.dp),
@@ -57,14 +66,14 @@ fun Eyebrow(text: String, color: Color = MaterialTheme.colorScheme.secondary) =
 
 @Composable
 fun Block(modifier: Modifier = Modifier, color: Color = MaterialTheme.colorScheme.surfaceContainer,
-          onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
-    val flat = color == MaterialTheme.colorScheme.surfaceContainer
+          onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) =
     Surface(modifier.fillMaxWidth().padding(horizontal = Edge), shape = Round, color = color,
-        border = if (flat) BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant) else null) {
+        contentColor = if (color == MaterialTheme.colorScheme.errorContainer) MaterialTheme.colorScheme.onErrorContainer
+            else MaterialTheme.colorScheme.onSurface,
+        shadowElevation = if (color == MaterialTheme.colorScheme.surfaceContainer) 2.dp else 0.dp) {
         Column((if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier).fillMaxWidth().padding(18.dp),
             verticalArrangement = Arrangement.spacedBy(6.dp), content = content)
     }
-}
 
 @Composable
 fun Chip(text: String, color: Color = MaterialTheme.colorScheme.primaryContainer,
@@ -80,7 +89,7 @@ fun Bullet(text: String, color: Color = MaterialTheme.colorScheme.secondary) = R
 }
 
 @Composable
-fun Mark(emoji: String, color: Color = MaterialTheme.colorScheme.secondaryContainer) =
+fun Mark(emoji: String, color: Color = Color.White) =
     Box(Modifier.size(44.dp).clip(CircleShape).background(color), contentAlignment = Alignment.Center) {
         Text(emoji, style = MaterialTheme.typography.titleLarge)
     }

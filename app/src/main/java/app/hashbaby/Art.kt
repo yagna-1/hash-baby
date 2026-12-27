@@ -35,6 +35,8 @@ private fun tint(group: String): List<Color> = when (group) {
     "Fruits" -> listOf(Color(0xFFFFE4D6), Color(0xFFFFBFA3))
     "Pulses" -> listOf(Color(0xFFF6E7D3), Color(0xFFE3C29A))
     "Dairy" -> listOf(Color(0xFFE6F0FB), Color(0xFFBDD6F2))
+    "Nuts & seeds" -> listOf(Color(0xFFF3E2CF), Color(0xFFD9B48C))
+    "Dishes" -> listOf(Pastel.yellow, Pastel.orange)
     "Protein" -> listOf(Color(0xFFFBE3E6), Color(0xFFF0B6BE))
     else -> listOf(Color(0xFFEFE6DC), Color(0xFFD5C2AA))
 }

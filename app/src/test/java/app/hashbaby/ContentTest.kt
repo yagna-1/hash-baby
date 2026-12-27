@@ -28,4 +28,24 @@ class ContentTest {
         assertEquals(0, content.journey.first().fromDay)
         assertEquals(content.journey.map { it.fromDay }, content.journey.map { it.fromDay }.sorted())
     }
+
+    @Test fun reactionsAndGrowthAreKeptAndReadBack() {
+        val d = Diary().react("Egg", "  small rash ", 100).react("Egg", " ", 101)
+            .measure(100, 8.2, null).measure(100, null, 70.0).measure(130, 8.9, 72.5).log(Kind.Feed, Diary.WEEK * 3)
+        assertEquals(listOf(Reaction(100, "Egg", "small rash")), d.reactions)
+        assertEquals(listOf(Measure(130, 8.9, 72.5), Measure(100, 8.2, 70.0)), d.growth)
+        assertEquals(d, Diary.read(d.write()))
+    }
+
+    @Test fun anOlderSavedDiaryStillOpens() {
+        val d = Diary.read("""{"entries":[],"questions":["Iron drops?"]}""")
+        assertEquals(listOf("Iron drops?"), d.questions)
+        assertEquals(emptyList<Measure>(), d.growth)
+    }
+
+    @Test fun impossibleReadingsAreRefused() {
+        assertEquals(8.4, reading(" 8,4 ", KG))
+        assertEquals(null, reading("84", KG))
+        assertEquals(null, reading("abc", CM))
+    }
 }
