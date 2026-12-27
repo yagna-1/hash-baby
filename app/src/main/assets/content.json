@@ -1,0 +1,913 @@
+{
+ "version": "0.1-draft",
+ "reviewed": false,
+ "foods": [
+  {
+   "name": "Ragi porridge",
+   "local": "Ragi java",
+   "minMonths": 6,
+   "prep": "Cook into a thick, smooth porridge. No salt, sugar or jaggery.",
+   "older": "Thicker porridge or soft ragi pancake strips.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Rice and moong dal khichdi",
+   "local": "Pesarapappu annam",
+   "minMonths": 6,
+   "prep": "Cook very soft and mash well. No salt.",
+   "older": "Leave soft lumps.",
+   "allergen": "Pulses",
+   "choking": ""
+  },
+  {
+   "name": "Banana",
+   "local": "Arati pandu",
+   "minMonths": 6,
+   "prep": "Mash until smooth.",
+   "older": "Soft finger-length strips.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Carrot",
+   "local": "Gajar",
+   "minMonths": 6,
+   "prep": "Steam until very soft, then mash.",
+   "older": "Soft cooked sticks. Never raw chunks.",
+   "allergen": "",
+   "choking": "Raw or hard carrot"
+  },
+  {
+   "name": "Sweet potato",
+   "local": "Chilagada dumpa",
+   "minMonths": 6,
+   "prep": "Steam until soft, then mash.",
+   "older": "Soft wedges with skin removed.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Curd",
+   "local": "Perugu",
+   "minMonths": 6,
+   "prep": "Plain, pasteurised, full-fat. Nothing added.",
+   "older": "Mix with soft rice.",
+   "allergen": "Milk",
+   "choking": ""
+  },
+  {
+   "name": "Egg",
+   "local": "Guddu",
+   "minMonths": 6,
+   "prep": "Cook until white and yolk are solid, then mash.",
+   "older": "Strips of well cooked omelette, no salt.",
+   "allergen": "Egg",
+   "choking": ""
+  },
+  {
+   "name": "Peanut",
+   "local": "Verusenaga",
+   "minMonths": 6,
+   "prep": "Stir a little fine powder or thinned smooth paste into food.",
+   "older": "Thin spread on soft food. Never a spoonful on its own.",
+   "allergen": "Peanut",
+   "choking": "Whole or chopped nuts, and thick paste"
+  },
+  {
+   "name": "Fish",
+   "local": "Chepa",
+   "minMonths": 6,
+   "prep": "Cook fully, remove every bone, flake and mash.",
+   "older": "Soft boneless flakes.",
+   "allergen": "Fish",
+   "choking": "Bones"
+  },
+  {
+   "name": "Suji",
+   "local": "Rava",
+   "minMonths": 6,
+   "prep": "Cook into a soft, smooth porridge. No sugar.",
+   "older": "Soft upma without salt or whole nuts.",
+   "allergen": "Wheat (gluten)",
+   "choking": ""
+  },
+  {
+   "name": "Sesame",
+   "local": "Nuvvulu",
+   "minMonths": 6,
+   "prep": "Grind finely and stir into food.",
+   "older": "Ground into soft foods.",
+   "allergen": "Sesame",
+   "choking": ""
+  },
+  {
+   "name": "Apple",
+   "local": "Seb",
+   "minMonths": 6,
+   "prep": "Cook until soft, then mash.",
+   "older": "Grated or very thin slices.",
+   "allergen": "",
+   "choking": "Raw chunks"
+  },
+  {
+   "name": "Grapes",
+   "local": "Draksha",
+   "minMonths": 6,
+   "prep": "Remove seeds and skin, then mash.",
+   "older": "Quarter lengthways.",
+   "allergen": "",
+   "choking": "Whole grapes"
+  },
+  {
+   "name": "Rice",
+   "local": "Annam",
+   "minMonths": 6,
+   "prep": "Cook into a soft, thick porridge. No salt or sugar.",
+   "older": "Soft rice with dal or curd.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Jowar",
+   "local": "Jonnalu",
+   "minMonths": 6,
+   "prep": "Cook into a soft, thick porridge. No salt or sugar.",
+   "older": "Soft porridge or soaked roti pieces.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Bajra",
+   "local": "Sajjalu",
+   "minMonths": 6,
+   "prep": "Cook into a soft, thick porridge. No salt or sugar.",
+   "older": "Soft porridge or soaked roti pieces.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Oats",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Cook into a soft, thick porridge. No salt or sugar.",
+   "older": "Thicker porridge or soft oat pancake.",
+   "allergen": "Gluten (check label)",
+   "choking": ""
+  },
+  {
+   "name": "Wheat",
+   "local": "Godhumalu",
+   "minMonths": 6,
+   "prep": "Cook into a soft, thick porridge. No salt or sugar.",
+   "older": "Soft roti strips soaked in dal.",
+   "allergen": "Wheat (gluten)",
+   "choking": "Dry, hard pieces"
+  },
+  {
+   "name": "Poha",
+   "local": "Atukulu",
+   "minMonths": 6,
+   "prep": "Wash, soften fully and mash.",
+   "older": "Soft poha without salt or whole nuts.",
+   "allergen": "",
+   "choking": "Whole peanuts in the dish"
+  },
+  {
+   "name": "Idli",
+   "local": "Idli",
+   "minMonths": 6,
+   "prep": "Mash with a little water. Use batter without salt.",
+   "older": "Soft strips.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Toor dal",
+   "local": "Kandipappu",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Thick dal with rice.",
+   "allergen": "Pulses",
+   "choking": ""
+  },
+  {
+   "name": "Masoor dal",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Thick dal or soft lentil pancake.",
+   "allergen": "Pulses",
+   "choking": ""
+  },
+  {
+   "name": "Chickpeas",
+   "local": "Senagalu",
+   "minMonths": 6,
+   "prep": "Cook very soft, remove skins and grind.",
+   "older": "Thick mash or spread.",
+   "allergen": "Pulses",
+   "choking": "Whole chickpeas"
+  },
+  {
+   "name": "Rajma",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Cook very soft and mash. Never undercooked.",
+   "older": "Flattened, soft beans.",
+   "allergen": "Pulses",
+   "choking": "Whole beans"
+  },
+  {
+   "name": "Green peas",
+   "local": "Batani",
+   "minMonths": 6,
+   "prep": "Cook, mash and sieve out skins.",
+   "older": "Flattened peas.",
+   "allergen": "Pulses",
+   "choking": "Whole peas"
+  },
+  {
+   "name": "Tofu (soya)",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Steam and mash.",
+   "older": "Soft strips.",
+   "allergen": "Soya",
+   "choking": ""
+  },
+  {
+   "name": "Paneer",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Use unsalted, pasteurised paneer, mashed.",
+   "older": "Soft strips.",
+   "allergen": "Milk",
+   "choking": "Hard cubes"
+  },
+  {
+   "name": "Cow's milk",
+   "local": "Aavu paalu",
+   "minMonths": 6,
+   "prep": "Use pasteurised full-fat milk in cooking. As a main drink, ask your doctor before 12 months.",
+   "older": "From 12 months, plain full-fat milk in a cup.",
+   "allergen": "Milk",
+   "choking": ""
+  },
+  {
+   "name": "Ghee",
+   "local": "Neyyi",
+   "minMonths": 6,
+   "prep": "Stir a little into food.",
+   "older": "A little in food.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Chicken",
+   "local": "Kodi mamsam",
+   "minMonths": 6,
+   "prep": "Cook through, then mince finely.",
+   "older": "Soft shreds. No skin or bone.",
+   "allergen": "",
+   "choking": "Bones and stringy chunks"
+  },
+  {
+   "name": "Mutton",
+   "local": "Meka mamsam",
+   "minMonths": 6,
+   "prep": "Cook until very tender, then mince.",
+   "older": "Soft mince.",
+   "allergen": "",
+   "choking": "Bones and chewy pieces"
+  },
+  {
+   "name": "Prawns",
+   "local": "Royyalu",
+   "minMonths": 6,
+   "prep": "Cook through and mince.",
+   "older": "Finely chopped.",
+   "allergen": "Shellfish",
+   "choking": "Whole prawns"
+  },
+  {
+   "name": "Almond",
+   "local": "Badam",
+   "minMonths": 6,
+   "prep": "Grind to a fine powder or smooth butter and stir into food.",
+   "older": "Same, or a thin spread.",
+   "allergen": "Tree nut",
+   "choking": "Whole or chopped nuts"
+  },
+  {
+   "name": "Cashew",
+   "local": "Jeedipappu",
+   "minMonths": 6,
+   "prep": "Grind to a fine powder or smooth butter and stir into food.",
+   "older": "Same, or a thin spread.",
+   "allergen": "Tree nut",
+   "choking": "Whole or chopped nuts"
+  },
+  {
+   "name": "Walnut",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Grind finely and stir into food.",
+   "older": "Same.",
+   "allergen": "Tree nut",
+   "choking": "Whole or chopped nuts"
+  },
+  {
+   "name": "Coconut",
+   "local": "Kobbari",
+   "minMonths": 6,
+   "prep": "Grind fresh coconut finely into food.",
+   "older": "Finely grated in soft food.",
+   "allergen": "",
+   "choking": "Hard pieces"
+  },
+  {
+   "name": "Makhana",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Grind to powder and cook into porridge.",
+   "older": "Same. Not whole.",
+   "allergen": "",
+   "choking": "Whole puffs"
+  },
+  {
+   "name": "Potato",
+   "local": "Bangaladumpa",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft wedges, no skin.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Yam",
+   "local": "Kanda",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft mashed pieces.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Pumpkin",
+   "local": "Gummadikaya",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft sticks.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Bottle gourd",
+   "local": "Sorakaya",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft pieces.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Ridge gourd",
+   "local": "Beerakaya",
+   "minMonths": 6,
+   "prep": "Peel, cook soft and mash. Discard if bitter.",
+   "older": "Soft pieces.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Ash gourd",
+   "local": "Boodida gummadikaya",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft pieces.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Beetroot",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft sticks or grated.",
+   "allergen": "",
+   "choking": "Raw chunks"
+  },
+  {
+   "name": "Spinach",
+   "local": "Palakura",
+   "minMonths": 6,
+   "prep": "Wash, cook and blend.",
+   "older": "Finely chopped in dal.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Amaranth leaves",
+   "local": "Thotakura",
+   "minMonths": 6,
+   "prep": "Wash, cook and blend.",
+   "older": "Finely chopped in dal.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Drumstick leaves",
+   "local": "Munagaku",
+   "minMonths": 6,
+   "prep": "Cook well and blend into dal.",
+   "older": "Finely chopped in dal.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Green beans",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft whole beans as finger food.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Okra",
+   "local": "Bendakaya",
+   "minMonths": 6,
+   "prep": "Cook until very soft and mash. No salt.",
+   "older": "Soft chopped pieces.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Cauliflower",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Steam until soft and mash.",
+   "older": "Soft florets.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Broccoli",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Steam until soft and mash.",
+   "older": "Soft florets.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Tomato",
+   "local": "Tamata",
+   "minMonths": 6,
+   "prep": "Cook, remove skin and seeds.",
+   "older": "Cooked, chopped.",
+   "allergen": "",
+   "choking": "Whole cherry tomatoes"
+  },
+  {
+   "name": "Papaya",
+   "local": "Boppayi",
+   "minMonths": 6,
+   "prep": "Ripe, seeds removed, mashed.",
+   "older": "Soft strips.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Mango",
+   "local": "Mamidi pandu",
+   "minMonths": 6,
+   "prep": "Ripe, mashed.",
+   "older": "Soft strips.",
+   "allergen": "",
+   "choking": "Slippery large chunks"
+  },
+  {
+   "name": "Chikoo",
+   "local": "Sapota",
+   "minMonths": 6,
+   "prep": "Ripe, peeled, seeds removed, mashed.",
+   "older": "Small soft pieces.",
+   "allergen": "",
+   "choking": "Seeds"
+  },
+  {
+   "name": "Guava",
+   "local": "Jama pandu",
+   "minMonths": 6,
+   "prep": "Cook soft and sieve out all seeds.",
+   "older": "Same.",
+   "allergen": "",
+   "choking": "Seeds and hard flesh"
+  },
+  {
+   "name": "Custard apple",
+   "local": "Seethaphalam",
+   "minMonths": 6,
+   "prep": "Remove every seed and mash the pulp.",
+   "older": "Same.",
+   "allergen": "",
+   "choking": "Seeds"
+  },
+  {
+   "name": "Orange",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Remove skin, membrane and pips. Mash.",
+   "older": "Small pieces without membrane.",
+   "allergen": "",
+   "choking": "Whole segments and pips"
+  },
+  {
+   "name": "Watermelon",
+   "local": "Puchakaya",
+   "minMonths": 6,
+   "prep": "Remove seeds and mash.",
+   "older": "Thin soft slices.",
+   "allergen": "",
+   "choking": "Seeds"
+  },
+  {
+   "name": "Muskmelon",
+   "local": "Kharbooja",
+   "minMonths": 6,
+   "prep": "Ripe, seeds removed, mashed.",
+   "older": "Thin soft slices.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Pear",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Cook soft and mash.",
+   "older": "Very ripe thin slices.",
+   "allergen": "",
+   "choking": "Raw hard chunks"
+  },
+  {
+   "name": "Avocado",
+   "local": "",
+   "minMonths": 6,
+   "prep": "Ripe, mashed.",
+   "older": "Soft slices.",
+   "allergen": "",
+   "choking": ""
+  },
+  {
+   "name": "Dates",
+   "local": "Kharjuram",
+   "minMonths": 6,
+   "prep": "Remove stone, soak, and blend into food.",
+   "older": "Finely chopped and soft.",
+   "allergen": "",
+   "choking": "Stones and sticky whole dates"
+  }
+ ],
+ "play": [
+  {
+   "minMonths": 0,
+   "maxMonths": 5,
+   "kind": "Senses",
+   "title": "Soft and rough",
+   "how": "Stroke your baby's hand with cotton, then a towel.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 0,
+   "maxMonths": 5,
+   "kind": "Senses",
+   "title": "Gentle rattle",
+   "how": "Shake a rattle softly on one side, then the other.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 0,
+   "maxMonths": 5,
+   "kind": "Movement",
+   "title": "Tummy time",
+   "how": "Lay your awake baby on their tummy and get down to their level.",
+   "safety": "Only while awake and watched."
+  },
+  {
+   "minMonths": 0,
+   "maxMonths": 5,
+   "kind": "Movement",
+   "title": "Free kicks",
+   "how": "Let your baby kick on a clean floor mat.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 0,
+   "maxMonths": 5,
+   "kind": "Thinking",
+   "title": "Follow the cloth",
+   "how": "Move a bright cloth slowly from side to side.",
+   "safety": "Hold the cloth yourself. Never leave it with the baby."
+  },
+  {
+   "minMonths": 0,
+   "maxMonths": 5,
+   "kind": "Thinking",
+   "title": "Mirror faces",
+   "how": "Show your baby a safe mirror and make faces together.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 0,
+   "maxMonths": 5,
+   "kind": "Talk",
+   "title": "Coo and pause",
+   "how": "Copy your baby's sound, then wait for a reply.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 0,
+   "maxMonths": 5,
+   "kind": "Talk",
+   "title": "Massage song",
+   "how": "Sing while you massage or bathe your baby.",
+   "safety": "Keep one hand on your baby in water."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 11,
+   "kind": "Senses",
+   "title": "Kitchen drum",
+   "how": "Tap a steel bowl with a wooden spoon, softly then louder.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 11,
+   "kind": "Senses",
+   "title": "Warm and cool",
+   "how": "Let your baby touch a warm cloth, then a cool one.",
+   "safety": "Test on your wrist first."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 11,
+   "kind": "Movement",
+   "title": "Just out of reach",
+   "how": "Place a toy a little away so your baby rolls or crawls to it.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 11,
+   "kind": "Movement",
+   "title": "Cushion climb",
+   "how": "Let your baby crawl over one firm cushion on the floor.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 11,
+   "kind": "Thinking",
+   "title": "Where did it go?",
+   "how": "Hide a toy under a small cloth and find it together.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 11,
+   "kind": "Thinking",
+   "title": "In and out",
+   "how": "Put large blocks into a tub and take them out.",
+   "safety": "Use pieces too big to choke on."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 11,
+   "kind": "Talk",
+   "title": "Name it",
+   "how": "Say the name of whatever your baby looks at.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 6,
+   "maxMonths": 11,
+   "kind": "Talk",
+   "title": "Peek-a-boo",
+   "how": "Hide your face, then appear with a smile.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 23,
+   "kind": "Senses",
+   "title": "Pasta play",
+   "how": "Let your child squeeze cooled, soft pasta cut short.",
+   "safety": "Sit with them. No dry pasta or beans."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 23,
+   "kind": "Senses",
+   "title": "First scribbles",
+   "how": "Offer a chunky non-toxic crayon and large paper.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 23,
+   "kind": "Movement",
+   "title": "Box push",
+   "how": "Push a sturdy box across the floor together.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 23,
+   "kind": "Movement",
+   "title": "Roll the ball",
+   "how": "Sit apart and roll a soft ball to each other.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 23,
+   "kind": "Thinking",
+   "title": "Cup tower",
+   "how": "Stack steel cups and knock them down.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 23,
+   "kind": "Thinking",
+   "title": "Lid match",
+   "how": "Find which lid fits each large container.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 23,
+   "kind": "Talk",
+   "title": "Point and read",
+   "how": "Look at a picture book and point to things.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 12,
+   "maxMonths": 23,
+   "kind": "Talk",
+   "title": "Little helper",
+   "how": "Ask your child to bring one familiar thing.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 36,
+   "kind": "Senses",
+   "title": "Mystery bag",
+   "how": "Guess a familiar object in a bag by touch.",
+   "safety": "Use large, blunt objects only."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 36,
+   "kind": "Senses",
+   "title": "Dough time",
+   "how": "Knead and roll soft dough.",
+   "safety": "Not for eating. Watch for mouthing."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 36,
+   "kind": "Movement",
+   "title": "Tape walk",
+   "how": "Walk along a line of tape on the floor.",
+   "safety": "Remove the tape afterwards."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 36,
+   "kind": "Movement",
+   "title": "Jump and kick",
+   "how": "Jump together, then kick a soft ball.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 36,
+   "kind": "Thinking",
+   "title": "Sort it out",
+   "how": "Sort spoons and cups into groups.",
+   "safety": "Use blunt spoons."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 36,
+   "kind": "Thinking",
+   "title": "Colour hunt",
+   "how": "Find three things of one colour.",
+   "safety": "Stay within reach."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 36,
+   "kind": "Talk",
+   "title": "Pretend shop",
+   "how": "Take turns buying and selling vegetables.",
+   "safety": "Use large items only."
+  },
+  {
+   "minMonths": 24,
+   "maxMonths": 36,
+   "kind": "Talk",
+   "title": "What next?",
+   "how": "Pause a story and ask what happens next.",
+   "safety": "Stay within reach."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "Starting solids before 6 months",
+   "why": "Milk gives what most babies need until about 6 months.",
+   "fix": "Start at about 6 months. Ask your doctor if you think your baby needs it sooner."
+  },
+  {
+   "mistake": "Giving water before 6 months",
+   "why": "It can replace milk your baby needs.",
+   "fix": "Offer breast milk or formula only."
+  },
+  {
+   "mistake": "Honey before 12 months",
+   "why": "It can cause infant botulism.",
+   "fix": "Leave it out completely, including on a pacifier."
+  },
+  {
+   "mistake": "Adding salt, sugar or jaggery",
+   "why": "Babies do not need them.",
+   "fix": "Cook baby's portion first, then season the family's."
+  },
+  {
+   "mistake": "Only thin foods such as dal water",
+   "why": "They fill the stomach with little nourishment.",
+   "fix": "Make food thick enough to stay on the spoon."
+  },
+  {
+   "mistake": "Staying on smooth purees too long",
+   "why": "Babies need practice with texture.",
+   "fix": "Move to lumps and soft finger foods by about 9 months."
+  },
+  {
+   "mistake": "Delaying egg and peanut",
+   "why": "Delay may raise allergy risk.",
+   "fix": "Offer from about 6 months in safe forms. See a doctor first if there is eczema or allergy."
+  },
+  {
+   "mistake": "Giving up after one refusal",
+   "why": "A new taste can take many tries.",
+   "fix": "Offer it again another day, without pressure."
+  },
+  {
+   "mistake": "Forcing one more spoon",
+   "why": "It overrides fullness.",
+   "fix": "Stop when your child turns away or closes their mouth."
+  },
+  {
+   "mistake": "Phone or TV to get food in",
+   "why": "The child stops noticing food and fullness.",
+   "fix": "Eat together with screens off."
+  },
+  {
+   "mistake": "Juice instead of fruit",
+   "why": "Juice is sugary and loses fibre.",
+   "fix": "Give mashed or soft fruit, and water with meals after 6 months."
+  },
+  {
+   "mistake": "Cereal in the feeding bottle",
+   "why": "It is a choking risk.",
+   "fix": "Feed cereal from a spoon."
+  },
+  {
+   "mistake": "Whole nuts or whole grapes",
+   "why": "Both can block the airway.",
+   "fix": "Grind nuts. Quarter grapes lengthways."
+  },
+  {
+   "mistake": "Feeding while lying down or moving",
+   "why": "Choking is more likely.",
+   "fix": "Seat your child upright and stay with them."
+  },
+  {
+   "mistake": "Keeping half-eaten food for later",
+   "why": "Saliva lets germs grow.",
+   "fix": "Serve a small bowl and throw away what is left in it."
+  },
+  {
+   "mistake": "Comparing with other children",
+   "why": "Children develop at different speeds.",
+   "fix": "Follow your child. Ask a paediatrician if worried or if a skill is lost."
+  }
+ ]
+}
