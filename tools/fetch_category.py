@@ -85,9 +85,10 @@ for line in Q.split("\n"):
     if time.time()-START>1200: break
     for cat in cats.split(";"):
         b=get("https://commons.wikimedia.org/w/api.php?"+urllib.parse.urlencode(dict(action="query",format="json",
-            generator="categorymembers",gcmtitle="Category:"+cat,gcmtype="file",gcmlimit=60,
+            generator="categorymembers",gcmtitle="Category:"+cat,gcmtype="file",gcmlimit=50,
             prop="imageinfo",iiprop="url|extmetadata|mime",iiurlwidth=500)))
         for p in (json.loads(b).get("query",{}).get("pages",{}).values() if b else []):
+            if "imageinfo" not in p: continue
             i=p["imageinfo"][0]; m=i.get("extmetadata",{}); lic=text(m,"LicenseShortName")
             if i.get("mime")!="image/jpeg" or not re.match(r"(CC0|Public domain|CC BY(-SA)? )",lic): continue
             found.append((0 if text(m,"Assessments") else 1,len(found),i,lic,text(m,"Artist")[:80] or "Unknown"))
