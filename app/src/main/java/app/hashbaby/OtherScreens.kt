@@ -222,7 +222,7 @@ fun SourcesScreen(credits: List<String>, back: () -> Unit) {
     val context = LocalContext.current
     SubPage("Where this comes from", back, art = { Rings(56.dp) }) {
         item { Block(color = Pastel.blue) {
-            Text("Each food page says why it starts at that age: named by ICMR-NIN's 2024 guidelines for Indians or by the NHS, part of a food family they name, a dish made from named foods, or else held until 1 year. Where advice differs we use the later age. No doctor has reviewed this app.")
+            Text("Each food page says why it starts at that age: named by a health body (ICMR-NIN's 2024 guidelines for Indians, the NHS, CDC, US dietary guidance, or health departments in Singapore, Hong Kong and Michigan), part of a family they name, a dish made from named foods, or else held until 1 year. Where advice differs we use the later age. No doctor has reviewed this app.")
             Text("Food safety follows NHS and CDC guidance, applied to each food. Vitamin and mineral notes are general, and were checked against India's ICMR-NIN food tables (2017) where the food is listed. Milestones follow CDC's Learn the Signs. Act Early. Crying advice follows the NHS.")
             Text("These organisations do not endorse this app. It is general guidance and cannot replace your own doctor.")
         } }
@@ -242,7 +242,7 @@ fun SourcesScreen(credits: List<String>, back: () -> Unit) {
             TextButton({ context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) },
                 Modifier.padding(horizontal = 8.dp)) { Text(name) }
         }
-        if (credits.isNotEmpty()) item { Section("Pictures: Wikimedia Commons and our own drawings") }
+        if (credits.isNotEmpty()) item { Section("Pictures: Wikimedia Commons") }
         items(credits) { Text(it, Modifier.padding(horizontal = Edge), style = MaterialTheme.typography.bodySmall) }
     }
 }

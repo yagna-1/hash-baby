@@ -255,8 +255,8 @@
    ],
    "about": "Juicy and sweet. Always cut them lengthways into quarters, because a whole grape can block a child's airway.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "Singapore's HealthHub names grapes, cut and with seeds removed. Whole grapes are a serious choking risk, so we wait until 1 year."
   },
   {
    "name": "Rice",
@@ -755,7 +755,7 @@
   {
    "name": "Yam",
    "local": "Kanda",
-   "minMonths": 12,
+   "minMonths": 8,
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft mashed pieces.",
    "allergen": "",
@@ -769,8 +769,8 @@
    ],
    "about": "A starchy root that keeps a child full. Cook it right through, as it can itch when undercooked.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "NHS Scotland's weaning guide names it among starchy foods. We suggest it from 8 months."
   },
   {
    "name": "Pumpkin",
@@ -832,7 +832,7 @@
   {
    "name": "Ash gourd",
    "local": "Boodida gummadikaya",
-   "minMonths": 12,
+   "minMonths": 6,
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft pieces.",
    "allergen": "",
@@ -845,13 +845,13 @@
    ],
    "about": "Cooling and very mild. Good mixed into dal or soup.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "Hong Kong's Department of Health names it, as winter melon, among first foods at about 6 months."
   },
   {
    "name": "Beetroot",
    "local": "",
-   "minMonths": 12,
+   "minMonths": 6,
    "prep": "Cook until very soft and mash. No salt.",
    "older": "Soft sticks or grated.",
    "allergen": "",
@@ -864,8 +864,8 @@
    ],
    "about": "Sweet and bright, with folate. Do not be surprised if it turns stool or urine red.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "The US CDC names beets among foods for babies from around 6 months."
   },
   {
    "name": "Spinach",
@@ -963,8 +963,8 @@
    ],
    "about": "Soft when cooked, with fibre that helps with constipation.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "US dietary guidance names it in its list for 12 months to 2 years."
   },
   {
    "name": "Cauliflower",
@@ -1084,7 +1084,7 @@
   {
    "name": "Guava",
    "local": "Jama pandu",
-   "minMonths": 12,
+   "minMonths": 11,
    "prep": "Cook soft and sieve out all seeds.",
    "older": "Same.",
    "allergen": "",
@@ -1097,8 +1097,8 @@
    ],
    "about": "Extremely rich in vitamin C. Take out the hard seeds by sieving the pulp.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "Singapore's health ministry portal, HealthHub, names it in its ideas for 11 month olds."
   },
   {
    "name": "Custard apple",
@@ -1122,7 +1122,7 @@
   {
    "name": "Orange",
    "local": "",
-   "minMonths": 6,
+   "minMonths": 8,
    "prep": "Remove skin, membrane and pips. Mash.",
    "older": "Small pieces without membrane.",
    "allergen": "",
@@ -1136,7 +1136,7 @@
    "about": "A good partner for iron foods. Remove seeds and the tough skin around each piece.",
    "icmr": true,
    "basis": "Named by a health body",
-   "why": "Named in infant feeding advice from ICMR-NIN (India) and the NHS (UK)."
+   "why": "Named by ICMR-NIN and the NHS from around 6 months. Singapore's HealthHub finds citrus too acidic at 7 months, so we use the later age."
   },
   {
    "name": "Watermelon",
@@ -1219,7 +1219,7 @@
   {
    "name": "Dates",
    "local": "Kharjuram",
-   "minMonths": 12,
+   "minMonths": 8,
    "prep": "Remove stone, soak, and blend into food.",
    "older": "Finely chopped and soft.",
    "allergen": "",
@@ -1233,8 +1233,8 @@
    ],
    "about": "A natural sweetener with fibre and some iron. Soak and blend to a paste; the fruit is sticky so avoid chunks.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "An NHS Grampian weaning booklet purees dates as a first taste. They are sticky and very sweet, so we suggest them from 8 months."
   },
   {
    "name": "Moong dal",
@@ -1844,15 +1844,15 @@
    "allergen": "",
    "choking": "Raw round slices",
    "group": "Vegetables",
-   "minMonths": 12,
+   "minMonths": 9,
    "emoji": "🍅",
    "nutrients": [
     "Water"
    ],
    "about": "Mostly water and cooling. Grate it, or give a long soft peeled stick under watch.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "Named by NHS Scotland from 9 to 12 months. The Michigan health department allows it from 6 months; we use the later age."
   },
   {
    "name": "Brinjal",
@@ -1862,15 +1862,15 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "minMonths": 12,
+   "minMonths": 7,
    "emoji": "🍅",
    "nutrients": [
     "Fibre"
    ],
    "about": "Turns very soft when cooked, and takes on the flavour of dal well.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "Singapore's health ministry portal, HealthHub, names it in its ideas for 7 month olds."
   },
   {
    "name": "Ivy gourd",
@@ -1919,7 +1919,7 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "minMonths": 12,
+   "minMonths": 8,
    "emoji": "🍅",
    "nutrients": [
     "Energy",
@@ -1927,8 +1927,8 @@
    ],
    "about": "A soft, starchy root. Cook it fully to stop any itch.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "Hong Kong's Department of Health names it, as taro, for finger food between 6 and 24 months. We suggest it from 8 months."
   },
   {
    "name": "Raw banana",
@@ -1938,7 +1938,7 @@
    "allergen": "",
    "choking": "",
    "group": "Vegetables",
-   "minMonths": 12,
+   "minMonths": 8,
    "emoji": "🍅",
    "nutrients": [
     "Energy",
@@ -1947,8 +1947,8 @@
    ],
    "about": "Starchy green banana, often used when stools are loose. Cook until soft.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Named by a health body",
+   "why": "NHS Scotland's weaning guide names it, as plantain, among starchy foods. We suggest it from 8 months."
   },
   {
    "name": "Cabbage",
@@ -1987,7 +1987,7 @@
    "about": "A sharp root that turns mild when cooked.",
    "icmr": false,
    "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "why": "ICMR-NIN recommends it for the general diet, but gives no age for babies, so we hold it until 1 year."
   },
   {
    "name": "Capsicum",
@@ -2548,7 +2548,7 @@
    "about": "A mild vegetable in the cabbage family with good vitamin C.",
    "icmr": false,
    "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "why": "ICMR-NIN recommends it for the general diet, but gives no age for babies, so we hold it until 1 year."
   },
   {
    "name": "Broad beans",
@@ -2579,15 +2579,15 @@
    "allergen": "",
    "choking": "Seeds and membrane",
    "group": "Fruits",
-   "minMonths": 12,
+   "minMonths": 8,
    "emoji": "🍓",
    "nutrients": [
     "Vitamin C"
    ],
    "about": "A mild citrus. Vitamin C helps the body take in iron from dal and greens.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Its food family is named",
+   "why": "A citrus like orange, which ICMR-NIN and the NHS name. Singapore's HealthHub finds citrus too acidic at 7 months, so we wait until 8."
   },
   {
    "name": "Jamun",
@@ -2702,7 +2702,7 @@
    "about": "Sweet and iron-rich. Use a little as a paste instead of sugar.",
    "icmr": false,
    "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "why": "We found it named as a choking risk, not as a baby food, so we hold it until 1 year. Always soak and chop."
   },
   {
    "name": "Raw papaya",
@@ -2767,7 +2767,7 @@
    "allergen": "Shellfish",
    "choking": "Shell pieces",
    "group": "Protein",
-   "minMonths": 12,
+   "minMonths": 8,
    "emoji": "🦐",
    "nutrients": [
     "Protein",
@@ -2775,8 +2775,8 @@
    ],
    "about": "Soft crab meat gives protein and calcium. It is a common allergen, so start small.",
    "icmr": false,
-   "basis": "Family food from 1 year",
-   "why": "No health body we checked names this food for babies, so we hold it until 1 year, when ICMR-NIN says children can start family food."
+   "basis": "Its food family is named",
+   "why": "The NHS names shellfish from around 6 months. We use 8 months, as for fish. It is a common allergen."
   }
  ],
  "play": [

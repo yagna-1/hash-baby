@@ -34,6 +34,33 @@ MADE = set(words("Curd rice, Dal rice, Upma, Pongal, Uttapam, Idiyappam, Soft pa
 LATER = ("No health body we checked names this food for babies, so we hold it until 1 year, "
          "when ICMR-NIN says children can start family food.")
 
+# Found by searching under other names (aubergine, winter melon, taro, plantain and so on).
+# name: (age in months, explanation). Where a source gives no exact age we use 8 months.
+OTHER = {
+    "Beetroot": (6, "The US CDC names beets among foods for babies from around 6 months."),
+    "Ash gourd": (6, "Hong Kong's Department of Health names it, as winter melon, among first foods at about 6 months."),
+    "Brinjal": (7, "Singapore's health ministry portal, HealthHub, names it in its ideas for 7 month olds."),
+    "Cucumber": (9, "Named by NHS Scotland from 9 to 12 months. The Michigan health department allows it from 6 months; we use the later age."),
+    "Colocasia": (8, "Hong Kong's Department of Health names it, as taro, for finger food between 6 and 24 months. We suggest it from 8 months."),
+    "Yam": (8, "NHS Scotland's weaning guide names it among starchy foods. We suggest it from 8 months."),
+    "Raw banana": (8, "NHS Scotland's weaning guide names it, as plantain, among starchy foods. We suggest it from 8 months."),
+    "Dates": (8, "An NHS Grampian weaning booklet purees dates as a first taste. They are sticky and very sweet, so we suggest them from 8 months."),
+    "Guava": (11, "Singapore's health ministry portal, HealthHub, names it in its ideas for 11 month olds."),
+    "Grapes": (12, "Singapore's HealthHub names grapes, cut and with seeds removed. Whole grapes are a serious choking risk, so we wait until 1 year."),
+    "Okra": (12, "US dietary guidance names it in its list for 12 months to 2 years."),
+    "Orange": (8, "Named by ICMR-NIN and the NHS from around 6 months. Singapore's HealthHub finds citrus too acidic at 7 months, so we use the later age."),
+    "Sweet lime": (8, "A citrus like orange, which ICMR-NIN and the NHS name. Singapore's HealthHub finds citrus too acidic at 7 months, so we wait until 8."),
+    "Crab": (8, "The NHS names shellfish from around 6 months. We use 8 months, as for fish. It is a common allergen."),
+}
+FAMILY_ONLY = {"Sweet lime", "Crab"}
+
+# Mentioned by a health body, but not as a food for babies.
+MENTIONED = {
+    "Radish": "ICMR-NIN recommends it for the general diet, but gives no age for babies, so we hold it until 1 year.",
+    "Knol khol": "ICMR-NIN recommends it for the general diet, but gives no age for babies, so we hold it until 1 year.",
+    "Raisins": "We found it named as a choking risk, not as a baby food, so we hold it until 1 year. Always soak and chop.",
+}
+
 # Never earlier than this, whatever else applies.
 FLOOR = {n: (8, "ICMR-NIN advises egg, fish and meat from 8 months. The NHS says they can start from around 6 months; we use the later age.")
          for n in words("Egg, Fish, Chicken, Mutton, Salmon, Sardine, Rohu, Catla, Prawns")}
@@ -44,6 +71,9 @@ FLOOR.update({n: (12, "The Indian Academy of Pediatrics advises holding this bac
 
 def backing(name, months):
     """(age in months, short label, explanation) for one food."""
+    if name in OTHER:
+        age, why = OTHER[name]
+        return age, "Its food family is named" if name in FAMILY_ONLY else "Named by a health body", why
     by = [body for body, names in (("ICMR-NIN (India)", ICMR), ("the NHS (UK)", NHS)) if name in names]
     if by:
         label, why = "Named by a health body", "Named in infant feeding advice from " + " and ".join(by) + "."
@@ -52,6 +82,6 @@ def backing(name, months):
     elif name in MADE:
         label, why = "Made from named foods", "Made from foods that ICMR-NIN or the NHS name for babies."
     else:
-        return max(months, 12), "Family food from 1 year", LATER
+        return max(months, 12), "Family food from 1 year", MENTIONED.get(name, LATER)
     floor, reason = FLOOR.get(name, (0, ""))
     return max(months, floor), label, f"{why} {reason}".strip()

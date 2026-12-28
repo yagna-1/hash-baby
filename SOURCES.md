@@ -6,11 +6,19 @@ Little Days is general guidance for parents. It is not medical advice, it has no
 Every food page says why it starts at that age:
 
 - **Named by a health body:** ICMR-NIN Dietary Guidelines for Indians 2024, pages 27 to 36 (https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf), or the NHS [what to feed your baby](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/) pages name it.
+  Some are named under another name, or by another health body. Age used is in brackets:
+  - [CDC](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-encourage.html): beetroot as beets (6 months)
+  - [Hong Kong Department of Health](https://www.fhs.gov.hk/english/mulit_med/000041_p3.html): ash gourd as winter melon (6); [meal guide](https://www.fhs.gov.hk/english/health_info/child/14732.html): colocasia as taro (8)
+  - Singapore HealthHub: [brinjal](https://www.healthhub.sg/live-healthy/meal-ideas-month-7) (7), [guava](https://www.healthhub.sg/well-being-and-lifestyle/food-diet-and-nutrition/meal-ideas-month-11) (11), [grapes](https://www.healthhub.sg/well-being-and-lifestyle/food-diet-and-nutrition/meal-ideas-month-9) (held to 12)
+  - [NHS Scotland](https://www.childsmile.nhs.scot/wp-content/uploads/303-__Fun-first-foods-January-2023-English.pdf): cucumber (9), yam (8), raw banana as plantain (8)
+  - [Michigan health department](https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Assistance-Programs/WIC-Media/DCH-1481-6-to-12-Months.pdf): cucumber from 6 months
+  - [NHS Grampian](https://www.nhsgrampian.org/globalassets/foidocument/foi-public-documents1---all-documents/weaning-booklet-english.pdf): dates (8)
+  - [US dietary guidance](https://odphp.health.gov/sites/default/files/2026-10/dga-babies-children.pdf): okra (12)
 - **Its food family is named:** for example millets or pulses.
 - **Made from named foods:** cooked dishes.
 - **Family food from 1 year:** we found no body naming it for babies, so it waits until the age ICMR-NIN gives for family food.
 
-Where advice differs we take the later age: egg, fish and meat from 8 months (ICMR-NIN page 27; its sample diets and the NHS say 6), and bread and cheese from 1 year (Indian Academy of Pediatrics, seen as search excerpts only). The sorting is in [tools/backing.py](tools/backing.py). No doctor has reviewed it.
+Where advice differs we take the later age: orange and sweet lime from 8 months (HealthHub finds citrus acidic at 7), cucumber from 9, egg, fish and meat from 8 months (ICMR-NIN page 27; its sample diets and the NHS say 6), and bread and cheese from 1 year (Indian Academy of Pediatrics, seen as search excerpts only). The sorting is in [tools/backing.py](tools/backing.py). No doctor has reviewed it.
 
 ## Food and safety
 - [WHO guideline on complementary feeding, 6 to 23 months](https://www.who.int/publications/i/item/9789240081864)

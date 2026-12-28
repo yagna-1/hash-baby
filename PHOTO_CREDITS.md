@@ -1,6 +1,6 @@
 # Photo credits
 
-Photos come from Wikimedia Commons; each was resized, and the app may crop it to fit a card. Four pictures (jowar, raw papaya, watermelon, wood apple) are drawings made for this app.
+Photos come from Wikimedia Commons. Each was resized; the app may crop it to fit a card.
 
 | Food | Author | Licence |
 |---|---|---|
@@ -74,6 +74,7 @@ Photos come from Wikimedia Commons; each was resized, and the app may crop it to
 | [Ivy gourd](https://commons.wikimedia.org/wiki/File:Ivy_gourd_in_India.JPG) | Aravind Sivaraj | CC BY-SA 3.0 |
 | [Jackfruit](https://commons.wikimedia.org/wiki/File:The_jackfruit_is_holding_on_to_the_tree.jpg) | This work was made by Tushar Hossain and released under the license(s) stated be | CC BY-SA 4.0 |
 | [Jamun](https://commons.wikimedia.org/wiki/File:Jamun_ripe_fruits_sprinkled_with_crystal_salt_JEG9149.jpg) | PJeganathan | CC BY-SA 4.0 |
+| [Jowar](https://commons.wikimedia.org/wiki/File:%E0%A4%A6%E0%A4%97%E0%A4%A1%E0%A5%80_%E0%A4%9C%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80,_%E0%A4%86%E0%A4%9F%E0%A4%AA%E0%A4%BE%E0%A4%A1%E0%A5%80_Dagadi_Jowar,_Aatpadi_%28Sorghum_bicolor%29.jpg) | MGB CEE | CC BY-SA 4.0 |
 | [Kiwi](https://commons.wikimedia.org/wiki/File:Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg) | Luc Viatour | CC BY-SA 2.5 |
 | [Knol khol](https://commons.wikimedia.org/wiki/File:Kohlrabi_IMG_20220618_162716.jpg) | IgorCalzone1 | CC BY-SA 4.0 |
 | [Kodo millet](https://commons.wikimedia.org/wiki/File:A_closeup_of_Varagu_millet_with_husk..JPG) | Thamizhpparithi Maari | CC BY-SA 3.0 |
@@ -114,6 +115,7 @@ Photos come from Wikimedia Commons; each was resized, and the app may crop it to
 | [Raisins](https://commons.wikimedia.org/wiki/File:2023_Rodzynki_%282%29.jpg) | Jacek Halicki | CC BY-SA 4.0 |
 | [Rajma](https://commons.wikimedia.org/wiki/File:Red_kidney_beans_2024-11-27.jpg) | Bean appreciator | CC0 |
 | [Raw banana](https://commons.wikimedia.org/wiki/File:Mega_racimos_de_guineos.jpg) | J &amp; E | CC BY 2.0 |
+| [Raw papaya](https://commons.wikimedia.org/wiki/File:Carica_papaya_19zz.jpg) | Photo by David J. Stang | CC BY-SA 4.0 |
 | [Red rice](https://commons.wikimedia.org/wiki/File:Himalayan_Red_Rice.jpg) | Rigourfigure | CC BY-SA 4.0 |
 | [Rice](https://commons.wikimedia.org/wiki/File:Meshi_001.jpg) | Ocdp | CC0 |
 | [Rice and moong dal khichdi](https://commons.wikimedia.org/wiki/File:Dall_Khichdi.jpg) | Rpande | CC BY-SA 4.0 |
@@ -140,10 +142,8 @@ Photos come from Wikimedia Commons; each was resized, and the app may crop it to
 | [Vegetable khichdi](https://commons.wikimedia.org/wiki/File:Korai_Khichuri.jpg) | Ferdous | CC BY-SA 4.0 |
 | [Vermicelli](https://commons.wikimedia.org/wiki/File:Fideo_%28coiled_vermicelli%29.JPG) | Glane23 | CC BY-SA 3.0 |
 | [Walnut](https://commons.wikimedia.org/wiki/File:Walnuts_-_whole_and_open_with_halved_kernel.jpg) | Ivar Leidus | CC BY-SA 4.0 |
+| [Watermelon](https://commons.wikimedia.org/wiki/File:Watermelon_seedless.jpg) | Scott Ehardt | Public domain |
 | [Wheat](https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg) | kallerna | CC BY-SA 4.0 |
+| [Wood apple](https://commons.wikimedia.org/wiki/File:Wood-apple_dec2007.jpg) | Seisfeldt at English Wikipedia | Public domain |
 | [Yam](https://commons.wikimedia.org/wiki/File:Elephant_foot_yam_thoran.jpg) | Mangosapiens | CC BY-SA 4.0 |
 | [Zucchini](https://commons.wikimedia.org/wiki/File:CSA-Striped-Zucchini.jpg) | Evan-Amos | Public domain |
-| Jowar | Drawn for this app | our own illustration |
-| Raw papaya | Drawn for this app | our own illustration |
-| Watermelon | Drawn for this app | our own illustration |
-| Wood apple | Drawn for this app | our own illustration |
