@@ -1,6 +1,6 @@
 # Photo credits
 
-Photos come from Wikimedia Commons. Each was resized; the app may crop it to fit a card.
+Photos come from Wikimedia Commons; each was resized, and the app may crop it to fit a card. Four pictures (jowar, raw papaya, watermelon, wood apple) are drawings made for this app.
 
 | Food | Author | Licence |
 |---|---|---|
@@ -143,3 +143,7 @@ Photos come from Wikimedia Commons. Each was resized; the app may crop it to fit
 | [Wheat](https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg) | kallerna | CC BY-SA 4.0 |
 | [Yam](https://commons.wikimedia.org/wiki/File:Elephant_foot_yam_thoran.jpg) | Mangosapiens | CC BY-SA 4.0 |
 | [Zucchini](https://commons.wikimedia.org/wiki/File:CSA-Striped-Zucchini.jpg) | Evan-Amos | Public domain |
+| Jowar | Drawn for this app | our own illustration |
+| Raw papaya | Drawn for this app | our own illustration |
+| Watermelon | Drawn for this app | our own illustration |
+| Wood apple | Drawn for this app | our own illustration |

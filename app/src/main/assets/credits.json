@@ -420,6 +420,12 @@
   "page": "https://commons.wikimedia.org/wiki/File:Jamun_ripe_fruits_sprinkled_with_crystal_salt_JEG9149.jpg"
  },
  {
+  "food": "Jowar",
+  "author": "Drawn for this app",
+  "license": "our own illustration",
+  "page": "https://github.com/yagna-1/hash-baby"
+ },
+ {
   "food": "Kiwi",
   "author": "Luc Viatour",
   "license": "CC BY-SA 2.5",
@@ -660,6 +666,12 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mega_racimos_de_guineos.jpg"
  },
  {
+  "food": "Raw papaya",
+  "author": "Drawn for this app",
+  "license": "our own illustration",
+  "page": "https://github.com/yagna-1/hash-baby"
+ },
+ {
   "food": "Red rice",
   "author": "Rigourfigure",
   "license": "CC BY-SA 4.0",
@@ -816,10 +828,22 @@
   "page": "https://commons.wikimedia.org/wiki/File:Walnuts_-_whole_and_open_with_halved_kernel.jpg"
  },
  {
+  "food": "Watermelon",
+  "author": "Drawn for this app",
+  "license": "our own illustration",
+  "page": "https://github.com/yagna-1/hash-baby"
+ },
+ {
   "food": "Wheat",
   "author": "kallerna",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg"
+ },
+ {
+  "food": "Wood apple",
+  "author": "Drawn for this app",
+  "license": "our own illustration",
+  "page": "https://github.com/yagna-1/hash-baby"
  },
  {
   "food": "Yam",

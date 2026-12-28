@@ -20,9 +20,7 @@ class ContentTest {
         for (f in content.foods) {
             assertTrue(f.name, f.prep.isNotBlank() && f.older.isNotBlank() && f.about.isNotBlank() && f.nutrients.isNotEmpty())
         }
-        // We found no correct, openly licensed photo for these four; they show a picture card instead.
-        assertEquals(listOf("Jowar", "Raw papaya", "Watermelon", "Wood apple"),
-            content.foods.filter { "${slug(it.name)}.jpg" !in photos }.map { it.name }.sorted())
+        assertEquals(content.foods.size, photos.size)
         assertEquals(photos.size, content.credits.size)
     }
 

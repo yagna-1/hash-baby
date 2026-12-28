@@ -242,7 +242,7 @@ fun SourcesScreen(credits: List<String>, back: () -> Unit) {
             TextButton({ context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) },
                 Modifier.padding(horizontal = 8.dp)) { Text(name) }
         }
-        if (credits.isNotEmpty()) item { Section("Photos, from Wikimedia Commons") }
+        if (credits.isNotEmpty()) item { Section("Pictures: Wikimedia Commons and our own drawings") }
         items(credits) { Text(it, Modifier.padding(horizontal = Edge), style = MaterialTheme.typography.bodySmall) }
     }
 }
